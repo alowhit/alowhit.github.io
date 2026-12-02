@@ -1,0 +1,11 @@
+{
+  "vertices": 400,
+  "triangles": 796,
+  "edges": 1194,
+  "boundary_edges": 0,
+  "nonmanifold_edges": 0,
+  "orientation_conflicts": 0,
+  "degenerate_triangles": 0,
+  "Euler": 2,
+  "final_assignment_pass": false
+}

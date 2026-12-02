@@ -1,0 +1,19 @@
+{
+  "result": "PASS",
+  "checks": [
+    "Saved .max reloaded in 3ds Max 2024",
+    "Arnold ai_standard_surface assigned",
+    "18 polygon side faces",
+    "Shared #2 and #6 instances verified",
+    "Opacity layer amounts 100/20/100/100",
+    "Native Solid tested black below .5 white above .5",
+    "Frame 40 Arnold render completed",
+    "All local HTML links/images exist",
+    "Portable builder syntax checked; no second full rebuild run"
+  ],
+  "limitations": [
+    "Video-visible precision only",
+    "Animation handles and selected missing values filled as documented",
+    "Batch render contains original Arnold license watermark"
+  ]
+}

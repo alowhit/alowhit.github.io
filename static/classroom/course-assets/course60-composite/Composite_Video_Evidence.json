@@ -1,0 +1,109 @@
+{
+  "video": "[本机资料路径]",
+  "method": "Fine frame review and enlarged parameter panels; exact continuous mouse replay not claimed",
+  "events": [
+    {
+      "video_seconds": 2164,
+      "visible": "Composite created",
+      "frame_file": "2164_00.jpg"
+    },
+    {
+      "video_seconds": 2172,
+      "visible": "Gradient Ramp in layer1 Normal",
+      "frame_file": "2172_00.jpg"
+    },
+    {
+      "video_seconds": 2174,
+      "visible": "Composite connected to opacity_shader; Gradient disconnected from emission_color",
+      "frame_file": "2174_00.jpg"
+    },
+    {
+      "video_seconds": 2196,
+      "visible": "Second layer added",
+      "frame_file": "2196_00.jpg"
+    },
+    {
+      "video_seconds": 2204,
+      "visible": "Noise layer2 Multiply",
+      "frame_file": "2204_00.jpg"
+    },
+    {
+      "video_seconds": 2212,
+      "visible": "Noise Explicit Map Channel1",
+      "frame_file": "2212_00.jpg"
+    },
+    {
+      "video_seconds": 2218,
+      "visible": "Noise Size0.15",
+      "frame_file": "2218_00.jpg"
+    },
+    {
+      "video_seconds": 2222,
+      "visible": "Noise Fractal; Levels3",
+      "frame_file": "2222_00.jpg"
+    },
+    {
+      "video_seconds": 2224,
+      "visible": "High0.8",
+      "frame_file": "2224_00.jpg"
+    },
+    {
+      "video_seconds": 2228,
+      "visible": "Low0.2; Phase0; UVW tiling1/1/1",
+      "frame_file": "2228_00.jpg"
+    },
+    {
+      "video_seconds": 2278,
+      "visible": "Third layer added",
+      "frame_file": "2278_00.jpg"
+    },
+    {
+      "video_seconds": 2282,
+      "visible": "Empty bottom layer; Gradient middle; Noise top",
+      "frame_file": "2282_00.jpg"
+    },
+    {
+      "video_seconds": 2296,
+      "visible": "Color Map black",
+      "frame_file": "2296_00.jpg"
+    },
+    {
+      "video_seconds": 2298,
+      "visible": "Color Map Gamma2.2 Gain1 ReverseGamma checked",
+      "frame_file": "2298_00.jpg"
+    },
+    {
+      "video_seconds": 2308,
+      "visible": "Bottom ColorMap Normal; middle Gradient Normal; top Noise Multiply; opacity100 each; no masks",
+      "frame_file": "2308_00.jpg"
+    },
+    {
+      "video_seconds": 2318,
+      "visible": "Gradient Interpolation Ease In",
+      "frame_file": "2318_00.jpg"
+    },
+    {
+      "video_seconds": 2346,
+      "visible": "Emission sceneRGB1/.44/0; displayRGB255/176/0; hexFFB000",
+      "frame_file": "2346_00.jpg"
+    }
+  ],
+  "native_stages": [
+    "21_Composite_OpacityGradient",
+    "22_Composite_FractalNoise",
+    "23_Composite_BlackBase_Linear",
+    "24_Composite_EaseIn",
+    "25_Composite_Golden"
+  ],
+  "source_differences": [
+    "Later source final Noise High0.7 and Vtiling3 are not substituted into this lesson stage",
+    "Later source four-layer Composite and emission Gradient are not substituted into current three-layer/plain golden stage"
+  ],
+  "classification": {
+    "values": "VIDEO_VISIBLE",
+    "UV": "INFERRED corrected direction from19",
+    "sword_motion_and_key_tangents": "SOURCE_ASSISTED",
+    "checkpoint_scripting_and_preview_rig": "SUPPLEMENT"
+  },
+  "final_assignment_pass": false
+}

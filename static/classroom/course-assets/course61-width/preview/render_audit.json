@@ -1,0 +1,437 @@
+{
+  "frames": [
+    {
+      "frame": 24,
+      "alpha_nonzero_pixels": 548,
+      "alpha_partial_pixels": 237,
+      "alpha_zero_pixels": 239452,
+      "gold_pixels": 0,
+      "old_opaque_stage_alpha_nonzero_pixels": 42171,
+      "nonzero_alpha_bounds": [
+        274,
+        38,
+        331,
+        66
+      ]
+    },
+    {
+      "frame": 25,
+      "alpha_nonzero_pixels": 541,
+      "alpha_partial_pixels": 220,
+      "alpha_zero_pixels": 239459,
+      "gold_pixels": 0,
+      "old_opaque_stage_alpha_nonzero_pixels": 42249,
+      "nonzero_alpha_bounds": [
+        273,
+        43,
+        333,
+        66
+      ]
+    },
+    {
+      "frame": 26,
+      "alpha_nonzero_pixels": 548,
+      "alpha_partial_pixels": 227,
+      "alpha_zero_pixels": 239452,
+      "gold_pixels": 0,
+      "old_opaque_stage_alpha_nonzero_pixels": 42171,
+      "nonzero_alpha_bounds": [
+        273,
+        44,
+        333,
+        65
+      ]
+    },
+    {
+      "frame": 27,
+      "alpha_nonzero_pixels": 552,
+      "alpha_partial_pixels": 233,
+      "alpha_zero_pixels": 239448,
+      "gold_pixels": 0,
+      "old_opaque_stage_alpha_nonzero_pixels": 42274,
+      "nonzero_alpha_bounds": [
+        273,
+        42,
+        332,
+        66
+      ]
+    },
+    {
+      "frame": 28,
+      "alpha_nonzero_pixels": 639,
+      "alpha_partial_pixels": 312,
+      "alpha_zero_pixels": 239361,
+      "gold_pixels": 46,
+      "old_opaque_stage_alpha_nonzero_pixels": 42098,
+      "nonzero_alpha_bounds": [
+        272,
+        35,
+        334,
+        68
+      ]
+    },
+    {
+      "frame": 29,
+      "alpha_nonzero_pixels": 952,
+      "alpha_partial_pixels": 606,
+      "alpha_zero_pixels": 239048,
+      "gold_pixels": 291,
+      "old_opaque_stage_alpha_nonzero_pixels": 41724,
+      "nonzero_alpha_bounds": [
+        272,
+        24,
+        333,
+        72
+      ]
+    },
+    {
+      "frame": 30,
+      "alpha_nonzero_pixels": 1781,
+      "alpha_partial_pixels": 1452,
+      "alpha_zero_pixels": 238219,
+      "gold_pixels": 758,
+      "old_opaque_stage_alpha_nonzero_pixels": 41994,
+      "nonzero_alpha_bounds": [
+        267,
+        15,
+        333,
+        77
+      ]
+    },
+    {
+      "frame": 31,
+      "alpha_nonzero_pixels": 4822,
+      "alpha_partial_pixels": 4504,
+      "alpha_zero_pixels": 235178,
+      "gold_pixels": 2198,
+      "old_opaque_stage_alpha_nonzero_pixels": 41939,
+      "nonzero_alpha_bounds": [
+        192,
+        15,
+        333,
+        102
+      ]
+    },
+    {
+      "frame": 32,
+      "alpha_nonzero_pixels": 8580,
+      "alpha_partial_pixels": 8246,
+      "alpha_zero_pixels": 231420,
+      "gold_pixels": 2756,
+      "old_opaque_stage_alpha_nonzero_pixels": 41737,
+      "nonzero_alpha_bounds": [
+        134,
+        15,
+        332,
+        151
+      ]
+    },
+    {
+      "frame": 33,
+      "alpha_nonzero_pixels": 11323,
+      "alpha_partial_pixels": 10987,
+      "alpha_zero_pixels": 228677,
+      "gold_pixels": 2917,
+      "old_opaque_stage_alpha_nonzero_pixels": 41907,
+      "nonzero_alpha_bounds": [
+        127,
+        16,
+        331,
+        237
+      ]
+    },
+    {
+      "frame": 34,
+      "alpha_nonzero_pixels": 11130,
+      "alpha_partial_pixels": 10755,
+      "alpha_zero_pixels": 228870,
+      "gold_pixels": 2687,
+      "old_opaque_stage_alpha_nonzero_pixels": 41804,
+      "nonzero_alpha_bounds": [
+        127,
+        107,
+        301,
+        373
+      ]
+    },
+    {
+      "frame": 35,
+      "alpha_nonzero_pixels": 10388,
+      "alpha_partial_pixels": 10026,
+      "alpha_zero_pixels": 229612,
+      "gold_pixels": 2575,
+      "old_opaque_stage_alpha_nonzero_pixels": 41767,
+      "nonzero_alpha_bounds": [
+        152,
+        258,
+        451,
+        385
+      ]
+    },
+    {
+      "frame": 36,
+      "alpha_nonzero_pixels": 10446,
+      "alpha_partial_pixels": 10084,
+      "alpha_zero_pixels": 229554,
+      "gold_pixels": 2534,
+      "old_opaque_stage_alpha_nonzero_pixels": 41746,
+      "nonzero_alpha_bounds": [
+        165,
+        273,
+        463,
+        385
+      ]
+    },
+    {
+      "frame": 37,
+      "alpha_nonzero_pixels": 10682,
+      "alpha_partial_pixels": 10331,
+      "alpha_zero_pixels": 229318,
+      "gold_pixels": 2810,
+      "old_opaque_stage_alpha_nonzero_pixels": 41884,
+      "nonzero_alpha_bounds": [
+        177,
+        281,
+        468,
+        385
+      ]
+    },
+    {
+      "frame": 38,
+      "alpha_nonzero_pixels": 10789,
+      "alpha_partial_pixels": 10439,
+      "alpha_zero_pixels": 229211,
+      "gold_pixels": 2848,
+      "old_opaque_stage_alpha_nonzero_pixels": 41845,
+      "nonzero_alpha_bounds": [
+        202,
+        283,
+        472,
+        385
+      ]
+    },
+    {
+      "frame": 39,
+      "alpha_nonzero_pixels": 10851,
+      "alpha_partial_pixels": 10501,
+      "alpha_zero_pixels": 229149,
+      "gold_pixels": 2677,
+      "old_opaque_stage_alpha_nonzero_pixels": 41798,
+      "nonzero_alpha_bounds": [
+        274,
+        217,
+        475,
+        385
+      ]
+    },
+    {
+      "frame": 40,
+      "alpha_nonzero_pixels": 11565,
+      "alpha_partial_pixels": 11212,
+      "alpha_zero_pixels": 228435,
+      "gold_pixels": 2845,
+      "old_opaque_stage_alpha_nonzero_pixels": 41826,
+      "nonzero_alpha_bounds": [
+        322,
+        164,
+        476,
+        385
+      ]
+    },
+    {
+      "frame": 41,
+      "alpha_nonzero_pixels": 11470,
+      "alpha_partial_pixels": 11115,
+      "alpha_zero_pixels": 228530,
+      "gold_pixels": 2689,
+      "old_opaque_stage_alpha_nonzero_pixels": 41885,
+      "nonzero_alpha_bounds": [
+        357,
+        127,
+        476,
+        383
+      ]
+    },
+    {
+      "frame": 42,
+      "alpha_nonzero_pixels": 11887,
+      "alpha_partial_pixels": 11540,
+      "alpha_zero_pixels": 228113,
+      "gold_pixels": 2799,
+      "old_opaque_stage_alpha_nonzero_pixels": 41909,
+      "nonzero_alpha_bounds": [
+        366,
+        116,
+        476,
+        383
+      ]
+    },
+    {
+      "frame": 43,
+      "alpha_nonzero_pixels": 11485,
+      "alpha_partial_pixels": 11134,
+      "alpha_zero_pixels": 228515,
+      "gold_pixels": 2613,
+      "old_opaque_stage_alpha_nonzero_pixels": 41844,
+      "nonzero_alpha_bounds": [
+        394,
+        90,
+        476,
+        381
+      ]
+    },
+    {
+      "frame": 44,
+      "alpha_nonzero_pixels": 11741,
+      "alpha_partial_pixels": 11397,
+      "alpha_zero_pixels": 228259,
+      "gold_pixels": 2708,
+      "old_opaque_stage_alpha_nonzero_pixels": 41905,
+      "nonzero_alpha_bounds": [
+        390,
+        90,
+        476,
+        381
+      ]
+    },
+    {
+      "frame": 45,
+      "alpha_nonzero_pixels": 11772,
+      "alpha_partial_pixels": 11425,
+      "alpha_zero_pixels": 228228,
+      "gold_pixels": 2708,
+      "old_opaque_stage_alpha_nonzero_pixels": 41933,
+      "nonzero_alpha_bounds": [
+        379,
+        77,
+        476,
+        377
+      ]
+    },
+    {
+      "frame": 46,
+      "alpha_nonzero_pixels": 11377,
+      "alpha_partial_pixels": 11015,
+      "alpha_zero_pixels": 228623,
+      "gold_pixels": 2414,
+      "old_opaque_stage_alpha_nonzero_pixels": 41826,
+      "nonzero_alpha_bounds": [
+        367,
+        75,
+        476,
+        368
+      ]
+    },
+    {
+      "frame": 47,
+      "alpha_nonzero_pixels": 11798,
+      "alpha_partial_pixels": 11449,
+      "alpha_zero_pixels": 228202,
+      "gold_pixels": 2573,
+      "old_opaque_stage_alpha_nonzero_pixels": 42028,
+      "nonzero_alpha_bounds": [
+        354,
+        75,
+        476,
+        372
+      ]
+    },
+    {
+      "frame": 48,
+      "alpha_nonzero_pixels": 9839,
+      "alpha_partial_pixels": 9476,
+      "alpha_zero_pixels": 230161,
+      "gold_pixels": 1933,
+      "old_opaque_stage_alpha_nonzero_pixels": 41990,
+      "nonzero_alpha_bounds": [
+        338,
+        73,
+        476,
+        336
+      ]
+    },
+    {
+      "frame": 49,
+      "alpha_nonzero_pixels": 4311,
+      "alpha_partial_pixels": 3958,
+      "alpha_zero_pixels": 235689,
+      "gold_pixels": 70,
+      "old_opaque_stage_alpha_nonzero_pixels": 42311,
+      "nonzero_alpha_bounds": [
+        321,
+        73,
+        472,
+        185
+      ]
+    },
+    {
+      "frame": 50,
+      "alpha_nonzero_pixels": 604,
+      "alpha_partial_pixels": 264,
+      "alpha_zero_pixels": 239396,
+      "gold_pixels": 0,
+      "old_opaque_stage_alpha_nonzero_pixels": 42365,
+      "nonzero_alpha_bounds": [
+        301,
+        76,
+        386,
+        131
+      ]
+    },
+    {
+      "frame": 51,
+      "alpha_nonzero_pixels": 237,
+      "alpha_partial_pixels": 104,
+      "alpha_zero_pixels": 239763,
+      "gold_pixels": 0,
+      "old_opaque_stage_alpha_nonzero_pixels": 41943,
+      "nonzero_alpha_bounds": [
+        268,
+        143,
+        288,
+        161
+      ]
+    },
+    {
+      "frame": 52,
+      "alpha_nonzero_pixels": 100,
+      "alpha_partial_pixels": 75,
+      "alpha_zero_pixels": 239900,
+      "gold_pixels": 0,
+      "old_opaque_stage_alpha_nonzero_pixels": 41945,
+      "nonzero_alpha_bounds": [
+        261,
+        146,
+        270,
+        165
+      ]
+    },
+    {
+      "frame": 53,
+      "alpha_nonzero_pixels": 188,
+      "alpha_partial_pixels": 113,
+      "alpha_zero_pixels": 239812,
+      "gold_pixels": 0,
+      "old_opaque_stage_alpha_nonzero_pixels": 41970,
+      "nonzero_alpha_bounds": [
+        264,
+        159,
+        296,
+        167
+      ]
+    }
+  ],
+  "native_frames": 30,
+  "resolution": [
+    600,
+    400
+  ],
+  "alpha_present_all_frames": true,
+  "visual_review": {
+    "reviewed_at": "2026-11-11T07:52:24+08:00",
+    "method": "All30 frames24–53 inspected across3 contact sheets",
+    "observed": "Blade alone at start; golden trail grows around28–33, sweeps through34–47 and fades by50–53. No obvious missing frame or abrupt gap seen at contact-sheet scale.",
+    "limits": "600x400 AA2 supplement preview; no continuous playback or final assignment acceptance"
+  },
+  "final_assignment_pass": false
+}

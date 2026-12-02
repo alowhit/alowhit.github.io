@@ -1,0 +1,17 @@
+{
+  "vertices": 40,
+  "edges": 78,
+  "polygons": 40,
+  "triangles": 76,
+  "Euler": 2,
+  "boundary_edges": 0,
+  "nonmanifold_edges": 0,
+  "orientation_conflicts": 0,
+  "min_face_area_cm2": 0.18750287966911117,
+  "source_vertex_coordinates_equal_1e6": true,
+  "source_polygon_topology_equal": true,
+  "source_smoothing_partitions_equal": true,
+  "source_unchanged": true,
+  "classification": "SOURCE_ASSISTED blade geometry; no full assignment acceptance",
+  "final_assignment_pass": false
+}

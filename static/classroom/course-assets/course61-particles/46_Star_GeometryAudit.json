@@ -1,0 +1,11 @@
+{
+  "vertices": 18,
+  "faces": 32,
+  "edges": 48,
+  "boundary_edges": 0,
+  "nonmanifold_edges": 0,
+  "degenerate_faces": 0,
+  "signed_volume_cm3": 107.31973452686003,
+  "euler": 2,
+  "closed_oriented_manifold": true
+}

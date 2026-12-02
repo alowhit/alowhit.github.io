@@ -1,0 +1,70 @@
+{
+  "lesson": "course57",
+  "source_video": "课堂教学视频8.mp4",
+  "source_sha256": "2862fe2d410bfe4cc2f005146cb8504aeaf34a0ec14afdff4d2e78411b084d2e",
+  "source_duration_seconds": 2608.96,
+  "method": "Sampled source-video frames; observations are limited to visible UI and state at each timestamp.",
+  "observations": [
+    {
+      "source_seconds": 2500,
+      "timecode": "00:41:40",
+      "observation": "The modifier menu is open with Taper highlighted while Cylinder001 is selected.",
+      "interpretation": "Operation context only; this frame does not show the resulting parameter values.",
+      "image": "source-2500.jpg"
+    },
+    {
+      "source_seconds": 2520,
+      "timecode": "00:42:00",
+      "observation": "Taper is selected. The visible controls read Amount 1.0, Curve 0.0, Primary Axis Z, Effect XY, Symmetry off, Limit Effect off.",
+      "interpretation": "These are a teacher-visible intermediate-state readout at 42:00, not a verified final-state claim.",
+      "image": "source-2520.jpg"
+    },
+    {
+      "source_seconds": 2530,
+      "timecode": "00:42:10",
+      "observation": "At Frame 63, the selected Taper Gizmo move controls show X 0.535 cm, Y 67.243 cm, Z 0.0 cm before the upward drag.",
+      "interpretation": "This is the pre-drag coordinate readout, not the final moved position.",
+      "image": "source-2530.jpg"
+    },
+    {
+      "source_seconds": 2532,
+      "timecode": "00:42:12",
+      "observation": "During the drag, the visible move readout shows X 0.0 cm, Y 42.547 cm, Z 0.0 cm.",
+      "interpretation": "This is an in-progress drag readout and is not the final coordinate to reproduce.",
+      "image": "source-2532.jpg"
+    },
+    {
+      "source_seconds": 2534,
+      "timecode": "00:42:14",
+      "observation": "After the drag, the visible coordinate fields show X 0.535 cm, Y 67.243 cm, Z 37.841 cm at Frame 63.",
+      "interpretation": "This released-state coordinate is the teacher-visible target used by the separate Gizmo study; the candidate MAX reproduces the world-space result. The candidate's local Gizmo value is derived using its approximate Scale curve.",
+      "image": "source-2534.jpg"
+    },
+    {
+      "source_seconds": 2540,
+      "timecode": "00:42:20",
+      "observation": "The Taper Gizmo sub-object remains active after the move while the cylinder and sphere are visible.",
+      "interpretation": "The coordinate fields are not legible at this sampled time; use the released-state 42:14 readout for the exact visible target.",
+      "image": "source-2540.jpg"
+    },
+    {
+      "source_seconds": 2580,
+      "timecode": "00:43:00",
+      "observation": "A render-progress dialog and Arnold RenderView are visible during a render test.",
+      "interpretation": "A render test is visible; this alone does not establish the final render settings or final image.",
+      "image": "source-2580.jpg"
+    },
+    {
+      "source_seconds": 2600,
+      "timecode": "00:43:20",
+      "observation": "The viewport and Arnold RenderView remain visible during a later render-test state.",
+      "interpretation": "No final approval or completed assignment can be inferred from this sampled frame.",
+      "image": "source-2600.jpg"
+    }
+  ],
+  "limits": [
+    "The 42:00 Taper values are a time-specific intermediate readout, not a verified final state.",
+    "The 42:14 Gizmo coordinate is matched by a saved/reopened study at Frame63; the candidate local Gizmo transform depends on the approximate Scale curve, and other frames/final geometry remain unverified.",
+    "Gas Buff assessment remains incomplete and must not be marked passed based on these frames."
+  ]
+}

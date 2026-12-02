@@ -1,0 +1,617 @@
+{
+  "checked_at": "2026-11-11T14:30:46.804631+08:00",
+  "sources": [
+    {
+      "course": "course04",
+      "name": "11月5日教学1.mp4",
+      "sha256": "0448d3a0ea40ef581ca453ca29ccbe8741215ea24b8e6ef93ad1e01e8e6ce767",
+      "duration_seconds": 1454.1
+    },
+    {
+      "course": "course05",
+      "name": "11月5日教学2.mp4",
+      "sha256": "b0de3f9d8e817bb9f4bc494250616ebfc7da69b8a62d104bca4db7ae631f3d38",
+      "duration_seconds": 488.27
+    }
+  ],
+  "method": "Offline sampled panels and selected full source frames. Not continuous playback or live MAX observation.",
+  "survey_groups": {
+    "boundary_times": {
+      "course": "course04",
+      "times": [
+        1440,
+        1442,
+        1444,
+        1446,
+        1448,
+        1450,
+        1452,
+        1453
+      ]
+    },
+    "middle_times": {
+      "course": "course05",
+      "times": [
+        180,
+        188,
+        196,
+        204,
+        212,
+        220,
+        228,
+        236,
+        244,
+        252,
+        260,
+        268,
+        276,
+        284,
+        292,
+        300,
+        308,
+        316,
+        324,
+        332,
+        340,
+        348,
+        356,
+        364,
+        372,
+        380,
+        388,
+        396,
+        404,
+        412,
+        420,
+        428
+      ]
+    },
+    "opacity_odd_times": {
+      "course": "course05",
+      "times": [
+        379,
+        381,
+        383,
+        385,
+        387,
+        389,
+        391,
+        397
+      ]
+    },
+    "opacity_times": {
+      "course": "course05",
+      "times": [
+        374,
+        376,
+        378,
+        380,
+        382,
+        384,
+        386,
+        388,
+        390,
+        392,
+        394,
+        396,
+        398,
+        400,
+        402,
+        404,
+        406,
+        408,
+        410
+      ]
+    },
+    "start_times": {
+      "course": "course05",
+      "times": [
+        0,
+        1,
+        2,
+        3,
+        19,
+        20,
+        21,
+        23
+      ]
+    }
+  },
+  "unique_survey_timestamps": 71,
+  "key_full_frames": 23,
+  "observations": [
+    {
+      "course": "course04",
+      "seconds": 1442,
+      "node": "Course boundary / Composite #12",
+      "visible_values": {
+        "Visible Input Layers": 3,
+        "Screen Clock": "9:54",
+        "Screen Date": "2025/11/5"
+      },
+      "explanation": "画面显示SpFL、Cellular #11、Gradient Ramp #14进入三层Composite #12；不是当前电脑画面。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course04_1442.png",
+      "sha256": "11794aee562d7d9f1163bae8cda3fb13f228bb376ef842e145b75f6c77438ac2"
+    },
+    {
+      "course": "course05",
+      "seconds": 20,
+      "node": "Course boundary / Composite #12",
+      "visible_values": {
+        "Visible Input Layers": 4,
+        "Screen Clock": "10:06",
+        "Screen Date": "2025/11/5",
+        "Added Visible Nodes": [
+          "Cellular #15",
+          "Gradient Ramp #16",
+          "Gradient Ramp #17"
+        ]
+      },
+      "explanation": "后段录屏已是四层结构；#11经#17、#15经#16进入合成。录屏时钟与节点图有跳变，但本证据不能确定缺失步骤的全部内容或准确长度。#16/#17参数未在本轮抽样中展开。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course05_0020.png",
+      "sha256": "b9165e55a07690ce4010a840fc37dbd1f8edaca0eeb2aa284a1de8f8683b451a"
+    },
+    {
+      "course": "course05",
+      "seconds": 374,
+      "node": "Gradient Ramp #21 / Opacity",
+      "visible_values": {
+        "Selected Position": 0,
+        "RGB": [
+          0,
+          0,
+          0
+        ],
+        "Interpolation": "Linear",
+        "Gradient Type": "Linear"
+      },
+      "explanation": "单帧选中色标读数。不同时间点的设置不能全部拼成同一状态，也不是动画关键帧证据。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course05_0374.png",
+      "sha256": "a3f7feb8bbb87d50203465b345032ca6af63fc885c99b8e7b03d1bc34d9677a1"
+    },
+    {
+      "course": "course05",
+      "seconds": 380,
+      "node": "Gradient Ramp #21 / Opacity",
+      "visible_values": {
+        "Selected Position": 0,
+        "RGB": [
+          255,
+          255,
+          255
+        ],
+        "Interpolation": "Linear",
+        "Gradient Type": "Radial"
+      },
+      "explanation": "单帧选中色标读数。不同时间点的设置不能全部拼成同一状态，也不是动画关键帧证据。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course05_0380.png",
+      "sha256": "b374b6200c12f799b6cd1bc7299b0004ce404ae849ea6c0b05b87453a5a532b8"
+    },
+    {
+      "course": "course05",
+      "seconds": 382,
+      "node": "Gradient Ramp #21 / Opacity",
+      "visible_values": {
+        "Selected Position": 50,
+        "RGB": [
+          128,
+          128,
+          128
+        ],
+        "Interpolation": "Linear",
+        "Gradient Type": "Radial"
+      },
+      "explanation": "单帧选中色标读数。不同时间点的设置不能全部拼成同一状态，也不是动画关键帧证据。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course05_0382.png",
+      "sha256": "b0d8622d25e6c83e8ac4c933a7feed4eb053295e9a2b54eaf440065f610303e5"
+    },
+    {
+      "course": "course05",
+      "seconds": 383,
+      "node": "Gradient Ramp #21 / Opacity",
+      "visible_values": {
+        "Selected Position": 50,
+        "RGB": [
+          255,
+          255,
+          255
+        ],
+        "Interpolation": "Linear",
+        "Gradient Type": "Radial"
+      },
+      "explanation": "单帧选中色标读数。不同时间点的设置不能全部拼成同一状态，也不是动画关键帧证据。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course05_0383.png",
+      "sha256": "168e8987906ba4bd87950cacf6170c3301e79284e28d6896d83c8d5510e4ee88"
+    },
+    {
+      "course": "course05",
+      "seconds": 384,
+      "node": "Gradient Ramp #21 / Opacity",
+      "visible_values": {
+        "Selected Position": 100,
+        "RGB": [
+          255,
+          255,
+          255
+        ],
+        "Interpolation": "Linear",
+        "Gradient Type": "Radial"
+      },
+      "explanation": "单帧选中色标读数。不同时间点的设置不能全部拼成同一状态，也不是动画关键帧证据。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course05_0384.png",
+      "sha256": "3bfbfa0fa99a7a0b6d19d72796594afc14aa9d94cf0aee3823f441d41f282d42"
+    },
+    {
+      "course": "course05",
+      "seconds": 385,
+      "node": "Gradient Ramp #21 / Opacity",
+      "visible_values": {
+        "Selected Position": 100,
+        "RGB": [
+          0,
+          0,
+          0
+        ],
+        "Interpolation": "Linear",
+        "Gradient Type": "Radial"
+      },
+      "explanation": "黑色100端点得到直接读数；此前384秒仍为白色100。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course05_0385.png",
+      "sha256": "6db0a5fccbb20f39270ff10288883553c8b78aa14a42699cad62acd4c5e8a29d"
+    },
+    {
+      "course": "course05",
+      "seconds": 386,
+      "node": "Gradient Ramp #21 / Opacity",
+      "visible_values": {
+        "Selected Position": 77,
+        "RGB": [
+          74,
+          74,
+          74
+        ],
+        "Interpolation": "Linear",
+        "Gradient Type": "Radial"
+      },
+      "explanation": "单帧选中色标读数。不同时间点的设置不能全部拼成同一状态，也不是动画关键帧证据。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course05_0386.png",
+      "sha256": "dafe4dbc521218ea205ed3bd8f4920f000d0624731beda501b87b74bb6cdc836"
+    },
+    {
+      "course": "course05",
+      "seconds": 387,
+      "node": "Gradient Ramp #21 / Opacity",
+      "visible_values": {
+        "Selected Position": 77,
+        "RGB": [
+          5,
+          5,
+          5
+        ],
+        "Interpolation": "Linear",
+        "Gradient Type": "Radial"
+      },
+      "explanation": "单帧选中色标读数。不同时间点的设置不能全部拼成同一状态，也不是动画关键帧证据。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course05_0387.png",
+      "sha256": "91b8482fd7a49ad4fcf740aa4086816102c81fdf4a3b5564f3a6c93d490aecd2"
+    },
+    {
+      "course": "course05",
+      "seconds": 388,
+      "node": "Gradient Ramp #21 / Opacity",
+      "visible_values": {
+        "Selected Position": 77,
+        "RGB": [
+          0,
+          0,
+          0
+        ],
+        "Interpolation": "Linear",
+        "Gradient Type": "Radial"
+      },
+      "explanation": "单帧选中色标读数。不同时间点的设置不能全部拼成同一状态，也不是动画关键帧证据。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course05_0388.png",
+      "sha256": "23b38dd7d800ba5ca10c0e22b58460aa27c61e9e0ec88e70ac1c1bad0ae7f595"
+    },
+    {
+      "course": "course05",
+      "seconds": 390,
+      "node": "Gradient Ramp #21 / Opacity",
+      "visible_values": {
+        "Selected Position": 45,
+        "RGB": [
+          255,
+          255,
+          255
+        ],
+        "Interpolation": "Linear",
+        "Gradient Type": "Radial"
+      },
+      "explanation": "单帧选中色标读数。不同时间点的设置不能全部拼成同一状态，也不是动画关键帧证据。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course05_0390.png",
+      "sha256": "d1a400d58f1c540b93753824e86cef5bc84cddebd12f361e0a68a4ebad9d87bc"
+    },
+    {
+      "course": "course05",
+      "seconds": 391,
+      "node": "Gradient Ramp #21 / Opacity",
+      "visible_values": {
+        "Selected Position": 36,
+        "RGB": [
+          255,
+          255,
+          255
+        ],
+        "Interpolation": "Linear",
+        "Gradient Type": "Radial"
+      },
+      "explanation": "白色色标已从50经过45移动到36；与先前06:32读数一致。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course05_0391.png",
+      "sha256": "e419c59e2bcbe28c4018b32ac9a48d433a4d9f46b61350ae227cbc60d1be3865"
+    },
+    {
+      "course": "course05",
+      "seconds": 397,
+      "node": "Gradient Ramp #21 / Opacity",
+      "visible_values": {
+        "Selected Position": 83,
+        "RGB": [
+          0,
+          0,
+          0
+        ],
+        "Interpolation": "Linear",
+        "Gradient Type": "Radial"
+      },
+      "explanation": "单帧选中色标读数。不同时间点的设置不能全部拼成同一状态，也不是动画关键帧证据。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course05_0397.png",
+      "sha256": "528d26aebebcd15adad5a9c46a226c25398e335e9f0efb2b112867419d29ae9b"
+    },
+    {
+      "course": "course05",
+      "seconds": 404,
+      "node": "Gradient Ramp #21 / Opacity",
+      "visible_values": {
+        "Selected Position": 83,
+        "RGB": [
+          0,
+          0,
+          0
+        ],
+        "Interpolation": "Ease In",
+        "Gradient Type": "Radial"
+      },
+      "explanation": "单帧选中色标读数。不同时间点的设置不能全部拼成同一状态，也不是动画关键帧证据。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course05_0404.png",
+      "sha256": "930f79741f9627bcf0dd8a1e80c98d3cccf88bfc043ea526542da627ef8b7416"
+    },
+    {
+      "course": "course05",
+      "seconds": 406,
+      "node": "Gradient Ramp #21 / Opacity",
+      "visible_values": {
+        "Selected Position": 83,
+        "RGB": [
+          0,
+          0,
+          0
+        ],
+        "Interpolation": "Ease Out",
+        "Gradient Type": "Radial"
+      },
+      "explanation": "Interpolation已从Linear经过Ease In改为Ease Out；菜单关闭，参数字段可读。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course05_0406.png",
+      "sha256": "453e2677c5e2e2c819dc876572bf7a8789b3f0f45d28ce159af157302f9c92ca"
+    },
+    {
+      "course": "course05",
+      "seconds": 428,
+      "node": "Gradient Ramp #21 / Opacity",
+      "visible_values": {
+        "Selected Position": 83,
+        "RGB": [
+          0,
+          0,
+          0
+        ],
+        "Interpolation": "Ease Out",
+        "Gradient Type": "Radial"
+      },
+      "explanation": "Ease Out与黑83再次可见；完整帧还能看到#21输出接到材质Opacity。白0、白36与黑100持续保持属于跨帧INFERRED。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course05_0428.png",
+      "sha256": "6da290dbbe8bdb9cfa62a9dfd679d5cfec24bacad252126abbc20dafb1b72573"
+    },
+    {
+      "course": "course05",
+      "seconds": 252,
+      "node": "Composite #20",
+      "visible_values": {
+        "Layer 1": "Normal / 100",
+        "Layer 2": "Normal / 100"
+      },
+      "explanation": "这里只记录菜单关闭后的模式。它是配色合成#20，不是尚待核对的四层Composite #12；试调过程不代表混合模式动画。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course05_0252.png",
+      "sha256": "7cc5c14458047908f18ed891ba0a09d6eeb92e5fdafcf2d56c23b98c40a29620"
+    },
+    {
+      "course": "course05",
+      "seconds": 260,
+      "node": "Composite #20",
+      "visible_values": {
+        "Layer 1": "Normal / 100",
+        "Layer 2": "Multiply / 100"
+      },
+      "explanation": "这里只记录菜单关闭后的模式。它是配色合成#20，不是尚待核对的四层Composite #12；试调过程不代表混合模式动画。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course05_0260.png",
+      "sha256": "e2346b8ec098528be37556f8335a9a664051734a96df6ce92f8bc85a900d8d5d"
+    },
+    {
+      "course": "course05",
+      "seconds": 276,
+      "node": "Composite #20",
+      "visible_values": {
+        "Layer 1": "Normal / 100",
+        "Layer 2": "Screen / 100"
+      },
+      "explanation": "这里只记录菜单关闭后的模式。它是配色合成#20，不是尚待核对的四层Composite #12；试调过程不代表混合模式动画。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course05_0276.png",
+      "sha256": "c8d8b068b8fb0556d354ed0c775d0b3cb17f81df8099ab5515583a356a49d420"
+    },
+    {
+      "course": "course05",
+      "seconds": 324,
+      "node": "Composite #20",
+      "visible_values": {
+        "Layer 1": "Normal / 100",
+        "Layer 2": "Overlay / 100"
+      },
+      "explanation": "这里只记录菜单关闭后的模式。它是配色合成#20，不是尚待核对的四层Composite #12；试调过程不代表混合模式动画。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course05_0324.png",
+      "sha256": "0f1d860724c9856943946c45a6055d6aaef41868b928a180b2289ab1c1f6c24d"
+    },
+    {
+      "course": "course05",
+      "seconds": 332,
+      "node": "Composite #20",
+      "visible_values": {
+        "Layer 1": "Normal / 100",
+        "Layer 2": "Soft Light / 100"
+      },
+      "explanation": "这里只记录菜单关闭后的模式。它是配色合成#20，不是尚待核对的四层Composite #12；试调过程不代表混合模式动画。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course05_0332.png",
+      "sha256": "91efb2662080ad59025a3754534311da59d2bd95ba7c0527ae5706daf9c7b4ad"
+    },
+    {
+      "course": "course05",
+      "seconds": 340,
+      "node": "Composite #20",
+      "visible_values": {
+        "Layer 1": "Normal / 100",
+        "Layer 2": "Lighten / 100"
+      },
+      "explanation": "这里只记录菜单关闭后的模式。它是配色合成#20，不是尚待核对的四层Composite #12；试调过程不代表混合模式动画。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course05_0340.png",
+      "sha256": "4b04d62c3825285c1a104d4fffe345447997114030a4eb40751be33b4ea11537"
+    }
+  ],
+  "historical_record": {
+    "file": "/classroom/course-assets/rain-opacity-followup/evidence/Course05_Native_Readback.json",
+    "sha256": "248b7050b37e321e5ca753ae3b7b9a6692510d856101d55f256b8d7d5a48bfa7"
+  },
+  "native_comparison": {
+    "opacity_ramp_name": "21_Radial_Opacity_SOURCE_black83_PARTIAL_white36",
+    "saved_flag_entries": 20,
+    "unique_saved_position_rgb": [
+      [
+        0,
+        [
+          255.0,
+          255.0,
+          255.0
+        ]
+      ],
+      [
+        36.0,
+        [
+          255.0,
+          255.0,
+          255.0
+        ]
+      ],
+      [
+        83.0,
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      [
+        100,
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    ],
+    "repeated_entries": 16,
+    "source_selected_flags": [
+      [
+        380,
+        0,
+        [
+          255,
+          255,
+          255
+        ]
+      ],
+      [
+        385,
+        100,
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        391,
+        36,
+        [
+          255,
+          255,
+          255
+        ]
+      ],
+      [
+        397,
+        83,
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    ],
+    "conclusion": "The four distinct historical position/color pairs have timestamped source support. Their joint final persistence remains INFERRED; repeated native endpoint entries are not shown by the source and require cleanup/verification after MAX resumes. No native change occurred."
+  },
+  "evidence_gaps": {
+    "Gradient16_17": "Visible in the Course05 opening graph, but parameter panels not exposed in this sampled review; exact flags remain unverified.",
+    "Composite12": "Opening four-layer wiring visible; final layer modes/opacities not exposed in reviewed panels. Composite20 trials do not fill this gap.",
+    "recording_boundary": "Visible graph and screen-clock discontinuity supports a gap between sampled stages; it is not proof of the exact omitted steps or duration."
+  },
+  "next": [
+    "Avoid repeating this sampled search as if Gradient16/17 were newly unresolved; retain SUPPLEMENT until direct source/native evidence is available.",
+    "Inspect source Course04 unresolved Gradient6 black29 and late Waves9; complete remaining source-stage comparisons.",
+    "On explicit MAX resume: apply verified source parameters, eliminate redundant ramp endpoints, and independently reopen/read back; camera/light/geometry/animation and all7assignment gates remain pending."
+  ],
+  "MAX_app_input_performed": false,
+  "new_MAX_files": 0,
+  "continuous_playback_verified": false,
+  "published": false,
+  "full_assignment_acceptance": "0/7"
+}

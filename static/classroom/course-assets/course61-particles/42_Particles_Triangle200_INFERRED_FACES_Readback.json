@@ -1,0 +1,500 @@
+{
+  "file": "[本机资料路径]",
+  "sha256": "edab77cb5a744cb3acd6e37f85a72e7db890270e8097a9e9cd1dadfd1f41cc6a",
+  "save_reopen_equal": true,
+  "slash_unchanged": true,
+  "data": {
+    "Course61_PFSource": {
+      "Enable_Particles": "True",
+      "Logo_Size": "49.09299850463867",
+      "Emitter_Type": "0",
+      "Emitter_Length": "50.0",
+      "Emitter_Width": "50.0",
+      "Emitter_Height": "0.009999999776482582",
+      "Show_Logo": "True",
+      "Show_Emitter": "True",
+      "Quantity_Viewport": "100.0",
+      "Quantity_Render": "100.0",
+      "Select_By_Particle_ID": "1",
+      "Clear_Selection": "False",
+      "Selected_Particles": "#()",
+      "Selection_Level": "0",
+      "Particle_Amount_Limit": "100000",
+      "Integration_for_Viewport": "0",
+      "Integration_for_Render": "0",
+      "Enable_Script_for_Every_Step_Update": "False",
+      "Use_File_for_Every_Step_Update": "False",
+      "Every_Step_Update_Script_File": null,
+      "Enable_Script_for_Final_Step_Update": "False",
+      "Use_File_for_Final_Step_Update": "False",
+      "Final_Step_Update_Script_File": null,
+      "X_Coord": "50",
+      "Y_Coord": "20",
+      "Z_Order": "0",
+      "width": "180",
+      "Course61_Render": "Render ",
+      "Course61_EmitEvent": "Event ",
+      "actions": [
+        "Course61_Render"
+      ]
+    },
+    "Course61_EmitEvent": {
+      "X_Coord": "50",
+      "Y_Coord": "140",
+      "Z_Order": "0",
+      "width": "180",
+      "collapsed": "0",
+      "inherit": "1",
+      "Priority": "0",
+      "Course61_Birth": "Birth ",
+      "Course61_PositionObject": "Position Object ",
+      "Course61_Triangle": "Shape ",
+      "Course61_Display": "Display ",
+      "actions": [
+        "Course61_Birth",
+        "Course61_PositionObject",
+        "Course61_Triangle",
+        "Course61_Display"
+      ]
+    },
+    "Course61_Birth": {
+      "Emit_Start": "4160",
+      "Emit_Stop": "7680",
+      "type": "0",
+      "amount": "200",
+      "Subframe_Sampling": "True",
+      "Rate": "60.0"
+    },
+    "Course61_PositionObject": {
+      "Lock_On_Emitter": "False",
+      "Inherit_Emitter_Movement": "True",
+      "multiplier": "10.0",
+      "variation": "10.0",
+      "Emitter_Objects": "#($Editable_Poly:Sward_Mesh @ [295.322876,-350.832397,155.000000])",
+      "Animated_Shape": "False",
+      "Subframe_Sampling": "False",
+      "location": "7",
+      "Use_Surface_Offset": "False",
+      "Surface_Offset_Minimum": "-1.0",
+      "Surface_Offset_Maximum": "1.0",
+      "Density_By_Emitter_Material": "False",
+      "Density_Type": "0",
+      "Use_Sub_Material": "False",
+      "Material_ID": "1",
+      "Apart_Placement": "False",
+      "Apart_Distance": "1.0",
+      "Distinct_Points_Only": "False",
+      "Total_Distinct_Points": "10",
+      "delete": "False",
+      "Random_Seed": "12345",
+      "Maximum_Number_of_Attempts": "100"
+    },
+    "Course61_Triangle": {
+      "Dimension_Type": "0",
+      "Type_2D": "19",
+      "Type_3D": "0",
+      "size": "10.0",
+      "Use_Scale": "False",
+      "Scale_Value": "100.0",
+      "Scale_Variation": "0.0",
+      "Random_Multi_Shape_Order": "True",
+      "Random_Seed": "23232",
+      "Generate_Mapping_Coords": "False",
+      "Fit_Mapping": "True"
+    },
+    "Course61_Display": {
+      "type": "6",
+      "visible": "100.0",
+      "color": "(color 150 45 225)",
+      "Show_Numbering": "False",
+      "Selected_Type": "2"
+    },
+    "Course61_Render": {
+      "type": "2",
+      "visible": "100.0",
+      "Split_Type": "0",
+      "Mesh_Count": "10000",
+      "Particles_Per_Mesh": "1000"
+    },
+    "emitter_face_selection": "#{8..9, 14, 17, 39..40, 42, 45}",
+    "initial_event": "Course61_EmitEvent"
+  },
+  "simulation_samples": [
+    {
+      "frame": 0,
+      "alive": 0,
+      "generated": 0,
+      "particles": []
+    },
+    {
+      "frame": 25,
+      "alive": 0,
+      "generated": 0,
+      "particles": []
+    },
+    {
+      "frame": 26,
+      "alive": 1,
+      "generated": 1,
+      "particles": [
+        {
+          "id": 1,
+          "age": "0f",
+          "position": [
+            118.41512298583984,
+            250.64796447753906,
+            140.52476501464844
+          ],
+          "scale": 11.547080039978027,
+          "shape_vertices": 3,
+          "shape_faces": 1
+        }
+      ]
+    },
+    {
+      "frame": 30,
+      "alive": 37,
+      "generated": 37,
+      "particles": [
+        {
+          "id": 1,
+          "age": "4f",
+          "position": [
+            118.41667938232422,
+            250.6361846923828,
+            140.5290985107422
+          ],
+          "scale": 11.547080039978027,
+          "shape_vertices": 3,
+          "shape_faces": 1
+        },
+        {
+          "id": 2,
+          "age": "3.8875f",
+          "position": [
+            39.770545959472656,
+            227.44215393066406,
+            146.65989685058594
+          ],
+          "scale": 11.547080039978027,
+          "shape_vertices": 3,
+          "shape_faces": 1
+        },
+        {
+          "id": 3,
+          "age": "3.78125f",
+          "position": [
+            56.42699432373047,
+            240.7432098388672,
+            145.99319458007812
+          ],
+          "scale": 11.547080039978027,
+          "shape_vertices": 3,
+          "shape_faces": 1
+        },
+        {
+          "id": 4,
+          "age": "3.66875f",
+          "position": [
+            77.1985855102539,
+            246.15065002441406,
+            144.0228271484375
+          ],
+          "scale": 11.547080039978027,
+          "shape_vertices": 3,
+          "shape_faces": 1
+        }
+      ]
+    },
+    {
+      "frame": 36,
+      "alive": 91,
+      "generated": 91,
+      "particles": [
+        {
+          "id": 1,
+          "age": "10f",
+          "position": [
+            118.41901397705078,
+            250.61851501464844,
+            140.5355987548828
+          ],
+          "scale": 11.547080039978027,
+          "shape_vertices": 3,
+          "shape_faces": 1
+        },
+        {
+          "id": 2,
+          "age": "9.8875f",
+          "position": [
+            37.92401885986328,
+            227.70445251464844,
+            148.13059997558594
+          ],
+          "scale": 11.547080039978027,
+          "shape_vertices": 3,
+          "shape_faces": 1
+        },
+        {
+          "id": 3,
+          "age": "9.78125f",
+          "position": [
+            53.780296325683594,
+            242.08363342285156,
+            147.62310791015625
+          ],
+          "scale": 11.547080039978027,
+          "shape_vertices": 3,
+          "shape_faces": 1
+        },
+        {
+          "id": 4,
+          "age": "9.66875f",
+          "position": [
+            76.39603424072266,
+            246.84828186035156,
+            144.43408203125
+          ],
+          "scale": 11.547080039978027,
+          "shape_vertices": 3,
+          "shape_faces": 1
+        }
+      ]
+    },
+    {
+      "frame": 48,
+      "alive": 200,
+      "generated": 200,
+      "particles": [
+        {
+          "id": 1,
+          "age": "22f",
+          "position": [
+            118.4236831665039,
+            250.5831756591797,
+            140.54859924316406
+          ],
+          "scale": 11.547080039978027,
+          "shape_vertices": 3,
+          "shape_faces": 1
+        },
+        {
+          "id": 2,
+          "age": "21.8875f",
+          "position": [
+            34.23096466064453,
+            228.2290496826172,
+            151.07200622558594
+          ],
+          "scale": 11.547080039978027,
+          "shape_vertices": 3,
+          "shape_faces": 1
+        },
+        {
+          "id": 3,
+          "age": "21.7812f",
+          "position": [
+            48.486900329589844,
+            244.7644805908203,
+            150.8829345703125
+          ],
+          "scale": 11.547080039978027,
+          "shape_vertices": 3,
+          "shape_faces": 1
+        },
+        {
+          "id": 4,
+          "age": "21.6688f",
+          "position": [
+            74.79093170166016,
+            248.24354553222656,
+            145.256591796875
+          ],
+          "scale": 11.547080039978027,
+          "shape_vertices": 3,
+          "shape_faces": 1
+        }
+      ]
+    },
+    {
+      "frame": 53,
+      "alive": 200,
+      "generated": 200,
+      "particles": [
+        {
+          "id": 1,
+          "age": "27f",
+          "position": [
+            118.42562866210938,
+            250.56845092773438,
+            140.55401611328125
+          ],
+          "scale": 11.547080039978027,
+          "shape_vertices": 3,
+          "shape_faces": 1
+        },
+        {
+          "id": 2,
+          "age": "26.8875f",
+          "position": [
+            32.69219207763672,
+            228.4476318359375,
+            152.29759216308594
+          ],
+          "scale": 11.547080039978027,
+          "shape_vertices": 3,
+          "shape_faces": 1
+        },
+        {
+          "id": 3,
+          "age": "26.7812f",
+          "position": [
+            46.28131866455078,
+            245.88150024414062,
+            152.24119567871094
+          ],
+          "scale": 11.547080039978027,
+          "shape_vertices": 3,
+          "shape_faces": 1
+        },
+        {
+          "id": 4,
+          "age": "26.6688f",
+          "position": [
+            74.12213897705078,
+            248.8249053955078,
+            145.59930419921875
+          ],
+          "scale": 11.547080039978027,
+          "shape_vertices": 3,
+          "shape_faces": 1
+        }
+      ]
+    },
+    {
+      "frame": 70,
+      "alive": 200,
+      "generated": 200,
+      "particles": [
+        {
+          "id": 1,
+          "age": "44f",
+          "position": [
+            118.43224334716797,
+            250.5183868408203,
+            140.5724334716797
+          ],
+          "scale": 11.547080039978027,
+          "shape_vertices": 3,
+          "shape_faces": 1
+        },
+        {
+          "id": 2,
+          "age": "43.8875f",
+          "position": [
+            27.46039390563965,
+            229.19081115722656,
+            156.46458435058594
+          ],
+          "scale": 11.547080039978027,
+          "shape_vertices": 3,
+          "shape_faces": 1
+        },
+        {
+          "id": 3,
+          "age": "43.7812f",
+          "position": [
+            38.78234100341797,
+            249.6793670654297,
+            156.85928344726562
+          ],
+          "scale": 11.547080039978027,
+          "shape_vertices": 3,
+          "shape_faces": 1
+        },
+        {
+          "id": 4,
+          "age": "43.6688f",
+          "position": [
+            71.8482437133789,
+            250.80152893066406,
+            146.7645263671875
+          ],
+          "scale": 11.547080039978027,
+          "shape_vertices": 3,
+          "shape_faces": 1
+        }
+      ]
+    },
+    {
+      "frame": 100,
+      "alive": 200,
+      "generated": 200,
+      "particles": [
+        {
+          "id": 1,
+          "age": "74f",
+          "position": [
+            118.44391632080078,
+            250.43003845214844,
+            140.6049346923828
+          ],
+          "scale": 11.547080039978027,
+          "shape_vertices": 3,
+          "shape_faces": 1
+        },
+        {
+          "id": 2,
+          "age": "73.8875f",
+          "position": [
+            18.227815628051758,
+            230.50230407714844,
+            163.81809997558594
+          ],
+          "scale": 11.547080039978027,
+          "shape_vertices": 3,
+          "shape_faces": 1
+        },
+        {
+          "id": 3,
+          "age": "73.7812f",
+          "position": [
+            25.5488224029541,
+            256.3814697265625,
+            165.00885009765625
+          ],
+          "scale": 11.547080039978027,
+          "shape_vertices": 3,
+          "shape_faces": 1
+        },
+        {
+          "id": 4,
+          "age": "73.6687f",
+          "position": [
+            67.83548736572266,
+            254.28968811035156,
+            148.82080078125
+          ],
+          "scale": 11.547080039978027,
+          "shape_vertices": 3,
+          "shape_faces": 1
+        }
+      ]
+    }
+  ],
+  "video_seconds": [
+    2480,
+    2532,
+    2704,
+    2724,
+    2744
+  ],
+  "classification": "VIDEO_VISIBLE operator parameters;INFERRED emitter polygon IDs;SOURCE_ASSISTED motion;SUPPLEMENT grouped native scripts and event layout",
+  "emitter_selection_note": "Video2480 shows8 selected blade bevel polygons. IDs8,9,14,17,39,40,42,45 inferred by matching source blade bevel geometry; exact teacher IDs not visible. Geometry unchanged.",
+  "not_claimed": [
+    "Exact mouse chronology",
+    "Star/ShapeInstance/Spin/material finished",
+    "Final assignment acceptance"
+  ],
+  "final_assignment_pass": false
+}

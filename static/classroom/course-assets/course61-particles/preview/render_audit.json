@@ -1,0 +1,282 @@
+{
+  "frames": [
+    {
+      "frame": 24,
+      "alpha_nonzero_pixels": 548,
+      "alpha_partial_pixels": 237
+    },
+    {
+      "frame": 25,
+      "alpha_nonzero_pixels": 541,
+      "alpha_partial_pixels": 220
+    },
+    {
+      "frame": 26,
+      "alpha_nonzero_pixels": 568,
+      "alpha_partial_pixels": 239
+    },
+    {
+      "frame": 27,
+      "alpha_nonzero_pixels": 580,
+      "alpha_partial_pixels": 253
+    },
+    {
+      "frame": 28,
+      "alpha_nonzero_pixels": 664,
+      "alpha_partial_pixels": 331
+    },
+    {
+      "frame": 29,
+      "alpha_nonzero_pixels": 1035,
+      "alpha_partial_pixels": 649
+    },
+    {
+      "frame": 30,
+      "alpha_nonzero_pixels": 1864,
+      "alpha_partial_pixels": 1478
+    },
+    {
+      "frame": 31,
+      "alpha_nonzero_pixels": 4891,
+      "alpha_partial_pixels": 4521
+    },
+    {
+      "frame": 32,
+      "alpha_nonzero_pixels": 8620,
+      "alpha_partial_pixels": 8220
+    },
+    {
+      "frame": 33,
+      "alpha_nonzero_pixels": 11408,
+      "alpha_partial_pixels": 11018
+    },
+    {
+      "frame": 34,
+      "alpha_nonzero_pixels": 11459,
+      "alpha_partial_pixels": 11021
+    },
+    {
+      "frame": 35,
+      "alpha_nonzero_pixels": 10671,
+      "alpha_partial_pixels": 10250
+    },
+    {
+      "frame": 36,
+      "alpha_nonzero_pixels": 10707,
+      "alpha_partial_pixels": 10307
+    },
+    {
+      "frame": 37,
+      "alpha_nonzero_pixels": 10922,
+      "alpha_partial_pixels": 10524
+    },
+    {
+      "frame": 38,
+      "alpha_nonzero_pixels": 11043,
+      "alpha_partial_pixels": 10629
+    },
+    {
+      "frame": 39,
+      "alpha_nonzero_pixels": 11086,
+      "alpha_partial_pixels": 10674
+    },
+    {
+      "frame": 40,
+      "alpha_nonzero_pixels": 11752,
+      "alpha_partial_pixels": 11342
+    },
+    {
+      "frame": 41,
+      "alpha_nonzero_pixels": 11728,
+      "alpha_partial_pixels": 11327
+    },
+    {
+      "frame": 42,
+      "alpha_nonzero_pixels": 12031,
+      "alpha_partial_pixels": 11630
+    },
+    {
+      "frame": 43,
+      "alpha_nonzero_pixels": 11656,
+      "alpha_partial_pixels": 11248
+    },
+    {
+      "frame": 44,
+      "alpha_nonzero_pixels": 11893,
+      "alpha_partial_pixels": 11493
+    },
+    {
+      "frame": 45,
+      "alpha_nonzero_pixels": 11901,
+      "alpha_partial_pixels": 11509
+    },
+    {
+      "frame": 46,
+      "alpha_nonzero_pixels": 11482,
+      "alpha_partial_pixels": 11066
+    },
+    {
+      "frame": 47,
+      "alpha_nonzero_pixels": 11874,
+      "alpha_partial_pixels": 11472
+    },
+    {
+      "frame": 48,
+      "alpha_nonzero_pixels": 9989,
+      "alpha_partial_pixels": 9574
+    },
+    {
+      "frame": 49,
+      "alpha_nonzero_pixels": 4611,
+      "alpha_partial_pixels": 4204
+    },
+    {
+      "frame": 50,
+      "alpha_nonzero_pixels": 1190,
+      "alpha_partial_pixels": 818
+    },
+    {
+      "frame": 51,
+      "alpha_nonzero_pixels": 728,
+      "alpha_partial_pixels": 573
+    },
+    {
+      "frame": 52,
+      "alpha_nonzero_pixels": 545,
+      "alpha_partial_pixels": 508
+    },
+    {
+      "frame": 53,
+      "alpha_nonzero_pixels": 553,
+      "alpha_partial_pixels": 468
+    },
+    {
+      "frame": 54,
+      "alpha_nonzero_pixels": 932,
+      "alpha_partial_pixels": 500
+    },
+    {
+      "frame": 55,
+      "alpha_nonzero_pixels": 409,
+      "alpha_partial_pixels": 346
+    },
+    {
+      "frame": 56,
+      "alpha_nonzero_pixels": 554,
+      "alpha_partial_pixels": 339
+    },
+    {
+      "frame": 57,
+      "alpha_nonzero_pixels": 587,
+      "alpha_partial_pixels": 327
+    },
+    {
+      "frame": 58,
+      "alpha_nonzero_pixels": 554,
+      "alpha_partial_pixels": 300
+    },
+    {
+      "frame": 59,
+      "alpha_nonzero_pixels": 476,
+      "alpha_partial_pixels": 265
+    },
+    {
+      "frame": 60,
+      "alpha_nonzero_pixels": 263,
+      "alpha_partial_pixels": 199
+    },
+    {
+      "frame": 61,
+      "alpha_nonzero_pixels": 569,
+      "alpha_partial_pixels": 378
+    },
+    {
+      "frame": 62,
+      "alpha_nonzero_pixels": 623,
+      "alpha_partial_pixels": 290
+    },
+    {
+      "frame": 63,
+      "alpha_nonzero_pixels": 610,
+      "alpha_partial_pixels": 289
+    },
+    {
+      "frame": 64,
+      "alpha_nonzero_pixels": 237,
+      "alpha_partial_pixels": 127
+    },
+    {
+      "frame": 65,
+      "alpha_nonzero_pixels": 245,
+      "alpha_partial_pixels": 139
+    },
+    {
+      "frame": 66,
+      "alpha_nonzero_pixels": 115,
+      "alpha_partial_pixels": 86
+    },
+    {
+      "frame": 67,
+      "alpha_nonzero_pixels": 133,
+      "alpha_partial_pixels": 73
+    },
+    {
+      "frame": 68,
+      "alpha_nonzero_pixels": 99,
+      "alpha_partial_pixels": 63
+    },
+    {
+      "frame": 69,
+      "alpha_nonzero_pixels": 71,
+      "alpha_partial_pixels": 53
+    },
+    {
+      "frame": 70,
+      "alpha_nonzero_pixels": 72,
+      "alpha_partial_pixels": 48
+    },
+    {
+      "frame": 71,
+      "alpha_nonzero_pixels": 72,
+      "alpha_partial_pixels": 49
+    },
+    {
+      "frame": 72,
+      "alpha_nonzero_pixels": 69,
+      "alpha_partial_pixels": 42
+    },
+    {
+      "frame": 73,
+      "alpha_nonzero_pixels": 68,
+      "alpha_partial_pixels": 44
+    },
+    {
+      "frame": 74,
+      "alpha_nonzero_pixels": 64,
+      "alpha_partial_pixels": 34
+    },
+    {
+      "frame": 75,
+      "alpha_nonzero_pixels": 73,
+      "alpha_partial_pixels": 50
+    }
+  ],
+  "native_frames": 52,
+  "resolution": [
+    600,
+    400
+  ],
+  "alpha_present_all_frames": true,
+  "visual_review": "All52frames reviewed in6contact sheets. Raw34 additionally inspected. Colored slash follows sword;yellow stars emit,trail,shrink and disappear. No obvious missing frames or camera-edge clipping at600x400. Low-AA preview noise and dark sword remain;not final visual acceptance.",
+  "final_assignment_pass": false,
+  "contact_sheets_reviewed": [
+    "/classroom/course-assets/course61-particles/preview/contact_1.jpg.webp",
+    "/classroom/course-assets/course61-particles/preview/contact_2.jpg.webp",
+    "/classroom/course-assets/course61-particles/preview/contact_3.jpg.webp",
+    "/classroom/course-assets/course61-particles/preview/contact_4.jpg.webp",
+    "/classroom/course-assets/course61-particles/preview/contact_5.jpg.webp",
+    "/classroom/course-assets/course61-particles/preview/contact_6.jpg.webp"
+  ],
+  "alpha_on_image_edges_frames": [],
+  "continuous_playback_reviewed": false
+}

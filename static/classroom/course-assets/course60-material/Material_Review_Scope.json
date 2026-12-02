@@ -1,0 +1,39 @@
+{
+  "checked_at": "2026-11-11T06:07:00+08:00",
+  "video": "[本机资料路径]",
+  "method": "Sampled frames and enlarged parameter crops; not continuous playback",
+  "verified_initial_values": {
+    "1165": "Base0",
+    "1168": "Specular0 typed",
+    "1176_1182": "Emission still0",
+    "1185": "Emission1 typed",
+    "1205": "Gradient Ramp connected to emission_color"
+  },
+  "gradient_visible_values": {
+    "1538": "W Angle90; default three flags",
+    "1544_1546": "black27",
+    "1548_1550": "white60",
+    "1552": "new stop65 initially white",
+    "1556": "endpoint100 black",
+    "1562_1570": "right black65 to61",
+    "1572_1580": "gray50 to54; RGB displays128 (native default127.5)",
+    "1588_1592": "U/V Tile off"
+  },
+  "checkpoint_method": "Three stops added through native UI; colors and rounded positions applied as grouped native checkpoints. Exact teacher color-dialog and drag chronology is not claimed.",
+  "precision": "Stop positions reproduce displayed integers. Hidden source decimals were not substituted. Internal float readback may differ by about0.000004.",
+  "classification": "VIDEO_VISIBLE material values; grouped checkpoint implementation SUPPLEMENT; inherited UV INFERRED; sword motion SOURCE_ASSISTED",
+  "animation_review": {
+    "sampled_panels": "1630–2130 at10-second intervals, including last three contact sheets reviewed",
+    "warning": "Values visible during scrubbing or spinner editing may be transient or stale. Frame/value pairing and final key values are not yet verified. No V Offset animation has been added.",
+    "late_observations": "2080 s frame29 shows0.584;2090 s frame28 shows0.606;2100 s frame27 shows0.623;2110–2120 show0.633, requiring finer timeline review."
+  },
+  "remaining": [
+    "V Offset keyframe reproduction and final key verification",
+    "Composite/Noise",
+    "Particles and full effect",
+    "Exact teacher chronology and full rubric acceptance"
+  ],
+  "historical_errors": "gradient_flags_error.txt was an incorrect numSubs assertion; material_roundtrip_error.txt predates initializing the Unwrap modifier for evaluation. Both are superseded by successful Material_Roundtrip_Verification.json.",
+  "final_assignment_pass": false,
+  "UV_direction_erratum": "2026-11-11更正：后续动画渲染发现原UV长向V朝向推断相反。19阶段采用V＝1−V修正，保留U、面索引、几何与动画。此前保存重开与拓扑检查证明数据一致，不证明亮带与剑运动方向一致。11–18保留为历史检查点，请从19继续。"
+}

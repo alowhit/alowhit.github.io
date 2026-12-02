@@ -1,0 +1,415 @@
+{
+  "source_video": "[本机资料路径]",
+  "source_video_sha256": "6abfbf8cd598001c322c5ea2169b3fb51c037d8562e78baec2483567e9ce3527",
+  "checked_at": "2026-11-11T12:12:38.623172+08:00",
+  "status": "Partial later-stage survey, not an exact reconstruction specification",
+  "review_groups": [
+    {
+      "files": [
+        "dense_1830_3150_60_1.jpg",
+        "dense_1830_3150_60_2.jpg",
+        "dense_1830_3150_60_3.jpg",
+        "dense_1830_3150_60_4.jpg"
+      ],
+      "seconds": [
+        1830,
+        1890,
+        1950,
+        2010,
+        2070,
+        2130,
+        2190,
+        2250,
+        2310,
+        2370,
+        2430,
+        2490,
+        2550,
+        2610,
+        2670,
+        2730,
+        2790,
+        2850,
+        2910,
+        2970,
+        3030,
+        3090,
+        3150
+      ],
+      "scope": "full-frame contact sheets; broad survey only"
+    },
+    {
+      "files": [
+        "cellular_smoke_1.png",
+        "cellular_smoke_2.png",
+        "cellular_smoke_3.png",
+        "cellular_smoke_4.png",
+        "cellular_smoke_5.png",
+        "cellular_smoke_6.png",
+        "cellular_smoke_7.png"
+      ],
+      "seconds": [
+        1830,
+        1840,
+        1850,
+        1860,
+        1870,
+        1880,
+        1890,
+        1900,
+        1910,
+        1920,
+        1930,
+        1940,
+        1950,
+        1960,
+        1970,
+        1980,
+        1990,
+        2000,
+        2010,
+        2020,
+        2030,
+        2040,
+        2050,
+        2060,
+        2070,
+        2080,
+        2090,
+        2100,
+        2110,
+        2120,
+        2130,
+        2140,
+        2150,
+        2160,
+        2170,
+        2180,
+        2190,
+        2200,
+        2210,
+        2220
+      ],
+      "scope": "material parameter crops; timeline and some lower settings outside crop"
+    },
+    {
+      "files": [
+        "dense_2230_2670_20_1.jpg",
+        "dense_2230_2670_20_2.jpg",
+        "dense_2230_2670_20_3.jpg",
+        "dense_2230_2670_20_4.jpg"
+      ],
+      "seconds": [
+        2230,
+        2250,
+        2270,
+        2290,
+        2310,
+        2330,
+        2350,
+        2370,
+        2390,
+        2410,
+        2430,
+        2450,
+        2470,
+        2490,
+        2510,
+        2530,
+        2550,
+        2570,
+        2590,
+        2610,
+        2630,
+        2650,
+        2670
+      ],
+      "scope": "full-frame contact sheets; broad survey only"
+    },
+    {
+      "files": [
+        "1900_00.jpg",
+        "2010_00.jpg",
+        "2140_00.jpg",
+        "2210_00.jpg",
+        "3150_00.jpg"
+      ],
+      "seconds": [
+        1900,
+        2010,
+        2140,
+        2210,
+        3150
+      ],
+      "scope": "individual full frames"
+    }
+  ],
+  "implemented_in_MAX": false,
+  "continuous_playback_verified": false,
+  "final_assignment_pass": false,
+  "Cellular": {
+    "observations": [
+      {
+        "seconds": 1840,
+        "action": "Composite Layer3 present, Normal100% at this intermediate time"
+      },
+      {
+        "seconds": 1850,
+        "action": "Cellular selected; Explicit Map Channel1; U/V/W offsets0, tiling1, angles0; Blur1, Blur Offset0"
+      },
+      {
+        "seconds": 1860,
+        "action": "Chips selected; Size0.2, Spread0.5; Fractal off"
+      },
+      {
+        "seconds": 1870,
+        "action": "Size0.1 typed"
+      },
+      {
+        "seconds": 1890,
+        "action": "Fractal on; Iterations3; Adaptive on"
+      },
+      {
+        "seconds": 1900,
+        "action": "Division Color1 dialog shows Scene RGB0.5, Display RGB186; this is before the subsequent darker gray"
+      },
+      {
+        "seconds": 1910,
+        "action": "Division Color1 swatch darker; exact resulting numeric color still to inspect"
+      },
+      {
+        "seconds": 1920,
+        "action": "Spread0.54 transient"
+      },
+      {
+        "seconds": 1930,
+        "action": "Spread1.15"
+      },
+      {
+        "seconds": [
+          1950,
+          1960
+        ],
+        "action": "V Tiling0.5; Size0.1; Chips, Fractal and Adaptive enabled; Iterations3; Spread1.15"
+      },
+      {
+        "seconds": 2130,
+        "action": "V Offset5.0 transient with animation indicators"
+      },
+      {
+        "seconds": 2140,
+        "action": "Frame100 and Auto Key visibly on; V Offset-5.0"
+      },
+      {
+        "seconds": [
+          2210,
+          2220
+        ],
+        "action": "V Offset-5.0, W Offset-0.5; fullframe2210 confirms frame100 and Auto Key on"
+      }
+    ],
+    "limits": [
+      "Exact darker Division Color1 and lower settings need denser inspection.",
+      "Frame0 values and generated animation key/tangent details not verified."
+    ]
+  },
+  "Smoke": {
+    "observations": [
+      {
+        "seconds": 1970,
+        "action": "Smoke selected; source Object XYZ, Size101.6, Iterations5, Exponent1.5, Phase0"
+      },
+      {
+        "seconds": 1980,
+        "action": "source changed to Explicit Map Channel1; U/V/W offsets0, tiling1, angles0"
+      },
+      {
+        "seconds": 1990,
+        "action": "Size0.1 typed"
+      },
+      {
+        "seconds": [
+          2000,
+          2010
+        ],
+        "action": "Iterations2; Exponent1.5; Phase0; black Color1, white Color2"
+      },
+      {
+        "seconds": 2160,
+        "action": "Exponent3.0, Size0.1, Iterations2"
+      },
+      {
+        "seconds": [
+          2170,
+          2180
+        ],
+        "action": "V Offset-8.0 with animation indicators"
+      },
+      {
+        "seconds": 2190,
+        "action": "Phase1.0 with animation indicators; V Offset-8.0"
+      }
+    ],
+    "limits": [
+      "Exact key times and interpolation still to verify with full-frame/dense timeline evidence."
+    ]
+  },
+  "Composite": {
+    "wire_evidence_seconds": [
+      2010,
+      2210
+    ],
+    "wire": "Gradient Ramp Layer1, Falloff Layer2, Cellular Layer3, Smoke Layer4 -> opacity at these times",
+    "layer_modes": {
+      "2020": "Layer1 Normal; Layer2 Multiply; Layer3 Multiply; Layer4 dropdown open, no settled value recorded",
+      "2030_2050": "Layer4 localized label 聚光灯混合; English UI label unverified",
+      "2060": "Layer4 Overlay",
+      "2070": "Layer4 Hard Light; corrected from earlier Soft Light transcription by Maps_Animation_Video_Evidence.json",
+      "2080": "Layer4 Color Burn",
+      "2090": "Layer4 Darken",
+      "2065": "Layer4 Soft Light"
+    },
+    "limits": "These are trials. Later additions/reordering around2620–2670 mean2090 is not asserted as final overall mode."
+  },
+  "later_survey": [
+    {
+      "seconds": [
+        2230,
+        2250,
+        2310,
+        2330,
+        2350,
+        2370,
+        2390,
+        2410,
+        2430,
+        2450,
+        2470,
+        2490,
+        2510,
+        2530,
+        2550,
+        2570,
+        2590,
+        2610
+      ],
+      "finding": "Teacher scrubs animation and edits Gradient Ramp while checking renders. Exact animated offsets/flag values/key times not yet transcribed."
+    },
+    {
+      "seconds": [
+        2630,
+        2650,
+        2670
+      ],
+      "finding": "Composite now has five layers and a Color map is added; exact reorder/modes and animation need denser inspection."
+    },
+    {
+      "seconds": [
+        2850,
+        2910,
+        2970
+      ],
+      "finding": "Deformation curve editing visible; earlier evidence identifies this interval as Twist Deformation. Exact values/types/tangents not yet verified here."
+    },
+    {
+      "seconds": 3150,
+      "finding": "TurboSmooth still retained above Unwrap UVW/Edit Poly/Loft. Iterations now2; Render Iterations disabled with0; Smooth Result on. This supersedes any assumption that initial Iterations1 is the final setting."
+    }
+  ],
+  "next_review": [
+    "1895–1910 Division Color1 exact value",
+    "2110–2225 map animation timing and keys",
+    "2230–2620 Gradient Ramp animation and flag changes",
+    "2620–2690 Composite reorder and Color map",
+    "2690–3005 Twist curve values/types/handles",
+    "3005–3160 TurboSmooth1->2 transition and final settings"
+  ],
+  "limits": [
+    "Survey contact sheets do not establish every operation between samples.",
+    "All renders shown in these images are teacher reference renders, not our output.",
+    "MAX checkpoints remain01–18. Full all-course acceptance remains0/7."
+  ],
+  "evidence_files": [
+    {
+      "file": "1900_00.jpg",
+      "sha256": "38a4fbbcc67e293ac70debd8d19d18dc37cde00a34fe30f53d752e1667048966"
+    },
+    {
+      "file": "2010_00.jpg",
+      "sha256": "a97f78d7b4856ca93b9ad1c7c893f7e3634176f0bb0f0d893ef90989989d8adc"
+    },
+    {
+      "file": "2140_00.jpg",
+      "sha256": "748af9db7631b29fb49d1678d9a1a6ba412246743788ab8f811c4afa10c1e0b6"
+    },
+    {
+      "file": "2210_00.jpg",
+      "sha256": "f8186db3241607c07271f8ec6193a0b0afb55846b15e0380deb65c670d1863e7"
+    },
+    {
+      "file": "3150_00.jpg",
+      "sha256": "be2bd8faa54a4e51726308a8557b928e0c0fbe6372164d9b45269015a5fb7277"
+    },
+    {
+      "file": "cellular_smoke_1.png",
+      "sha256": "cb17530acb68e61e16bbc2d6cff062c409fa51771a0ad570c4a6fbd2da896b74"
+    },
+    {
+      "file": "cellular_smoke_2.png",
+      "sha256": "9ea763eb43611f4b7eb7910f28855abd789832cf8b3c5f890bc47385ad664817"
+    },
+    {
+      "file": "cellular_smoke_3.png",
+      "sha256": "06b825480838a623ae3ce545aaf714d5ba6f62e4f189a9df2030ac781495bbe7"
+    },
+    {
+      "file": "cellular_smoke_4.png",
+      "sha256": "39cf7ebb6127e85be909b700a004de30a34dcc5b1a9e1522a09c8d2bd1284d75"
+    },
+    {
+      "file": "cellular_smoke_5.png",
+      "sha256": "2746fd54d71ca8b41c77f6eb6f99e1017211b1e0397be18ef07feffd50c01045"
+    },
+    {
+      "file": "cellular_smoke_6.png",
+      "sha256": "60d390b6f44c483301412556a00e15333566b0adc7be106eac1ce4cd268260c4"
+    },
+    {
+      "file": "cellular_smoke_7.png",
+      "sha256": "cd29874386ce8b365f79aeb1bd83ad7a39e23156e19986b2bc0c29e6d378c7bc"
+    },
+    {
+      "file": "dense_1830_3150_60_1.jpg",
+      "sha256": "be00540322d23672c6c6e4a2a817acf1fec7c09bcf4d80e10c407086effdacf0"
+    },
+    {
+      "file": "dense_1830_3150_60_2.jpg",
+      "sha256": "fd61e830ad3abaf61c2bf27a3b96ffd05bc579e0b8fd4e97a76c212d9c0c71c3"
+    },
+    {
+      "file": "dense_1830_3150_60_3.jpg",
+      "sha256": "f9300bcfbf929e1f9ff8b2ac32c994c174a65e3a343f1fbe2d3b841e513949fb"
+    },
+    {
+      "file": "dense_1830_3150_60_4.jpg",
+      "sha256": "bc49e4c491a91590ccc5788f0f7a95562afc9ba1bb11b2a34560ceb79387519b"
+    },
+    {
+      "file": "dense_2230_2670_20_1.jpg",
+      "sha256": "21595f1a65ef00b13d2f6585aa88c40cfe844ae8d19113db1d74be4986d3749f"
+    },
+    {
+      "file": "dense_2230_2670_20_2.jpg",
+      "sha256": "8d20552ae665c65f669d32d1bc0ecb9a1acc3a48e0768e63ec30f6e30cef88ef"
+    },
+    {
+      "file": "dense_2230_2670_20_3.jpg",
+      "sha256": "74b043b53302cfe69b14e5fcf25d1753410df8cefba9e8a6513ae791d930aa7d"
+    },
+    {
+      "file": "dense_2230_2670_20_4.jpg",
+      "sha256": "5b7a2e2ea2d7f2514227fc38be642cfd2fa190afdec8ca2439643fbe8f533db1"
+    }
+  ],
+  "refinement": "Material_Later_Refined_Evidence.json, Gradient_Animation_Video_Evidence.json and Maps_Animation_Video_Evidence.json supersede pending items and noted transcription errors; retain this report as historical survey."
+}

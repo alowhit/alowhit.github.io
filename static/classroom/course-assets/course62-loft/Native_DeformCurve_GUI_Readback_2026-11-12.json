@@ -1,0 +1,34 @@
+{
+  "checked_at": "2026-11-12",
+  "application": "Autodesk 3ds Max 2024",
+  "scene": "19_DeformCurve_Probe.max",
+  "scene_sha256": "535c38ccc1bffec1aebbb26b9cb2fb24064ed8853e6c9e46393d0b9fc6b7f4b53",
+  "method": "Native Loft Deformation curve dialogs; selected endpoint coordinates read from the UI status fields",
+  "scene_modified": false,
+  "curves": {
+    "Def_Scale_X": {
+      "visible_endpoints": [
+        { "position": 0.0, "value": 100.0 },
+        { "position": 100.0, "value": 100.0 }
+      ],
+      "visible_interior_points": 0,
+      "scope": "Endpoint coordinates were individually selected and read back. The open curve graph showed only the two endpoints."
+    },
+    "Def_Twist": {
+      "visible_endpoints": [
+        { "position": 0.0, "value": 0.0 },
+        { "position": 100.0, "value": 0.0 }
+      ],
+      "visible_interior_points": 0,
+      "scope": "Endpoint coordinates were individually selected and read back. The open curve graph showed only the two endpoints."
+    }
+  },
+  "not_verified": [
+    "Def_Scale_Y curve",
+    "endpoint and interior point tangent types",
+    "handle coordinates",
+    "teacher-verified curve values in the scene",
+    "continuous video playback"
+  ],
+  "result": "The reopened 19 probe is still at the default two-endpoint Scale X and Twist curves. Video-observed teacher points have not been implemented in MAX."
+}

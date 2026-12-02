@@ -1,0 +1,512 @@
+{
+  "file": "[本机资料路径]",
+  "sha256": "675fd7a2c0fac1bdaa18db196ab620dc750338a5c657d4e9804a7704251dbf3d",
+  "save_reopen_equal": true,
+  "slash_unchanged": true,
+  "data": {
+    "Course61_PFSource": {
+      "Enable_Particles": "True",
+      "Logo_Size": "49.09299850463867",
+      "Emitter_Type": "0",
+      "Emitter_Length": "50.0",
+      "Emitter_Width": "50.0",
+      "Emitter_Height": "0.009999999776482582",
+      "Show_Logo": "True",
+      "Show_Emitter": "True",
+      "Quantity_Viewport": "100.0",
+      "Quantity_Render": "100.0",
+      "Select_By_Particle_ID": "1",
+      "Clear_Selection": "False",
+      "Selected_Particles": "#()",
+      "Selection_Level": "0",
+      "Particle_Amount_Limit": "100000",
+      "Integration_for_Viewport": "0",
+      "Integration_for_Render": "0",
+      "Enable_Script_for_Every_Step_Update": "False",
+      "Use_File_for_Every_Step_Update": "False",
+      "Every_Step_Update_Script_File": null,
+      "Enable_Script_for_Final_Step_Update": "False",
+      "Use_File_for_Final_Step_Update": "False",
+      "Final_Step_Update_Script_File": null,
+      "X_Coord": "50",
+      "Y_Coord": "20",
+      "Z_Order": "0",
+      "width": "180",
+      "Course61_Render": "Render ",
+      "Course61_DeleteEvent": "Event ",
+      "Course61_EmitEvent": "Event ",
+      "actions": [
+        "Course61_Render"
+      ]
+    },
+    "Course61_EmitEvent": {
+      "X_Coord": "50",
+      "Y_Coord": "140",
+      "Z_Order": "0",
+      "width": "180",
+      "collapsed": "0",
+      "inherit": "1",
+      "Priority": "0",
+      "Course61_Birth": "Birth ",
+      "Course61_PositionObject": "Position Object ",
+      "Course61_StarInstance": "Shape Instance ",
+      "Course61_RandomRotation_DISABLED": "Rotation ",
+      "Course61_Spin720": "Spin ",
+      "Course61_Scale90": "Scale ",
+      "Course61_ScaleBelow10": "Scale Test ",
+      "Course61_Display": "Display ",
+      "actions": [
+        "Course61_Birth",
+        "Course61_PositionObject",
+        "Course61_StarInstance",
+        "Course61_RandomRotation_DISABLED",
+        "Course61_Spin720",
+        "Course61_Scale90",
+        "Course61_ScaleBelow10",
+        "Course61_Display"
+      ]
+    },
+    "Course61_Birth": {
+      "Emit_Start": "4160",
+      "Emit_Stop": "7680",
+      "type": "0",
+      "amount": "50",
+      "Subframe_Sampling": "True",
+      "Rate": "60.0"
+    },
+    "Course61_PositionObject": {
+      "Lock_On_Emitter": "False",
+      "Inherit_Emitter_Movement": "True",
+      "multiplier": "10.0",
+      "variation": "10.0",
+      "Emitter_Objects": "#($Editable_Poly:Sward_Mesh @ [295.322876,-350.832397,155.000000])",
+      "Animated_Shape": "False",
+      "Subframe_Sampling": "False",
+      "location": "7",
+      "Use_Surface_Offset": "False",
+      "Surface_Offset_Minimum": "-1.0",
+      "Surface_Offset_Maximum": "1.0",
+      "Density_By_Emitter_Material": "False",
+      "Density_Type": "0",
+      "Use_Sub_Material": "False",
+      "Material_ID": "1",
+      "Apart_Placement": "False",
+      "Apart_Distance": "1.0",
+      "Distinct_Points_Only": "False",
+      "Total_Distinct_Points": "10",
+      "delete": "False",
+      "Random_Seed": "12345",
+      "Maximum_Number_of_Attempts": "100"
+    },
+    "Course61_Triangle": {
+      "Dimension_Type": "0",
+      "Type_2D": "19",
+      "Type_3D": "0",
+      "size": "10.0",
+      "Use_Scale": "False",
+      "Scale_Value": "100.0",
+      "Scale_Variation": "0.0",
+      "Random_Multi_Shape_Order": "True",
+      "Random_Seed": "23232",
+      "Generate_Mapping_Coords": "False",
+      "Fit_Mapping": "True"
+    },
+    "Course61_Display": {
+      "type": "6",
+      "visible": "100.0",
+      "color": "(color 150 45 225)",
+      "Show_Numbering": "False",
+      "Selected_Type": "2"
+    },
+    "Course61_Render": {
+      "type": "2",
+      "visible": "100.0",
+      "Split_Type": "0",
+      "Mesh_Count": "10000",
+      "Particles_Per_Mesh": "1000"
+    },
+    "Course61_Scale90": {
+      "type": "4",
+      "X_Scale_Factor": "90.0",
+      "Y_Scale_Factor": "90.0",
+      "Z_Scale_Factor": "90.0",
+      "Constrain_Scale": "True",
+      "X_Scale_Variation": "0.0",
+      "Y_Scale_Variation": "0.0",
+      "Z_Scale_Variation": "0.0",
+      "Constrain_Scale_Variation": "True",
+      "bias": "0",
+      "Sync_Type": "0",
+      "Random_Seed": "12345"
+    },
+    "Course61_ScaleBelow10": {
+      "Test_Type": "2",
+      "Axis_Type": "0",
+      "Condition_Type": "0",
+      "Size_Value": "10.0",
+      "Size_Variation": "0.0",
+      "Scale_Value": "10.0",
+      "Scale_Variation": "0.0",
+      "Sync_Type": "0",
+      "Random_Seed": "12345"
+    },
+    "Course61_DeleteEvent": {
+      "X_Coord": "340",
+      "Y_Coord": "330",
+      "Z_Order": "0",
+      "width": "180",
+      "collapsed": "0",
+      "inherit": "1",
+      "Priority": "0",
+      "Course61_DeleteAll": "Delete ",
+      "actions": [
+        "Course61_DeleteAll"
+      ]
+    },
+    "Course61_DeleteAll": {
+      "type": "0",
+      "Life_Span": "9600",
+      "variation": "1600",
+      "Random_Seed": "12345"
+    },
+    "Course61_StarInstance": {
+      "Shape_Object": "$Editable_Poly:Course61_Star @ [0.000000,0.000000,0.000000]",
+      "Group_Members": "False",
+      "Object_And_Children": "False",
+      "Object_Elements": "False",
+      "Scale_Value": "100.0",
+      "variation": "0.0",
+      "Acquire_Mapping": "True",
+      "Acquire_Material": "True",
+      "SubMtl_ID_Offset": "0",
+      "Random_Shape": "False",
+      "Animated_Shape": "False",
+      "Acquire_Shape": "False",
+      "Fast_Shape_Evaluation": "True",
+      "Sync_Type": "0",
+      "Add_Random_Offset": "False",
+      "Random_Offset": "4800",
+      "Random_Seed": "12345",
+      "Set_Scale": "True"
+    },
+    "Course61_RandomRotation_DISABLED": {
+      "direction": "0",
+      "Euler_X": "0.0",
+      "Euler_Y": "0.0",
+      "Euler_Z": "0.0",
+      "Divergence": "0.0",
+      "Restrict_Divergence_To_Axis": "False",
+      "Divergence_Axis_X": "1.0",
+      "Divergence_Axis_Y": "0.0",
+      "Divergence_Axis_Z": "0.0",
+      "Random_Seed": "12345"
+    },
+    "Course61_Spin720": {
+      "SpinRate": "720.0",
+      "variation": "0.0",
+      "direction": "2",
+      "Spin_X_Axis": "0.0",
+      "Spin_Y_Axis": "0.0",
+      "Spin_Z_Axis": "1.0",
+      "Divergence": "0.0",
+      "Random_Seed": "12345"
+    },
+    "emitter_face_selection": "#{8..9, 14, 17, 39..40, 42, 45}",
+    "initial_event": "Course61_EmitEvent",
+    "test_destination": "Course61_DeleteEvent",
+    "action_activation": {
+      "Course61_Birth": 1,
+      "Course61_PositionObject": 1,
+      "Course61_StarInstance": 1,
+      "Course61_RandomRotation_DISABLED": 0,
+      "Course61_Spin720": 1,
+      "Course61_Scale90": 1,
+      "Course61_ScaleBelow10": 1,
+      "Course61_Display": 1
+    }
+  },
+  "simulation_samples": [
+    {
+      "frame": 0,
+      "alive": 0,
+      "generated": 0,
+      "particles": []
+    },
+    {
+      "frame": 25,
+      "alive": 0,
+      "generated": 0,
+      "particles": []
+    },
+    {
+      "frame": 26,
+      "alive": 1,
+      "generated": 1,
+      "particles": [
+        {
+          "id": 1,
+          "age": "0f",
+          "position": [
+            118.41512298583984,
+            250.64796447753906,
+            140.52476501464844
+          ],
+          "scale": 21.599998474121094,
+          "shape_vertices": 18,
+          "shape_faces": 32
+        }
+      ]
+    },
+    {
+      "frame": 30,
+      "alive": 9,
+      "generated": 9,
+      "particles": [
+        {
+          "id": 1,
+          "age": "4f",
+          "position": [
+            118.41667938232422,
+            250.6361846923828,
+            140.5290985107422
+          ],
+          "scale": 14.171758651733398,
+          "shape_vertices": 18,
+          "shape_faces": 32
+        },
+        {
+          "id": 2,
+          "age": "3.55f",
+          "position": [
+            39.12963104248047,
+            227.5186004638672,
+            147.18899536132812
+          ],
+          "scale": 15.746397972106934,
+          "shape_vertices": 18,
+          "shape_faces": 32
+        },
+        {
+          "id": 3,
+          "age": "3.1f",
+          "position": [
+            54.24106216430664,
+            241.93540954589844,
+            147.22857666015625
+          ],
+          "scale": 15.746397972106934,
+          "shape_vertices": 18,
+          "shape_faces": 32
+        },
+        {
+          "id": 4,
+          "age": "2.65f",
+          "position": [
+            71.3492202758789,
+            251.3282012939453,
+            146.12762451171875
+          ],
+          "scale": 17.49599838256836,
+          "shape_vertices": 18,
+          "shape_faces": 32
+        }
+      ]
+    },
+    {
+      "frame": 36,
+      "alive": 23,
+      "generated": 23,
+      "particles": [
+        {
+          "id": 1,
+          "age": "10f",
+          "position": [
+            118.41901397705078,
+            250.61851501464844,
+            140.5355987548828
+          ],
+          "scale": 7.531452178955078,
+          "shape_vertices": 18,
+          "shape_faces": 32
+        },
+        {
+          "id": 2,
+          "age": "9.55f",
+          "position": [
+            36.99384307861328,
+            227.9883575439453,
+            148.67727661132812
+          ],
+          "scale": 8.368280410766602,
+          "shape_vertices": 18,
+          "shape_faces": 32
+        },
+        {
+          "id": 3,
+          "age": "9.1f",
+          "position": [
+            51.07889938354492,
+            243.7570343017578,
+            148.88961791992188
+          ],
+          "scale": 8.368280410766602,
+          "shape_vertices": 18,
+          "shape_faces": 32
+        },
+        {
+          "id": 4,
+          "age": "8.65f",
+          "position": [
+            69.2322006225586,
+            253.05479431152344,
+            146.5526123046875
+          ],
+          "scale": 9.298089981079102,
+          "shape_vertices": 18,
+          "shape_faces": 32
+        }
+      ]
+    },
+    {
+      "frame": 48,
+      "alive": 47,
+      "generated": 50,
+      "particles": [
+        {
+          "id": 4,
+          "age": "20.65f",
+          "position": [
+            64.99816131591797,
+            256.50799560546875,
+            147.402587890625
+          ],
+          "scale": 2.626054286956787,
+          "shape_vertices": 18,
+          "shape_faces": 32
+        },
+        {
+          "id": 5,
+          "age": "20.2062f",
+          "position": [
+            37.270729064941406,
+            324.1944274902344,
+            153.40103149414062
+          ],
+          "scale": 2.626054286956787,
+          "shape_vertices": 18,
+          "shape_faces": 32
+        },
+        {
+          "id": 6,
+          "age": "19.7563f",
+          "position": [
+            24.441518783569336,
+            243.8377685546875,
+            150.18104553222656
+          ],
+          "scale": 2.9178380966186523,
+          "shape_vertices": 18,
+          "shape_faces": 32
+        },
+        {
+          "id": 7,
+          "age": "19.3062f",
+          "position": [
+            -28.70880889892578,
+            228.61138916015625,
+            156.4871063232422
+          ],
+          "scale": 2.9178380966186523,
+          "shape_vertices": 18,
+          "shape_faces": 32
+        }
+      ]
+    },
+    {
+      "frame": 53,
+      "alive": 36,
+      "generated": 50,
+      "particles": [
+        {
+          "id": 15,
+          "age": "20.7125f",
+          "position": [
+            -239.22694396972656,
+            -236.60647583007812,
+            156.55357360839844
+          ],
+          "scale": 2.626054286956787,
+          "shape_vertices": 18,
+          "shape_faces": 32
+        },
+        {
+          "id": 16,
+          "age": "20.2625f",
+          "position": [
+            -215.8565216064453,
+            -122.35462188720703,
+            155.0601043701172
+          ],
+          "scale": 2.626054286956787,
+          "shape_vertices": 18,
+          "shape_faces": 32
+        },
+        {
+          "id": 17,
+          "age": "19.8188f",
+          "position": [
+            912.2237548828125,
+            -1090.2933349609375,
+            161.8722686767578
+          ],
+          "scale": 2.9178380966186523,
+          "shape_vertices": 18,
+          "shape_faces": 32
+        },
+        {
+          "id": 18,
+          "age": "19.3687f",
+          "position": [
+            84.537353515625,
+            -411.0625305175781,
+            153.73623657226562
+          ],
+          "scale": 2.9178380966186523,
+          "shape_vertices": 18,
+          "shape_faces": 32
+        }
+      ]
+    },
+    {
+      "frame": 70,
+      "alive": 0,
+      "generated": 50,
+      "particles": []
+    },
+    {
+      "frame": 100,
+      "alive": 0,
+      "generated": 50,
+      "particles": []
+    }
+  ],
+  "video_seconds": [
+    3380,
+    3404,
+    3540,
+    3620
+  ],
+  "classification": "VIDEO_VISIBLE operator parameters;INFERRED emitter polygon IDs;SOURCE_ASSISTED motion;SUPPLEMENT grouped native scripts and event layout",
+  "emitter_selection_note": "Video2480 shows8 selected blade bevel polygons. IDs8,9,14,17,39,40,42,45 inferred by matching source blade bevel geometry; exact teacher IDs not visible. Geometry unchanged.",
+  "not_claimed": [
+    "Exact teacher vertex positions and weld settings",
+    "Full sequence rendering",
+    "Course62 or final assignment acceptance"
+  ],
+  "final_assignment_pass": false,
+  "native_ui_verified": {
+    "Spin": "Particle Space,720degrees/sec,axis0/0/1",
+    "ShapeInstance": "18vertices,32faces,Scale100%,mapping/material enabled",
+    "Rotation": "Disabled row; native activation0"
+  }
+}

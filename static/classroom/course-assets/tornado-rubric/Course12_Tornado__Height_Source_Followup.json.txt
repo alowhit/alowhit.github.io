@@ -1,0 +1,585 @@
+{
+  "checked_at": "2026-11-11T15:26:43.942669+08:00",
+  "source": {
+    "course": "course12",
+    "name": "11月9课堂4.mp4",
+    "sha256": "591b9d5485a00711764c721c556f6e8dcab41978b14b9927524ca2510b284c7b",
+    "duration_seconds": 1745.06
+  },
+  "method": "Survey/dense parameter crops inspected; key full frames retained, selected graph/endpoints checked at full resolution. Sampled images, not continuous playback.",
+  "survey_groups": {
+    "height_survey": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25,
+      30,
+      35,
+      40,
+      45,
+      50,
+      55,
+      60,
+      65,
+      70,
+      75,
+      80,
+      85,
+      90,
+      95,
+      100,
+      105,
+      110,
+      115,
+      120,
+      125,
+      130,
+      135,
+      140,
+      145,
+      150
+    ],
+    "height_detail": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131
+    ],
+    "height_late": [
+      150,
+      155,
+      160,
+      165,
+      170,
+      175,
+      180,
+      185,
+      190,
+      195,
+      200,
+      205
+    ]
+  },
+  "unique_survey_timestamps": 95,
+  "key_full_frames": 23,
+  "observations": [
+    {
+      "seconds": 15,
+      "node": "Gradient Ramp #28",
+      "scene_frame": 0,
+      "visible_values": {
+        "W Angle": 0,
+        "Map Channel": 1,
+        "Gradient Type": "Linear",
+        "Interpolation": "Linear",
+        "Noise Amount": 0
+      },
+      "explanation": "刚开始W Angle0；后面改90。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course12_0015.png",
+      "sha256": "5e02ee60d9344f6398eb15b34000b31a3a8eda1fa4fd1151f27adc317962c8a9"
+    },
+    {
+      "seconds": 25,
+      "node": "Gradient Ramp #28",
+      "scene_frame": 0,
+      "visible_values": {
+        "W Angle": 90,
+        "selected_position_label": 4,
+        "selected_RGB_label": [
+          10,
+          10,
+          10
+        ]
+      },
+      "explanation": "已转为90°；新加近黑色标当时仍为位置4、RGB10。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course12_0025.png",
+      "sha256": "e094a8593402f49db0f12f9d70991c0cd0ef19a6caa0700dea570dba0d5668e8"
+    },
+    {
+      "seconds": 30,
+      "node": "Gradient Ramp #28",
+      "scene_frame": 0,
+      "visible_values": {
+        "selected_position_label": 6,
+        "selected_RGB_label": [
+          0,
+          0,
+          0
+        ]
+      },
+      "explanation": "左侧内点已调为黑色6；不是后段位置。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course12_0030.png",
+      "sha256": "196d18be873bf7c4f51dc353e2606fe6ccac599f8d498cd19677789eb02fe577"
+    },
+    {
+      "seconds": 34,
+      "node": "Gradient Ramp #28",
+      "scene_frame": 0,
+      "visible_values": {
+        "selected_position_label": 34,
+        "selected_RGB_label": [
+          128,
+          128,
+          128
+        ]
+      },
+      "explanation": "中间灰色色标先移到34，之后改为白色。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course12_0034.png",
+      "sha256": "03d901fb6cb969bb457fc6f78348d914d19a25ed30164ee6feed22453fad351e"
+    },
+    {
+      "seconds": 38,
+      "node": "Gradient Ramp #28",
+      "scene_frame": 0,
+      "visible_values": {
+        "selected_position_label": 34,
+        "selected_RGB_label": [
+          255,
+          255,
+          255
+        ]
+      },
+      "explanation": "色选器关闭后白34直接可读，补齐旧“位置估计”的来源缺口。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course12_0038.png",
+      "sha256": "3e9aea7804ff944932165b92135a1a4520331bd1b34d76123c1fb2b11901e33f"
+    },
+    {
+      "seconds": 45,
+      "node": "Gradient Ramp #28",
+      "scene_frame": 0,
+      "visible_values": {
+        "selected_position_label": 66,
+        "selected_RGB_label": [
+          255,
+          255,
+          255
+        ]
+      },
+      "explanation": "另一枚白色色标此时66，后续还会移动。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course12_0045.png",
+      "sha256": "8a2e2d03b2ea4dd56c69a6ca15c19a2a0bd6a2ec9d9485c7a5789ae03951b8a3"
+    },
+    {
+      "seconds": 50,
+      "node": "Gradient Ramp #28",
+      "scene_frame": 0,
+      "visible_values": {
+        "selected_position_label": 96,
+        "dialog_Scene_RGB": [
+          0,
+          0,
+          0
+        ],
+        "dialog_Display_RGB": [
+          0,
+          0,
+          0
+        ]
+      },
+      "explanation": "黑色96的颜色对话框仍打开；不单凭此帧宣称已确认颜色。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course12_0050.png",
+      "sha256": "524369e7b02b65947880b76b6cb3a88a39c03a15321aa8f9be9ade4b37311be5"
+    },
+    {
+      "seconds": 53,
+      "node": "Gradient Ramp #28",
+      "scene_frame": 0,
+      "visible_values": {
+        "selected_position_label": 100,
+        "selected_RGB_label": [
+          0,
+          0,
+          0
+        ]
+      },
+      "explanation": "右端100已变黑，对话框关闭后标签可读。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course12_0053.png",
+      "sha256": "c9f52273624323101ed9c83b2eb6f73e302b458cf3157ae0c3892365b8d9e81b"
+    },
+    {
+      "seconds": 56,
+      "node": "Gradient Ramp #28",
+      "scene_frame": 0,
+      "visible_values": {
+        "selected_position_label": 98,
+        "selected_RGB_label": [
+          0,
+          0,
+          0
+        ]
+      },
+      "explanation": "右侧内部黑色标移到98；旧估值98有直接原片依据。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course12_0056.png",
+      "sha256": "3286aa067a7b41595416a3b868056caefa07b379a16ffab6a6401133b828dd33"
+    },
+    {
+      "seconds": 60,
+      "node": "Gradient Ramp #28",
+      "scene_frame": 0,
+      "visible_values": {
+        "selected_position_label": 1,
+        "selected_RGB_label": [
+          0,
+          0,
+          0
+        ]
+      },
+      "explanation": "左侧黑色内点此刻为1；后面改2，不能把1当作本段最后值。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course12_0060.png",
+      "sha256": "748e648f25e49bb34c4aebb9a2ff938a713d3648c8920ce9dea0895db38b6d18"
+    },
+    {
+      "seconds": 65,
+      "node": "Gradient Ramp #28",
+      "scene_frame": 0,
+      "visible_values": {
+        "selected_position_label": 2,
+        "selected_RGB_label": [
+          0,
+          0,
+          0
+        ]
+      },
+      "explanation": "左侧黑色内点已改2。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course12_0065.png",
+      "sha256": "5965982ee4e054334fde55febb76b203ac10ee38d88f87fdf794bfde3d7b823b"
+    },
+    {
+      "seconds": 69,
+      "node": "Gradient Ramp #28",
+      "scene_frame": 0,
+      "visible_values": {
+        "selected_position_label": 98,
+        "selected_RGB_label": [
+          0,
+          0,
+          0
+        ]
+      },
+      "explanation": "右侧黑98再次直接读到。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course12_0069.png",
+      "sha256": "9d32db04434f5e4da2c172f06dfb7ad9aee55edcdb1867f5bd1e3feece4594d7"
+    },
+    {
+      "seconds": 71,
+      "node": "Gradient Ramp #28",
+      "scene_frame": 0,
+      "visible_values": {
+        "selected_position_label": 34,
+        "selected_RGB_label": [
+          255,
+          255,
+          255
+        ]
+      },
+      "explanation": "白色内点曾拖到37，本帧回到34；阶段记录不能只取拖动中途值。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course12_0071.png",
+      "sha256": "3bc250f4c89b260e552e812ca32f5f798a2701eaa07784a6581080fd68b09584"
+    },
+    {
+      "seconds": 75,
+      "node": "Gradient Ramp #28",
+      "scene_frame": 0,
+      "visible_values": {
+        "selected_position_label": 59,
+        "selected_RGB_label": [
+          255,
+          255,
+          255
+        ]
+      },
+      "explanation": "右侧白色从66经63变为59。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course12_0075.png",
+      "sha256": "b49b7ef38d2c3aa539ec03954c8fe8c63df650afcf8da50aef03f3529a473e8d"
+    },
+    {
+      "seconds": 78,
+      "node": "Gradient Ramp #28",
+      "scene_frame": 0,
+      "visible_values": {
+        "selected_position_label": 59,
+        "selected_RGB_label": [
+          255,
+          255,
+          255
+        ]
+      },
+      "explanation": "切换节点前仍为59；后面123–124秒继续改80。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course12_0078.png",
+      "sha256": "f6037c415e91b129f135ca084cc5b9149bd5f2df7686b4b23bd47aa82a4f94cd"
+    },
+    {
+      "seconds": 85,
+      "node": "Composite #25",
+      "scene_frame": 0,
+      "visible_values": {
+        "Layer3 Blend Mode": "Normal",
+        "Layer3 Opacity": 100
+      },
+      "explanation": "Composite新增第三层后仍为Normal100。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course12_0085.png",
+      "sha256": "7b96b382acc61d0a9bdd1e73a4b581ab95e887f0478b779a8ab2e259b1f246fa"
+    },
+    {
+      "seconds": 90,
+      "node": "Composite #25",
+      "scene_frame": 0,
+      "visible_values": {
+        "Layer3 Blend Mode": "Multiply",
+        "Layer3 Opacity": 100
+      },
+      "explanation": "随后第三层改为Multiply100。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course12_0090.png",
+      "sha256": "a67f5a0d223a0e5fd7a1230e8e569ddb6adc2a90e312d7d8eb156dbdd6e040ec"
+    },
+    {
+      "seconds": 122,
+      "node": "Gradient Ramp #28",
+      "scene_frame": 0,
+      "visible_values": {
+        "selected_position_label": 0,
+        "selected_RGB_label": [
+          0,
+          0,
+          0
+        ]
+      },
+      "explanation": "回到#28，左端0黑直接可读；后续要调整两枚白色色标。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course12_0122.png",
+      "sha256": "f87182bc56024da936e8b2d112819448acbc76e2dfc33542633d6cdd53d3cd93"
+    },
+    {
+      "seconds": 123,
+      "node": "Gradient Ramp #28",
+      "scene_frame": 0,
+      "visible_values": {
+        "selected_position_label": 59,
+        "selected_RGB_label": [
+          255,
+          255,
+          255
+        ]
+      },
+      "explanation": "右白仍59，准备后续移动。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course12_0123.png",
+      "sha256": "25c98b33814f23cc116fc3344d1ab7aab6be6b3295cdf405959e5ad34c5234fd"
+    },
+    {
+      "seconds": 124,
+      "node": "Gradient Ramp #28",
+      "scene_frame": 0,
+      "visible_values": {
+        "selected_position_label": 80,
+        "selected_RGB_label": [
+          255,
+          255,
+          255
+        ]
+      },
+      "explanation": "右白已改80，图中#28接Composite25的Layer3。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course12_0124.png",
+      "sha256": "0d4bfeeb402aa03eb608b456c83e25ad2a16b60f2bb7f94eaee57cec6e852f78"
+    },
+    {
+      "seconds": 126,
+      "node": "Gradient Ramp #28",
+      "scene_frame": 0,
+      "visible_values": {
+        "selected_position_label": 50,
+        "selected_RGB_label": [
+          255,
+          255,
+          255
+        ]
+      },
+      "explanation": "左白从早期34移到50；这是移动中间值。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course12_0126.png",
+      "sha256": "eb66edbff3cca142d396d2e4df4cb5040bd0d6dc13e13db860d4b2e6a0a6f177"
+    },
+    {
+      "seconds": 127,
+      "node": "Gradient Ramp #28",
+      "scene_frame": 0,
+      "visible_values": {
+        "selected_position_label": 51,
+        "selected_RGB_label": [
+          255,
+          255,
+          255
+        ]
+      },
+      "explanation": "左白随后51，图中其余旗标位置仍可见，但不能把未选中位置当成精确数值读取。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course12_0127.png",
+      "sha256": "0ecfdd8d6b42b1ee7389d43470a4a7c3b7f4262d7f4a5755d9426e53d785bc6a"
+    },
+    {
+      "seconds": 155,
+      "node": "Gradient Ramp #28",
+      "scene_frame": 0,
+      "visible_values": {
+        "selected_position_label": 51,
+        "selected_RGB_label": [
+          255,
+          255,
+          255
+        ]
+      },
+      "explanation": "本轮该节点最后一个完整可见面板仍为白51、W Angle90、Linear/Linear；不外推为整课最终保存态。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course12_0155.png",
+      "sha256": "50abc1a82c3108ee000f120da00aaa3609fe24a3ba9d34d8532c0259c23bb8a1"
+    }
+  ],
+  "saved_record": {
+    "file": "Historical_Height_Comparison.json",
+    "sha256": "be1795ff89d2f62f9641659edf713fd36d7a33a913f182024218132e265103a0"
+  },
+  "later_stage_candidate": {
+    "classification": "INFERRED_COMBINED_STATE_FROM_SEPARATE_SOURCE_FRAMES",
+    "flags": [
+      [
+        0,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        51,
+        255
+      ],
+      [
+        80,
+        255
+      ],
+      [
+        98,
+        0
+      ],
+      [
+        100,
+        0
+      ]
+    ],
+    "format": "[position label, equal RGB channel label]",
+    "scope": "Each listed value has a selected-label source frame; their combined persistence is inferred. Not an exact native final flag enumeration or whole-lesson final claim."
+  },
+  "implementation_followup": [
+    {
+      "field": "left interior black position",
+      "builder": 1,
+      "later_source_label": 2,
+      "source_seconds": 65
+    },
+    {
+      "field": "left white position",
+      "builder": 34,
+      "later_source_label": 51,
+      "source_seconds": 127
+    },
+    {
+      "field": "right white position",
+      "builder": 59,
+      "later_source_label": 80,
+      "source_seconds": 124
+    }
+  ],
+  "scope_limits": [
+    "34white and98black are directly observed stages, superseding their old estimated-source labels.",
+    "Original builder flags retain early1/34/59 while later reviewed labels are2/51/80; no native edits made.",
+    "Historical Color_Readback does not enumerate all flags.",
+    "Position/RGB labels are rounded UI values; exact saved precision, later whole-lesson persistence, duplicate flags and final binding still need native verification."
+  ],
+  "MAX_app_input_performed": false,
+  "new_MAX_files": 0,
+  "continuous_playback_verified": false,
+  "published": false,
+  "full_assignment_acceptance": "0/7"
+}

@@ -1,0 +1,156 @@
+{
+  "updated_at": "2026-11-11T07:55:42+08:00",
+  "source_video": "[本机资料路径]",
+  "status": "37/38 mappedEmission and40 relativeUVboundary reconstruction saved,reopened andrendered; particlespending",
+  "width_delivered": "Stages32–36",
+  "UV_boundary": {
+    "reviewed_seconds": [
+      2099,
+      2101,
+      2107,
+      2110
+    ],
+    "observation": "Right then left selected boundarycolumns moved horizontally near checker limits. Lower U field during drag is a displacement display; no verified final absolute U. Do not assert equality to existing0/1.",
+    "evidence": "boundary_review.jpg",
+    "pending": "Hidden absolute teacher coordinates and exact native precision remain unverified; relative-motion measurement implemented as INFERRED40."
+  },
+  "emission": {
+    "gradient_type": {
+      "before": "Linear",
+      "at2164": "Gradient Type dropdown (NOT Interpolation)",
+      "at2168": "Mapped, Source Map #6(Gradient Ramp)"
+    },
+    "coordinates_at2168_and2228": {
+      "map_channel": 1,
+      "UV": true,
+      "offset": [
+        0,
+        0
+      ],
+      "tiling": [
+        1,
+        1
+      ],
+      "angles": [
+        0,
+        0,
+        0
+      ],
+      "U_V_Tile": true,
+      "U_V_Mirror": false,
+      "blur": 1,
+      "blur_offset": 0
+    },
+    "interpolation": "Linear visible2168/2216/2228",
+    "colors_displayed_scene_RGB": {
+      "blue_position0": {
+        "seconds": 2183,
+        "scene": [
+          0,
+          0.151,
+          1
+        ],
+        "display": [
+          0,
+          108,
+          255
+        ],
+        "hex": "006CFF"
+      },
+      "gold_position100": {
+        "seconds": [
+          2201,
+          2202
+        ],
+        "scene": [
+          1,
+          0.687,
+          0.148
+        ],
+        "display": [
+          255,
+          215,
+          107
+        ],
+        "hex": "FFD76B"
+      },
+      "pink": {
+        "seconds": [
+          2208,
+          2209
+        ],
+        "scene": [
+          1,
+          0.089,
+          0.619
+        ],
+        "display": [
+          255,
+          85,
+          205
+        ],
+        "hex": "FF55CD"
+      }
+    },
+    "pink_position_chronology": [
+      {
+        "seconds": 2213,
+        "position": 50
+      },
+      {
+        "seconds": 2214,
+        "position": 53
+      },
+      {
+        "seconds": 2215,
+        "position": 59
+      },
+      {
+        "seconds": 2216,
+        "position": 55
+      },
+      {
+        "seconds": 2217,
+        "position": 53
+      },
+      {
+        "seconds": 2218,
+        "position": 51
+      },
+      {
+        "seconds": 2228,
+        "position": 51
+      }
+    ],
+    "connection_at2228": "Gradient Ramp#11 output -> Arnold emission_color; original animated Gradient Ramp#6 -> Source Map; Composite -> opacity",
+    "unverified": [
+      "Hidden fullprecision RGB; reproduced displayed rounded values",
+      "No new emission multiplier change verified;1 inherited",
+      "Any changes beyond reviewed section require separate evidence"
+    ]
+  },
+  "native_property_inspection": "Verified subTexmap4 Source Map connected to same animatedGradient instance; material emission_color_shader references Mapped gradient.",
+  "not_claimed": [
+    "Exact teacher mouse/wire chronology",
+    "Hidden native precision",
+    "Continuous video playback acceptance",
+    "Particles or full assignment acceptance"
+  ],
+  "implementation": {
+    "stages": [
+      "37_MappedEmission_Pink50",
+      "38_MappedEmission_Pink51",
+      "39_MappedEmission_PreviewRig_SUPPLEMENT",
+      "40_UVBoundaryInset_INFERRED",
+      "41_BoundaryEmission_PreviewRig_SUPPLEMENT"
+    ],
+    "source_map": "Native subTexmap4 Source Map refers to sameanimatedGradient instance as Composite layer2",
+    "colors": "NativePoint3 is255 times displayedSceneRGB; hiddenprecisionnotcopied",
+    "interpolation": "NativeUI Mapped andLinear confirmed after38reopen;37inherits defaultLinear, notindependentlyUIverified afterreopen",
+    "pink_positions": "37=50;38=51. Teacherdrag2213–2218 shows50,53,59,55,53,51; intermediate dragging notsaved as separate stages",
+    "boundary": "40 applies inferred relative inward motion to78 boundaryvertices; keeps allV/internalU/geometry/material/25keys",
+    "chronology": "Grouped native scripts SUPPLEMENT. Teacherboundary edits precede emission; reconstruction40 appliesboundary after38 for independentlyreviewable materialbranch. Exact mouse/wireorder notclaimed",
+    "preview": "39/41 samecamera,600x400,ArnoldAA2; each30RGBAframes24–53",
+    "remaining": "ParticleFlow/Star/Spin/material;Course62,precise sourcechronology andfullassignmentacceptance"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "checks": [
+    {
+      "file": "/classroom/course-assets/course60-material/13_StandardSurface_GradientInitial.max",
+      "save_reopen_equal": true,
+      "UV_equal_to_verified_stage12": true,
+      "material_connected": true,
+      "flag_count": 3
+    },
+    {
+      "file": "/classroom/course-assets/course60-material/14_GradientBand_65_Trial.max",
+      "save_reopen_equal": true,
+      "UV_equal_to_verified_stage12": true,
+      "material_connected": true,
+      "flag_count": 6
+    },
+    {
+      "file": "/classroom/course-assets/course60-material/15_GradientBand_Static.max",
+      "save_reopen_equal": true,
+      "UV_equal_to_verified_stage12": true,
+      "material_connected": true,
+      "flag_count": 6
+    }
+  ],
+  "all_pass": true,
+  "final_assignment_pass": false
+}

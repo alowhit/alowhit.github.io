@@ -1,0 +1,245 @@
+{
+  "video": "[本机资料路径]",
+  "method": "Enlarged crop review; displayed rounded values paired with stable current-frame fields at edit completion. Full source precision used only for comparison, not implementation.",
+  "keys": [
+    {
+      "frame": 25,
+      "value": 1,
+      "video_seconds": 1654,
+      "classification": "VIDEO_VISIBLE",
+      "source_final_value_comparison_only": 1.0,
+      "difference_from_source_final": 0.0
+    },
+    {
+      "frame": 26,
+      "value": 0.65,
+      "video_seconds": 1684,
+      "classification": "VIDEO_VISIBLE",
+      "source_final_value_comparison_only": 0.6499996781349182,
+      "difference_from_source_final": 3.2186508180931384e-07
+    },
+    {
+      "frame": 27,
+      "value": 0.633,
+      "video_seconds": 2104,
+      "classification": "VIDEO_VISIBLE",
+      "source_final_value_comparison_only": 0.6331309676170349,
+      "difference_from_source_final": -0.000130967617034905
+    },
+    {
+      "frame": 28,
+      "value": 0.596,
+      "video_seconds": 2092,
+      "classification": "VIDEO_VISIBLE",
+      "source_final_value_comparison_only": 0.5962622761726379,
+      "difference_from_source_final": -0.0002622761726379652
+    },
+    {
+      "frame": 29,
+      "value": 0.584,
+      "video_seconds": 2084,
+      "classification": "VIDEO_VISIBLE",
+      "source_final_value_comparison_only": 0.5843935608863831,
+      "difference_from_source_final": -0.00039356088638309306
+    },
+    {
+      "frame": 30,
+      "value": 0.563,
+      "video_seconds": 1776,
+      "classification": "VIDEO_VISIBLE",
+      "source_final_value_comparison_only": 0.5625248551368713,
+      "difference_from_source_final": 0.00047514486312860704
+    },
+    {
+      "frame": 31,
+      "value": 0.492,
+      "video_seconds": 1842,
+      "classification": "VIDEO_VISIBLE",
+      "source_final_value_comparison_only": 0.49165618419647217,
+      "difference_from_source_final": 0.0003438158035278249
+    },
+    {
+      "frame": 32,
+      "value": 0.401,
+      "video_seconds": 1798,
+      "classification": "VIDEO_VISIBLE",
+      "source_final_value_comparison_only": 0.4007875323295593,
+      "difference_from_source_final": 0.00021246767044069692
+    },
+    {
+      "frame": 33,
+      "value": 0.32,
+      "video_seconds": 1830,
+      "classification": "VIDEO_VISIBLE",
+      "source_final_value_comparison_only": 0.3200000822544098,
+      "difference_from_source_final": -8.225440978337772e-08
+    },
+    {
+      "frame": 34,
+      "value": 0.119,
+      "video_seconds": 1858,
+      "classification": "VIDEO_VISIBLE",
+      "source_final_value_comparison_only": 0.11909087747335434,
+      "difference_from_source_final": -9.087747335434493e-05
+    },
+    {
+      "frame": 35,
+      "value": -0.042,
+      "video_seconds": 1754,
+      "classification": "VIDEO_VISIBLE",
+      "source_final_value_comparison_only": -0.041818320751190186,
+      "difference_from_source_final": -0.00018167924880981706
+    },
+    {
+      "frame": 36,
+      "value": -0.063,
+      "video_seconds": 1913,
+      "classification": "VIDEO_VISIBLE",
+      "source_final_value_comparison_only": -0.06312363594770432,
+      "difference_from_source_final": 0.00012363594770431474
+    },
+    {
+      "frame": 37,
+      "value": -0.074,
+      "video_seconds": 1920,
+      "classification": "VIDEO_VISIBLE",
+      "source_final_value_comparison_only": -0.0744289681315422,
+      "difference_from_source_final": 0.0004289681315422095
+    },
+    {
+      "frame": 38,
+      "value": -0.106,
+      "video_seconds": 1892,
+      "classification": "VIDEO_VISIBLE",
+      "source_final_value_comparison_only": -0.10573428869247437,
+      "difference_from_source_final": -0.00026571130752563177
+    },
+    {
+      "frame": 39,
+      "value": -0.181,
+      "video_seconds": 1904,
+      "classification": "VIDEO_VISIBLE",
+      "source_final_value_comparison_only": -0.180734321475029,
+      "difference_from_source_final": -0.00026567852497100253
+    },
+    {
+      "frame": 40,
+      "value": -0.236,
+      "video_seconds": 1878,
+      "classification": "VIDEO_VISIBLE",
+      "source_final_value_comparison_only": -0.23573434352874756,
+      "difference_from_source_final": -0.00026565647125242897
+    },
+    {
+      "frame": 41,
+      "value": -0.271,
+      "video_seconds": 1952,
+      "classification": "VIDEO_VISIBLE",
+      "source_final_value_comparison_only": -0.2710840702056885,
+      "difference_from_source_final": 8.407020568845791e-05
+    },
+    {
+      "frame": 42,
+      "value": -0.281,
+      "video_seconds": 1958,
+      "classification": "VIDEO_VISIBLE",
+      "source_final_value_comparison_only": -0.2810840606689453,
+      "difference_from_source_final": 8.406066894528497e-05
+    },
+    {
+      "frame": 43,
+      "value": -0.311,
+      "video_seconds": 1938,
+      "classification": "VIDEO_VISIBLE",
+      "source_final_value_comparison_only": -0.3110840320587158,
+      "difference_from_source_final": 8.403205871582164e-05
+    },
+    {
+      "frame": 44,
+      "value": -0.311,
+      "video_seconds": 1994,
+      "classification": "VIDEO_VISIBLE",
+      "source_final_value_comparison_only": -0.31053394079208374,
+      "difference_from_source_final": -0.00046605920791625843
+    },
+    {
+      "frame": 45,
+      "value": -0.33,
+      "video_seconds": 1986,
+      "classification": "VIDEO_VISIBLE",
+      "source_final_value_comparison_only": -0.3299838602542877,
+      "difference_from_source_final": -1.6139745712295817e-05
+    },
+    {
+      "frame": 46,
+      "value": -0.354,
+      "video_seconds": 1976,
+      "classification": "VIDEO_VISIBLE",
+      "source_final_value_comparison_only": -0.3544337749481201,
+      "difference_from_source_final": 0.00043377494812013584
+    },
+    {
+      "frame": 47,
+      "value": -0.345,
+      "video_seconds": 2022,
+      "classification": "VIDEO_VISIBLE",
+      "source_final_value_comparison_only": -0.3449999690055847,
+      "difference_from_source_final": -3.099441525655777e-08
+    },
+    {
+      "frame": 48,
+      "value": -0.4,
+      "video_seconds": 2042,
+      "classification": "VIDEO_VISIBLE",
+      "source_final_value_comparison_only": -0.4000000059604645,
+      "difference_from_source_final": 5.960464455334602e-09
+    },
+    {
+      "frame": 52,
+      "value": -1,
+      "video_seconds": 2066,
+      "classification": "VIDEO_VISIBLE",
+      "source_final_value_comparison_only": -1.0,
+      "difference_from_source_final": 0.0
+    }
+  ],
+  "initial_blocking": {
+    "keys": [
+      [
+        25,
+        1
+      ],
+      [
+        26,
+        0.65
+      ],
+      [
+        48,
+        -0.65
+      ]
+    ],
+    "teacher_seconds": [
+      1654,
+      1684,
+      1720
+    ],
+    "note": "Initial endpoint48 is later revised to-.4."
+  },
+  "tangents": {
+    "type": "linear",
+    "classification": "SOURCE_ASSISTED",
+    "evidence": "Final source readback has linear in/out tangents on all25 keys; this sampled video section does not expose tangent settings."
+  },
+  "implementation": "Native Bezier Float keys created in grouped checkpoints; SUPPLEMENT command entry, no controller copied from source. Not every transient spinner edit is replayed.",
+  "reviewed_contacts": [
+    "key_panels_1630_1..5",
+    "key_panels_1652_1..10",
+    "key_panels_1914_1;key_panels_1912_1"
+  ],
+  "inherited_limits": [
+    "UV coordinates INFERRED from video pixels",
+    "Sword motion SOURCE_ASSISTED",
+    "Static gradient stops from earlier video stage; later Composite/Noise changes pending"
+  ],
+  "final_assignment_pass": false
+}

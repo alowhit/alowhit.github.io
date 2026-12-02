@@ -1,0 +1,43 @@
+from pathlib import Path
+import json,traceback,pymxs,hashlib
+from pymxs import runtime as r
+root=Path('[本机资料路径]
+try:
+ r.resetMaxFile(r.Name('noPrompt'));r.units.SystemType=r.Name('centimeters');r.units.SystemScale=1;r.frameRate=30;r.animationRange=r.interval(0,100)
+ ren=r.Arnold();r.renderers.current=ren;ren.AA_samples=3;ren.autodetect_threads=False;ren.threads=12
+ r.backgroundColor=r.Color(25,25,25)
+ cam=r.FreeCamera(name='Diagnostic_Camera_SUPPLEMENT',pos=r.Point3(160,-330,180));cam.dir=cam.pos-r.Point3(0,0,45);cam.fov=38
+ r.Omnilight(name='Key_SUPPLEMENT',pos=r.Point3(-100,-180,200),multiplier=1.6)
+ r.Omnilight(name='Fill_SUPPLEMENT',pos=r.Point3(120,100,130),multiplier=.7)
+ c=r.Cylinder(name='Tornado',radius=30,height=90,heightsegs=30,capsegs=1,sides=48,mapcoords=True)
+ c.material=r.ai_standard_surface(name='Diagnostic_Clay_SUPPLEMENT',base=.8,base_color=r.Color(150,100,210),specular=.2,specular_roughness=.5)
+ reports=[]
+ def stage(name):
+  r.sliderTime=98;r.saveMaxFile(str(out/(name+'.max')))
+  r.render(camera=cam,frame=98,outputwidth=640,outputheight=480,outputfile=str(out/(name+'.png')),vfb=False)
+  reports.append({'stage':name,'modifiers':[str(r.classOf(m)) for m in c.modifiers]})
+ stage('01_Cylinder')
+ r.convertToPoly(c)
+ caps=[]
+ for f in range(1,int(r.polyop.getNumFaces(c))+1):
+  if abs(r.polyop.getFaceNormal(c,f).z)>.99:caps.append(f)
+ r.polyop.deleteFaces(c,r.Array(*caps));assert r.polyop.getNumFaces(c)==1440
+ stage('02_Open_Cylinder')
+ st=r.Stretch();st.Stretch=.1;st.Amplify=10;st.axis=2;r.addModifier(c,st);stage('03_Stretch')
+ n=r.Noisemodifier();n.scale=20;n.seed=0;n.strength=r.Point3(2,2,0);n.fractal=False;n.frequency=.25;n.animate=True;r.addModifier(c,n)
+ with pymxs.animate(True):
+  with pymxs.attime(0):n.phase=0
+  with pymxs.attime(100):n.phase=100
+ pc=r.getPropertyController(n,'phase')
+ for k in pc.keys:k.inTangentType=r.Name('linear');k.outTangentType=r.Name('linear')
+ stage('04_Noise')
+ t=r.Taper();t.amount=1;t.curve=0;t.primaryaxis=2;t.effectaxis=2;t.symmetry=False;t.limit=False;r.addModifier(c,t);stage('05_Taper')
+ r.loadMaxFile(str(out/'05_Taper.max'),quiet=True);c=r.getNodeByName('Tornado');d={'saved_reopened':True,'base':{'radius':30,'height':90,'heightsegs':30,'sides':48,'caps_removed':len(caps)},'stages':reports,'modifiers':[{str(p):str(r.getProperty(m,p)) for p in r.getPropNames(m)} for m in c.modifiers],'samples':[],'source_seconds':{'cylinder':330,'stretch':720,'noise':810,'taper':1507.22},'supplements':['Diagnostic clay material,camera,lights and background','Noise phase0to100 linear keys: demonstration approximation; exact source keys not yet verified','Cylindrical primitive UV preserved; manual Unwrap edits still pending'],'pending':['scene backdrop','exact UV edits','procedural shader','rotation','particles','FumeFX','rubric verification']}
+ for f in [0,50,98,100]:
+  r.sliderTime=f;mesh=r.snapshotAsMesh(c);v=[list(r.getVert(mesh,i)) for i in range(1,int(mesh.numverts)+1)];d['samples'].append({'frame':f,'verts':len(v),'sha256':hashlib.sha256(json.dumps(v).encode()).hexdigest(),'phase':str(c.modifiers[1].phase)})
+ assert len({s['sha256'] for s in d['samples']})>1
+ (out/'Readback.json').write_text(json.dumps(d,indent=2))
+ r.sliderTime=98;r.select(c);r.viewport.setCamera(r.getNodeByName('Diagnostic_Camera_SUPPLEMENT'));r.execute('max modify mode');r.modPanel.setCurrentObject(c.modifiers[0])
+ (out/'done.txt').write_text('Five stages saved,final reopened,geometry animation verified')
+except:
+ (out/'error.txt').write_text(traceback.format_exc());raise

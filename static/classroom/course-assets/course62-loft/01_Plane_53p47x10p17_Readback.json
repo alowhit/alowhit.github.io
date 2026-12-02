@@ -1,0 +1,35 @@
+{
+  "file": "[本机资料路径]",
+  "sha256": "567975fd67accbc32ed595d088ee73c4fe46188354533962007d1f305096f1e0",
+  "save_reopen_equal": true,
+  "data": {
+    "class": "Plane",
+    "length": 53.470001220703125,
+    "width": 10.170000076293945,
+    "lengthsegs": 4,
+    "widthsegs": 4,
+    "mapcoords": true,
+    "position": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "vertices": 25,
+    "triangles": 32,
+    "units": {
+      "SystemType": "centimeters",
+      "SystemScale": 1.0,
+      "DisplayType": "metric",
+      "MetricType": "centimeters"
+    }
+  },
+  "source_video": "[本机资料路径]",
+  "video_seconds": 28,
+  "precision": "Teacher displayed rounded dimensions; hidden decimals unknown",
+  "supplement": [
+    "Origin position",
+    "SystemScale1 centimeter"
+  ],
+  "scope": "Initial parametric Plane only. Later Editable Poly, Symmetry, path, Loft and material pending.",
+  "final_assignment_pass": false
+}

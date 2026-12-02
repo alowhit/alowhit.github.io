@@ -1,0 +1,43 @@
+{
+  "file": "[本机资料路径]",
+  "sha256": "c7574f27793c4af16393558ad51c3dd80c28690e31cc5b79582ff71444c9cc4e",
+  "save_reopen_equal": true,
+  "data": {
+    "camera_position": [
+      208.03848266601562,
+      -281.1084289550781,
+      570.090087890625
+    ],
+    "camera_fov": 45.0,
+    "target": [
+      15.022315979003906,
+      49.77644729614258,
+      18.615299224853516
+    ],
+    "resolution": [
+      800,
+      600
+    ],
+    "loft_class": "Loft",
+    "loft_vertices": 400,
+    "loft_triangles": 796,
+    "loft_renderable": false
+  },
+  "verification": "Camera transform/FOV/target, resolution, Loft class/counts/renderability roundtrip",
+  "bounds_world": [
+    [
+      -160.74267578125,
+      -88.70479583740234,
+      -52.33769989013672
+    ],
+    [
+      190.7873077392578,
+      188.2576904296875,
+      89.56829833984375
+    ]
+  ],
+  "sphere_fit_radius": 177.8624725341797,
+  "camera_distance": 671.4644390741448,
+  "classification": "SUPPLEMENT camera lights materials marker and trajectory thickness; not final effect",
+  "final_assignment_pass": false
+}

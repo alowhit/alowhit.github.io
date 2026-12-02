@@ -1,1 +1,14 @@
-{{ define "main" }}<link rel="stylesheet" href="{{ "css/learn.css" | relURL }}">{{ $id := .Params.lesson }}{{ range where hugo.Data.lessons "id" $id }}<div class="learn"><nav class="lesson-nav"><a href="{{ "learn/" | relURL }}">← 所有课程</a><span>{{ .id }} / {{ .minutes }} min</span><a href="/classroom/results.html">工程成果 ↗</a></nav><header class="lesson-title"><p class="eyebrow">{{ .group }}</p><h1>{{ .topic }}</h1><p>{{ .name }} · 部分核对，完整复刻仍在进行</p></header><div class="lesson-layout"><aside class="lesson-toc"><h2>本课目录</h2><a href="#sourceVideo">原视频</a>{{ range .toc }}<a href="#{{ .anchor }}">{{ .title }}</a>{{ end }}<a href="#the-top">回到顶部 ↑</a></aside><article class="lesson-body">{{ .body | safeHTML }}</article></div></div>{{ end }}<script src="/classroom/local-video.js" defer></script><script src="{{ "js/learn.js" | relURL }}" defer></script>{{ end }}
+{{ define "main" }}
+<link rel="stylesheet" href="{{ "css/learn.css" | relURL }}">
+{{ $id := .Params.lesson }}{{ range where hugo.Data.lessons "id" $id }}
+<div class="learn"><nav class="lesson-nav"><a href="/learn/#library">← 课堂目录</a><span>{{ .group }}</span></nav>
+<header class="lesson-title"><h1>{{ .topic }}</h1><p>{{ .name }} · {{ .duration }}</p></header>
+<div class="lesson-layout"><aside class="lesson-toc"><h2>本课目录</h2><a href="#practice">跟着做</a><a href="#sourceVideo">课堂录像</a>
+{{ if .marks }}<a href="#moments">按画面对照</a>{{ end }}{{ range .toc }}<a href="#{{ .anchor }}">{{ .title }}</a>{{ end }}</aside>
+<article class="lesson-body"><section id="practice"><h2>跟着做</h2><ol>{{ range .steps }}<li>{{ . }}</li>{{ end }}</ol><h3>怎样检查结果</h3><p>{{ .result }}</p></section>
+<section class="lesson-player"><h2>课堂录像</h2><p>{{ .name }}{{ if .download }} · <a href="{{ .download }}">下载这节原片</a>{{ else }} · 从本机打开课程录像{{ end }}</p><label>选择本机原片<input id="recording-file" type="file" accept="video/*,.mp4"></label><p id="playback-status" role="status">选择与本课对应的录像，可按下方时间点跳转。</p>
+<video id="sourceVideo" data-seconds="{{ .seconds }}" data-id="{{ .id }}" data-name="{{ .name }}" poster="{{ .cover }}" controls playsinline preload="metadata" aria-label="{{ .topic }}课堂原片"></video></section>
+{{ if .marks }}<section id="moments"><h2>按画面对照</h2><div class="moment-grid">{{ range .marks }}<figure><a href="{{ .src }}"><img loading="lazy" src="{{ .src }}" alt="{{ .label }}"></a><figcaption><button data-time="{{ .seconds }}">{{ .time }}</button> {{ .label }}</figcaption></figure>{{ end }}</div></section>{{ end }}
+{{ if and .body (not .marks) }}<p class="lesson-context">下方保留各教学阶段的原片读数和跟做工程。文中提到的近似值与未核实项，适用于对应阶段。</p>{{ end }}{{ .body | safeHTML }}</article></div><nav class="lesson-nav end-nav" aria-label="连续阅读">
+{{ with .prev }}<a rel="prev" href="/learn/{{ .id }}/">← 上一课<br>{{ .topic }}</a>{{ end }}{{ with .next }}<a rel="next" href="/learn/{{ .id }}/">下一课 →<br>{{ .topic }}</a>{{ else }}<a href="/classroom/effect-finish/">课后对照 →<br>课堂特效成片</a>{{ end }}</nav></div>{{ end }}
+<script src="{{ "js/learn.js" | relURL }}" defer></script>{{ end }}

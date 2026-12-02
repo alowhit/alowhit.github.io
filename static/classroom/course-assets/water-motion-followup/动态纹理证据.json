@@ -1,0 +1,274 @@
+{
+  "checked_at": "2026-11-11T14:48:16.228885+08:00",
+  "source": {
+    "course": "course07",
+    "name": "11月5日教学4.mp4",
+    "sha256": "9960a4f43c1157f81a0815addb3e068ef3e07e9466862e550eb85f0e67393411",
+    "duration_seconds": 1946.86
+  },
+  "method": "50 unique sampled timestamps reviewed using full-frame contact sheets and parameter/timeline crops;11 key full source frames retained. Not continuous playback.",
+  "survey_groups": {
+    "cell_motion": [
+      240,
+      250,
+      260,
+      270,
+      280,
+      290,
+      300,
+      310,
+      320,
+      330,
+      340,
+      350,
+      360,
+      370,
+      380,
+      390,
+      400,
+      410
+    ],
+    "cell_keys": [
+      262,
+      264,
+      266,
+      268,
+      270,
+      272,
+      274,
+      276,
+      278,
+      280,
+      282,
+      284,
+      286,
+      288,
+      338,
+      340,
+      342,
+      344,
+      346,
+      348,
+      350,
+      352,
+      354,
+      356,
+      358,
+      360,
+      362,
+      364,
+      366,
+      368,
+      370,
+      372,
+      374,
+      376,
+      378,
+      380,
+      382,
+      384,
+      386
+    ]
+  },
+  "unique_survey_timestamps": 50,
+  "key_full_frames": 11,
+  "observations": [
+    {
+      "seconds": 272,
+      "node": "Cellular #37",
+      "scene_frame": 100,
+      "Offset": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "explanation": "早期一次设置；其后仍有调整，不能跳过后续时序。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course07_0272.png",
+      "sha256": "ad235667996c36bcd1eed2cb24534c758db3576273e7a7b57ba2e7a4ed392a8c"
+    },
+    {
+      "seconds": 286,
+      "node": "Cellular #36",
+      "scene_frame": 100,
+      "Offset": [
+        0,
+        0,
+        0.3
+      ],
+      "explanation": "Auto Key开启，W Offset输入0.3。仅凭输入画面不能证明整段曲线已正确建立。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course07_0286.png",
+      "sha256": "e3a3a5161640596421af04e253b83277b4fd8c2ab07ffdea2f9c46aa183e7524"
+    },
+    {
+      "seconds": 310,
+      "node": "Cellular #36",
+      "scene_frame": 18,
+      "Offset": [
+        0,
+        0,
+        0.3
+      ],
+      "explanation": "面板显示W0.3，时间控件为18；与保存态线性轨道在Frame18的0.054不同。这是阶段性界面读数，原因未判定。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course07_0310.png",
+      "sha256": "44c8fd95a8dc59d00032e51f69eed6c15423d69fccc3e481041612ff3d777d0f"
+    },
+    {
+      "seconds": 320,
+      "node": "Cellular #37",
+      "scene_frame": 0,
+      "Offset": [
+        0.5,
+        0.5,
+        0.2
+      ],
+      "explanation": "Frame0读数为W0.2；不是W Angle90，二者是不同字段。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course07_0320.png",
+      "sha256": "9be6328a2c9bec5e80385881b301f7955045d171852182e64085248ec3d85fff"
+    },
+    {
+      "seconds": 330,
+      "node": "Cellular #36",
+      "scene_frame": 66,
+      "Offset": [
+        0,
+        0,
+        0
+      ],
+      "explanation": "此时Frame66显示W0；与保存态线性轨道的0.198不同。不能把原片每个阶段都说成与保存文件一致。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course07_0330.png",
+      "sha256": "de7f42fbc17b370dca6c0760e29249e9e7632481a167f4f60b27d3be23393d01"
+    },
+    {
+      "seconds": 344,
+      "node": "Cellular #37",
+      "scene_frame": 100,
+      "Offset": [
+        0.5,
+        0.5,
+        0.3
+      ],
+      "explanation": "第二轮在Frame100试设W0.3；后面继续修改，不能作为保存终态。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course07_0344.png",
+      "sha256": "97950e2a4f903232cdc78bdff169a59aefcdb88dd050afcba81af3822734a09a"
+    },
+    {
+      "seconds": 356,
+      "node": "Cellular #36",
+      "scene_frame": 100,
+      "Offset": [
+        0,
+        0,
+        0.3
+      ],
+      "explanation": "再次在Frame100设W0.3，与历史保存轨道终点一致。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course07_0356.png",
+      "sha256": "c47e1e80388a560907976d4d57ce08ce3355c77ba648670517a96e930fe7ac34"
+    },
+    {
+      "seconds": 370,
+      "node": "Cellular #37",
+      "scene_frame": 0,
+      "Offset": [
+        0.5,
+        0.5,
+        0.2
+      ],
+      "explanation": "回到Frame0再次确认W0.2。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course07_0370.png",
+      "sha256": "f9d801dfa032416fd605fc93aa7544d612c12c4b098aaac22113bfa0bb830230"
+    },
+    {
+      "seconds": 378,
+      "node": "Cellular #37",
+      "scene_frame": 100,
+      "Offset": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "explanation": "Frame100改为W0.5；与保存轨道终点一致。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course07_0378.png",
+      "sha256": "83ed4285d8d58b0b3af9e65ab5dd0f6d31fb71646624602d7a852947ed54760c"
+    },
+    {
+      "seconds": 382,
+      "node": "Cellular #37",
+      "scene_frame": 100,
+      "Offset": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "explanation": "再次读到W0.5，Auto Key此时已关闭。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course07_0382.png",
+      "sha256": "5867cf3d552254a2077fce951e4158a69a8bb40fbaf25ab55a5266f3d2ee9ea2"
+    },
+    {
+      "seconds": 384,
+      "node": "Cellular #36",
+      "scene_frame": 100,
+      "Offset": [
+        0,
+        0,
+        0.3
+      ],
+      "explanation": "后续再次确认#36的W0.3。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course07_0384.png",
+      "sha256": "ad8a9904019a0bc10f669bb6af90e65c75940be6a20369b2c3a7a9508aaa372f"
+    }
+  ],
+  "controller_record": {
+    "file": "/classroom/course-assets/water-motion-followup/Source_Texture_Animation_Readback.json",
+    "sha256": "4bcdba4ed481469e6d021d61313649cf671ff42ac6123e87350dae0ed4f67b3e"
+  },
+  "saved_keys": {
+    "Cellular36": {
+      "0f": [
+        0,
+        0,
+        0
+      ],
+      "100f": [
+        0,
+        0,
+        0.3
+      ],
+      "tangents": "linear/linear"
+    },
+    "Cellular37": {
+      "0f": [
+        0.5,
+        0.5,
+        0.2
+      ],
+      "100f": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "tangents": "linear/linear"
+    }
+  },
+  "scope_limits": [
+    "Source UI310s/330s does not match saved linear interpolation; reason unproven.",
+    "Video endpoint agreement and saved controllers support partialE8; not proof of complete source reproduction.",
+    "Rain04 binding/controller readback and continuous final visual review remain pending.",
+    "No emission/PF teacher settings established by these material-animation frames."
+  ],
+  "MAX_app_input_performed": false,
+  "new_MAX_files": 0,
+  "continuous_playback_verified": false,
+  "published": false,
+  "full_assignment_acceptance": "0/7"
+}

@@ -1,0 +1,267 @@
+{
+  "source_video": "11月10课堂5.mp4",
+  "source_video_sha256": "6abfbf8cd598001c322c5ea2169b3fb51c037d8562e78baec2483567e9ce3527",
+  "checked_at": "2026-11-11T11:48:42.416050+08:00",
+  "method": "Local sampled stills, contact sheets and enlarged raw readouts; not continuous playback",
+  "reviewed_seconds": [
+    1350,
+    1352,
+    1354,
+    1356,
+    1358,
+    1360,
+    1362,
+    1364,
+    1366,
+    1368,
+    1370,
+    1372,
+    1374,
+    1376,
+    1378,
+    1380,
+    1382,
+    1384,
+    1386,
+    1388,
+    1390,
+    1391,
+    1392,
+    1393,
+    1394,
+    1395,
+    1396,
+    1397,
+    1398,
+    1399,
+    1400,
+    1401,
+    1402,
+    1403,
+    1404,
+    1405,
+    1406,
+    1408,
+    1410,
+    1412
+  ],
+  "window": "Scale Deformation (X)",
+  "locked_XY": "Yellow Make Symmetrical lock visible throughout; exact inherited Y curve not independently read from native teacher file",
+  "points_after_visible_edits": [
+    {
+      "Position": 0,
+      "Scale": 31.481,
+      "readout_seconds": [
+        1368,
+        1370,
+        1372,
+        1374
+      ],
+      "type": "Corner",
+      "type_basis": "INFERRED unchanged default; no endpoint type menu observed"
+    },
+    {
+      "Position": 12.176,
+      "Scale": 85.185,
+      "readout_seconds": [
+        1382,
+        1384,
+        1386,
+        1404,
+        1406,
+        1408,
+        1410,
+        1412
+      ],
+      "type": "Bezier Smooth",
+      "type_basis": "VIDEO_VISIBLE1384 menu and1386 handles"
+    },
+    {
+      "Position": 35.497,
+      "Scale": 100,
+      "readout_seconds": [
+        1376
+      ],
+      "type": "Corner",
+      "type_basis": "INFERRED default inserted point; no later type change observed"
+    },
+    {
+      "Position": 61.088,
+      "Scale": 100,
+      "readout_seconds": [
+        1378
+      ],
+      "type": "Corner",
+      "type_basis": "INFERRED default inserted point; no later type change observed"
+    },
+    {
+      "Position": 81.726,
+      "Scale": 79.63,
+      "readout_seconds": [
+        1392,
+        1393,
+        1394,
+        1395,
+        1396,
+        1397,
+        1398,
+        1400,
+        1402
+      ],
+      "type": "Bezier Smooth",
+      "type_basis": "VIDEO_VISIBLE1393 menu and1394–1395 handles"
+    },
+    {
+      "Position": 100,
+      "Scale": 42.593,
+      "readout_seconds": [
+        1366
+      ],
+      "type": "Corner",
+      "type_basis": "INFERRED unchanged default; no endpoint type menu observed"
+    }
+  ],
+  "precision": "VIDEO_VISIBLE rounded readouts, no substitution of hidden decimals",
+  "chronology": [
+    {
+      "seconds": 1356,
+      "action": "Insert first internal point",
+      "value": [
+        11.97,
+        100
+      ]
+    },
+    {
+      "seconds": 1358,
+      "action": "Insert right internal point",
+      "value": [
+        81.933,
+        100
+      ]
+    },
+    {
+      "seconds": [
+        1364,
+        1366
+      ],
+      "action": "Lower right endpoint",
+      "transient": [
+        100,
+        59.259
+      ],
+      "settled_readout": [
+        100,
+        42.593
+      ]
+    },
+    {
+      "seconds": [
+        1368,
+        1370
+      ],
+      "action": "Lower left endpoint",
+      "value": [
+        0,
+        31.481
+      ]
+    },
+    {
+      "seconds": 1376,
+      "action": "Insert middle-left point",
+      "value": [
+        35.497,
+        100
+      ]
+    },
+    {
+      "seconds": 1378,
+      "action": "Insert middle-right point",
+      "value": [
+        61.088,
+        100
+      ]
+    },
+    {
+      "seconds": [
+        1382,
+        1384,
+        1386
+      ],
+      "action": "Move first internal point then choose Bezier Smooth",
+      "value": [
+        12.176,
+        85.185
+      ]
+    },
+    {
+      "seconds": [
+        1391,
+        1392,
+        1393,
+        1395
+      ],
+      "action": "Move right internal point then choose Bezier Smooth",
+      "transient": [
+        81.726,
+        75.926
+      ],
+      "settled_readout": [
+        81.726,
+        79.63
+      ]
+    },
+    {
+      "seconds": [
+        1396,
+        1397,
+        1398,
+        1404,
+        1405,
+        1406
+      ],
+      "action": "Pointer near Bezier handles; absolute handle values not shown; do not claim exact final tangents"
+    }
+  ],
+  "evidence_files": [
+    {
+      "file": "scale_detail_1.jpg",
+      "sha256": "fc3eccce0ce838d43198461b31f4f9edf5c6285e5ff0373577512590a74754b5"
+    },
+    {
+      "file": "scale_detail_2.jpg",
+      "sha256": "47d65e752b175a68fb4796b1866b82b18c8542a908f47b9ad2df93d3ff9fc841"
+    },
+    {
+      "file": "scale_detail_3.jpg",
+      "sha256": "eeef0eb5600cea20645184bcebd6a72d1a7f99dc60aa14f6e86e3c7f118237f9"
+    },
+    {
+      "file": "scale_numeric_strips.png",
+      "sha256": "8e6cb1149126bbcdff1d02b51aa8420f11553bb09e4743b829ce9a36d1cc4c0f"
+    },
+    {
+      "file": "1378_00.jpg",
+      "sha256": "3c179aaaeba891c08d7b348b61c716b1a47213a86b26143625a8516af0322e29"
+    },
+    {
+      "file": "1384_00.jpg",
+      "sha256": "5a2367a985dd5f3521c1c3ba39cff1c8ab3b1eb30b7e2d812e1ef7c86dfd2566"
+    },
+    {
+      "file": "1393_00.jpg",
+      "sha256": "52d30c432aa1fae64a73aef1881be2e27cd6568efb749e4150fbe66a73f297c9"
+    },
+    {
+      "file": "1412_00.jpg",
+      "sha256": "5b896d9652c93efaa91182ec4d4e6e189ff311516177d0ee7bc51c2eb2a603d4"
+    }
+  ],
+  "implemented_in_MAX": false,
+  "limits": [
+    "Final handle positions and any subtle handle edits remain unverified",
+    "Corner types for endpoints and middle points are inferred from default insertion and absence of observed conversion",
+    "This stage is not the later Twist Deformation at2690–3005s",
+    "No final assignment acceptance"
+  ],
+  "final_assignment_pass": false
+}

@@ -1,0 +1,87 @@
+{
+  "source_video": "[本机资料路径]",
+  "classification": "VIDEO_VISIBLE rounded parameters; grouped native checkpoints SUPPLEMENT; inherited UV INFERRED and motion/tangents SOURCE_ASSISTED",
+  "events": [
+    {
+      "seconds": [
+        1936,
+        1940
+      ],
+      "observation": "Right endpoint100 becomes black"
+    },
+    {
+      "seconds": [
+        1942,
+        1944
+      ],
+      "observation": "White flag74 moves to78"
+    },
+    {
+      "seconds": [
+        1948,
+        1952
+      ],
+      "observation": "Gray sceneRGB0.147 each/display107 inserted31 then moved38"
+    },
+    {
+      "seconds": [
+        1956
+      ],
+      "observation": "Linear Gradient Type; explicitchannel1,UV,offsets0,tiling1,angles0,U/VTileOFF,mirrorsOFF,Blur1,BlurOffset0;flags0black/38gray/78white/100black"
+    },
+    {
+      "seconds": [
+        1964
+      ],
+      "observation": "Interpolation EaseIn"
+    },
+    {
+      "seconds": [
+        1976
+      ],
+      "observation": "Fourth Composite layer widthgradient Multiply aboveNoise"
+    },
+    {
+      "seconds": [
+        2014,
+        2017
+      ],
+      "observation": "Newflag3 initiallysampled1/1/1 then setblack"
+    },
+    {
+      "seconds": [
+        2020,
+        2022,
+        2026
+      ],
+      "observation": "Newflag97 initiallysampled46/46/46 then setblack"
+    },
+    {
+      "seconds": [
+        2044,
+        2048
+      ],
+      "observation": "Noise movedabove widthgradient; final bottom-to-top black,animatedgradient,widthgradient,Noise"
+    },
+    {
+      "seconds": [
+        2064
+      ],
+      "observation": "Goldenrenderpreview"
+    }
+  ],
+  "native_UI_evidence": {
+    "32": "Linear after reopen",
+    "33": "EaseIn after reopen",
+    "35": "EaseIn after reopen and again after rendering",
+    "34": "inherited EaseIn; no independent34 UI screenshot"
+  },
+  "chronology_limit": "Stage32 connects fourthlayer before EaseIn for checkpoint convenience. This is not exact teacher mouse/wire chronology.",
+  "precision_limit": "Gray0.147 and integer flagpositions reproduce displayed rounding; hidden full-precision values were not copied.",
+  "remaining": [
+    "Later UV boundary edits2087–2111",
+    "Mapped coloredEmission",
+    "ParticleFlow/Star/Spin",
+    "Remaininglessons andfullrubric"
+  ]
+}

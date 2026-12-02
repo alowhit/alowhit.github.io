@@ -1,0 +1,1138 @@
+{
+  "updated_at": "2026-11-11T13:11:56.944738+08:00",
+  "source_video": "[本机资料路径]",
+  "source_video_sha256": "6abfbf8cd598001c322c5ea2169b3fb51c037d8562e78baec2483567e9ce3527",
+  "review_scope": {
+    "method": "Offline full-frame sampled contact sheets, selected individual frames and two0.2s menu sequences; no continuous playback",
+    "reviewed_seconds": [
+      370,
+      371,
+      372,
+      373,
+      374,
+      375,
+      376,
+      377,
+      378,
+      379,
+      380,
+      381,
+      382,
+      383,
+      384,
+      385,
+      386,
+      387,
+      388,
+      389,
+      390,
+      391,
+      392,
+      393,
+      394,
+      395,
+      396,
+      397,
+      398,
+      399,
+      400,
+      401,
+      402,
+      403,
+      404,
+      404.2,
+      404.4,
+      404.6,
+      404.8,
+      405,
+      406,
+      407,
+      408,
+      409,
+      410,
+      411,
+      412,
+      413,
+      414,
+      415,
+      416,
+      417,
+      418,
+      419,
+      420,
+      421,
+      422,
+      423,
+      424,
+      425,
+      426,
+      427,
+      428,
+      429,
+      430,
+      431,
+      432,
+      433,
+      434,
+      435,
+      436,
+      437,
+      438,
+      439,
+      440,
+      441,
+      442,
+      443,
+      444,
+      445,
+      446,
+      446.2,
+      446.4,
+      446.6,
+      446.8,
+      447,
+      448,
+      449,
+      450,
+      451,
+      452,
+      453,
+      454,
+      455,
+      456,
+      457,
+      458,
+      459,
+      460,
+      461,
+      462,
+      463,
+      464,
+      465,
+      466,
+      467,
+      468,
+      469,
+      470,
+      471,
+      472,
+      473,
+      474,
+      475,
+      476,
+      477,
+      478,
+      479,
+      480,
+      481,
+      482,
+      483,
+      484,
+      485,
+      486,
+      487,
+      488,
+      489,
+      490,
+      491,
+      492,
+      493,
+      494,
+      495,
+      496,
+      497,
+      498,
+      499,
+      500,
+      501,
+      502,
+      503,
+      504,
+      505,
+      506,
+      507,
+      508,
+      509,
+      510,
+      511,
+      512,
+      513,
+      514,
+      515,
+      516,
+      517,
+      518,
+      519,
+      520,
+      521,
+      522,
+      523,
+      524,
+      525,
+      526,
+      527,
+      528,
+      529,
+      530,
+      531,
+      532,
+      533,
+      534,
+      535,
+      536,
+      537,
+      538,
+      539,
+      540,
+      541,
+      542,
+      543,
+      544,
+      545,
+      546,
+      547,
+      548,
+      549,
+      550,
+      551,
+      552,
+      553,
+      554,
+      555,
+      556,
+      557,
+      558,
+      559,
+      560,
+      561,
+      562,
+      563,
+      564,
+      565,
+      566,
+      567,
+      568,
+      569,
+      570,
+      571,
+      572,
+      573,
+      574,
+      575,
+      576,
+      577,
+      578,
+      579,
+      580,
+      581,
+      582,
+      583,
+      584,
+      585,
+      586,
+      587,
+      588,
+      589,
+      590,
+      591,
+      592,
+      593,
+      594,
+      595,
+      596,
+      597,
+      598,
+      599,
+      600,
+      610,
+      620,
+      630,
+      640,
+      650,
+      660,
+      670,
+      680,
+      690,
+      700,
+      710,
+      720,
+      721,
+      722,
+      723,
+      724,
+      725,
+      726,
+      727,
+      728,
+      729,
+      730,
+      731,
+      732,
+      733,
+      734,
+      735,
+      736,
+      737,
+      738,
+      739,
+      740,
+      741,
+      742,
+      743,
+      744,
+      745,
+      746,
+      747,
+      748,
+      749,
+      750,
+      751,
+      752,
+      753,
+      754,
+      755,
+      756,
+      757,
+      758,
+      759,
+      760,
+      770,
+      780,
+      790,
+      800,
+      810,
+      820,
+      830,
+      840,
+      850,
+      860,
+      870,
+      880,
+      890,
+      900,
+      910,
+      920,
+      930,
+      940,
+      950,
+      960,
+      970,
+      980
+    ],
+    "contact_sheets": [
+      "dense_370_430_1_1.jpg",
+      "dense_370_430_1_2.jpg",
+      "dense_370_430_1_3.jpg",
+      "dense_370_430_1_4.jpg",
+      "dense_370_430_1_5.jpg",
+      "dense_370_430_1_6.jpg",
+      "dense_370_430_1_7.jpg",
+      "dense_370_430_1_8.jpg",
+      "dense_370_430_1_9.jpg",
+      "dense_370_430_1_10.jpg",
+      "dense_370_430_1_11.jpg",
+      "dense_430_500_1_1.jpg",
+      "dense_430_500_1_2.jpg",
+      "dense_430_500_1_3.jpg",
+      "dense_430_500_1_4.jpg",
+      "dense_430_500_1_5.jpg",
+      "dense_430_500_1_6.jpg",
+      "dense_430_500_1_7.jpg",
+      "dense_430_500_1_8.jpg",
+      "dense_430_500_1_9.jpg",
+      "dense_430_500_1_10.jpg",
+      "dense_430_500_1_11.jpg",
+      "dense_430_500_1_12.jpg",
+      "dense_500_560_1_1.jpg",
+      "dense_500_560_1_2.jpg",
+      "dense_500_560_1_3.jpg",
+      "dense_500_560_1_4.jpg",
+      "dense_500_560_1_5.jpg",
+      "dense_500_560_1_6.jpg",
+      "dense_500_560_1_7.jpg",
+      "dense_500_560_1_8.jpg",
+      "dense_500_560_1_9.jpg",
+      "dense_500_560_1_10.jpg",
+      "dense_500_560_1_11.jpg",
+      "dense_560_600_1_1.jpg",
+      "dense_560_600_1_2.jpg",
+      "dense_560_600_1_3.jpg",
+      "dense_560_600_1_4.jpg",
+      "dense_560_600_1_5.jpg",
+      "dense_560_600_1_6.jpg",
+      "dense_560_600_1_7.jpg",
+      "dense_600_980_10_1.jpg",
+      "dense_600_980_10_2.jpg",
+      "dense_600_980_10_3.jpg",
+      "dense_600_980_10_4.jpg",
+      "dense_600_980_10_5.jpg",
+      "dense_600_980_10_6.jpg",
+      "dense_600_980_10_7.jpg",
+      "dense_720_760_1_1.jpg",
+      "dense_720_760_1_2.jpg",
+      "dense_720_760_1_3.jpg",
+      "dense_720_760_1_4.jpg",
+      "dense_720_760_1_5.jpg",
+      "dense_720_760_1_6.jpg",
+      "dense_720_760_1_7.jpg",
+      "path_menu_404.jpg",
+      "path_menu_446.jpg"
+    ],
+    "individual_full_frames": [
+      401,
+      404,
+      405,
+      441,
+      445,
+      446,
+      447,
+      551,
+      559,
+      572,
+      590,
+      600,
+      722,
+      724,
+      731,
+      733,
+      735,
+      736,
+      756,
+      404.8,
+      446.8
+    ],
+    "focused_intervals_seconds": [
+      [
+        370,
+        600,
+        1
+      ],
+      [
+        720,
+        760,
+        1
+      ]
+    ],
+    "survey_interval_seconds": [
+      600,
+      980,
+      10
+    ]
+  },
+  "events": [
+    {
+      "seconds": [
+        370,
+        371,
+        372,
+        373,
+        374,
+        375,
+        376,
+        377,
+        378
+      ],
+      "operation": "Create Line",
+      "observed": "Line creation produces an angular open path around the blade, initially on the construction plane; later views show two separate endpoints.",
+      "limits": "No exact click coordinates or hidden snap state reconstructed. Initial path is not the final closed source spline."
+    },
+    {
+      "seconds": [
+        379,
+        380,
+        381,
+        382,
+        383,
+        384,
+        385,
+        386,
+        387,
+        388,
+        389,
+        390,
+        391,
+        392,
+        393,
+        394,
+        395,
+        396,
+        397,
+        398,
+        399,
+        400
+      ],
+      "operation": "Vertex height adjustment",
+      "observed": "Modify Vertex mode; selected nodes are raised/lowered, with orbit changes between edits, producing a 3D path.",
+      "limits": "Do not count orbit movement as vertex displacement. Exact accepted world positions remain SOURCE_ASSISTED."
+    },
+    {
+      "seconds": [
+        401,
+        404,
+        404.2,
+        404.4,
+        404.6,
+        404.8,
+        405
+      ],
+      "operation": "Ten selected vertices → Smooth",
+      "observed": "401 reads 10 selected vertices.404 initially hovers Corner;404.8 explicitly highlights Smooth.405 shows curved segments replacing the angular path.",
+      "limits": "The integer404s frame alone does not establish Smooth. The subsecond menu and next geometry establish the transition."
+    },
+    {
+      "seconds": [
+        406,
+        407,
+        408,
+        409,
+        410,
+        411,
+        412,
+        413,
+        414,
+        415,
+        416,
+        417,
+        418,
+        419,
+        420,
+        421,
+        422,
+        423,
+        424,
+        425,
+        426,
+        427,
+        428,
+        429,
+        430,
+        431,
+        432,
+        433,
+        434,
+        435,
+        436,
+        437,
+        438,
+        439
+      ],
+      "operation": "Adjust the open smooth path",
+      "observed": "Individual node edits and orbit changes continue. Separate endpoints remain visible, including around420s.",
+      "limits": "Retracts the preliminary commentary impression of closure near420s. Source final closed12-knot data cannot be applied to this earlier stage."
+    },
+    {
+      "seconds": [
+        440,
+        441,
+        442,
+        443,
+        444,
+        445,
+        446,
+        446.2,
+        446.4,
+        446.6,
+        446.8,
+        447,
+        448
+      ],
+      "operation": "Bezier conversion",
+      "observed": "441 highlights Bezier for spline1/vertex6; the prior Smooth state is checked.443 shows handles.445 selects10vertices.446.8 highlights Bezier for that selection;447–448 display handles throughout the path.",
+      "limits": "The conversion sequence is established, but exact tangent vectors and each later drag are not enumerated."
+    },
+    {
+      "seconds": [
+        449,
+        450,
+        451,
+        452,
+        453,
+        454,
+        455,
+        456,
+        457,
+        458,
+        459,
+        460,
+        461,
+        462,
+        463,
+        464,
+        465,
+        466,
+        467,
+        468,
+        469,
+        470,
+        471,
+        472,
+        473,
+        474,
+        475,
+        476,
+        477,
+        478,
+        479,
+        480,
+        481,
+        482,
+        483,
+        484,
+        485,
+        486,
+        487,
+        488,
+        489,
+        490,
+        491,
+        492,
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499,
+        500,
+        501,
+        502,
+        503,
+        504,
+        505,
+        506,
+        507,
+        508,
+        509,
+        510,
+        511,
+        512,
+        513,
+        514
+      ],
+      "operation": "Bezier handle and vertex refinement",
+      "observed": "450–453 visibly lengthen/reorient the lower-node tangent. Further right-side and upper-node handle edits alternate with orbit inspections.513–514 exit vertex level; path remains open.",
+      "limits": "No exact coordinate/handle values asserted. Full-frame samples are not continuous playback."
+    },
+    {
+      "seconds": [
+        515,
+        519,
+        528,
+        545,
+        551,
+        556,
+        557,
+        558,
+        559,
+        560
+      ],
+      "operation": "Assign Path Constraint",
+      "observed": "Select Kneif, open Motion and Position assignment.551 explicitly selects Path Constraint;556–557 show its rollout.558 activates Add Path;559 lists Line001 with Weight50 and Percent Along Path0 at frame0; Follow is initially OFF.",
+      "limits": "Source-driven existing stage09 remains SOURCE_ASSISTED. This records teacher chronology without redoing MAX input."
+    },
+    {
+      "seconds": [
+        561,
+        562,
+        563,
+        564,
+        565,
+        566,
+        567,
+        568,
+        569,
+        570,
+        571,
+        572,
+        573,
+        574,
+        575,
+        576,
+        577,
+        578,
+        579,
+        580,
+        581,
+        582,
+        583
+      ],
+      "operation": "Scrub then enable Follow",
+      "observed": "561–570 scrub through the animation with the blade translating without following the tangent.572 shows Follow checked and changed blade orientation; later scrubbing varies orientation.",
+      "limits": "Scrubbing is visible; exact percent-controller keys and interpolation are not enumerated from these samples."
+    },
+    {
+      "seconds": [
+        584,
+        585,
+        586,
+        587,
+        588,
+        589,
+        590,
+        591,
+        592,
+        593,
+        594,
+        595,
+        596,
+        597,
+        598,
+        599,
+        600
+      ],
+      "operation": "Axis trial",
+      "observed": "Lower Path Parameters are exposed; by590 AxisY is selected, Follow/Constant Velocity/Loop are ON, Bank/Allow Upside Down/Relative/Flip are OFF.599–600 show playback active.",
+      "limits": "These are trial settings at590–600s. Final source uses X plusFlip; the later transition is outside this focused parameter review. Sampled playback frames do not constitute continuous playback verification."
+    },
+    {
+      "seconds": [
+        610,
+        620,
+        630,
+        640,
+        650,
+        660,
+        670,
+        680,
+        690,
+        700,
+        710,
+        720
+      ],
+      "operation": "Return to path editing",
+      "observed": "620 returns to Line001;630–720 survey frames show further vertex and handle shaping, with the endpoints still separate.",
+      "limits": "Ten-second survey only; not every edit or exact accepted coordinate is verified."
+    },
+    {
+      "seconds": [
+        720,
+        721,
+        722,
+        723,
+        724,
+        725,
+        726,
+        727,
+        728,
+        729,
+        730
+      ],
+      "operation": "Create an additional short spline",
+      "observed": "722 explicitly enables Create Line in the existing Line001 object.723–727 add a short angular spline near the open ends.728–730 scroll the geometry rollout.",
+      "limits": "Construction and cursor previews must not be mistaken for the final accepted knot count. New-spline coordinates and full knot history remain unresolved."
+    },
+    {
+      "seconds": [
+        731,
+        732,
+        733,
+        734,
+        735,
+        736,
+        737
+      ],
+      "operation": "Connect both ends and close",
+      "observed": "731 explicitly enables Connect.733 shows a connection from the original inner endpoint to the added spline.735 shows a dashed connection preview to the remaining yellow endpoint.736 shows that second connection as solid; the path is now visually closed.",
+      "limits": "Closure is supported by the command and before/after geometry. It is not a Weld or Close-button observation. Exact final node count is separately SOURCE_ASSISTED."
+    },
+    {
+      "seconds": [
+        738,
+        739,
+        740,
+        741,
+        742,
+        743,
+        744,
+        745,
+        746,
+        747,
+        748,
+        749,
+        750,
+        751,
+        752,
+        753,
+        754,
+        755,
+        756,
+        757,
+        758,
+        759,
+        760
+      ],
+      "operation": "Refine the added connection",
+      "observed": "The new connection is reshaped through node/handle edits.755–756 show a context menu;756 hovers Corner, followed by a changed rounded contour at757–760.",
+      "limits": "The accepted menu choice after756 is not established here; hovering Corner is not proof of executing it. No unsupported conversion name assigned."
+    },
+    {
+      "seconds": [
+        770,
+        780,
+        790,
+        800,
+        810,
+        820,
+        830,
+        840,
+        850,
+        860,
+        870
+      ],
+      "operation": "Later path survey",
+      "observed": "Further handle editing continues through830;840–860 show the closed path with the constrained blade at different times.870 opens creation controls.",
+      "limits": "Survey only. Exact node removal/merging needed to reconcile the final12-knot source is still unverified."
+    },
+    {
+      "seconds": [
+        880,
+        890,
+        900,
+        910,
+        920,
+        930,
+        940,
+        950,
+        960,
+        970,
+        980
+      ],
+      "operation": "Helper and trajectory survey",
+      "observed": "Point001 appears, snapping controls are opened, helper placement/linking work follows, then Motion Paths is visible by980.",
+      "limits": "Survey only. Exact helper snapping, transform and linking chronology requires focused review; existing helper checkpoint is SOURCE_ASSISTED."
+    }
+  ],
+  "source_assisted_comparison": {
+    "report": "/classroom/course-assets/course62-loft/Sward2_Detailed_Source_Readback.json",
+    "source_sha256": "8891db13d6b2bd21ec83705c670b628a86b889173f5c1af45fc8c5b66b804d94",
+    "node": "Line001",
+    "closed": true,
+    "knot_count": 12,
+    "classification": "SOURCE_ASSISTED final source state. Does not prove early path closure, initial12nodes, every later edit or exact teacher mouse chronology."
+  },
+  "evidence_files": [
+    {
+      "file": "dense_370_430_1_1.jpg",
+      "sha256": "855d5a5d9d8bc921e4b0e809c1770688bffe4966b02df109e20166fbe3a2d40e"
+    },
+    {
+      "file": "dense_370_430_1_2.jpg",
+      "sha256": "80314766ce72eb683966f9aed081fcae6288c86ad1b9459c9a3af0bd4951f152"
+    },
+    {
+      "file": "dense_370_430_1_3.jpg",
+      "sha256": "b68447fa52f18ac48c3d7ba5271aeb325e0f097959604418a1289639144ccffe"
+    },
+    {
+      "file": "dense_370_430_1_4.jpg",
+      "sha256": "66f101d3e7da1e86999f751a1b82ea5182bb3cdc1ce80211c78a53eef14f2a3b"
+    },
+    {
+      "file": "dense_370_430_1_5.jpg",
+      "sha256": "adba9d4436860f9ac1d2321ab11fb9f5de11d43d5966371d17fb7d1cfe65157c"
+    },
+    {
+      "file": "dense_370_430_1_6.jpg",
+      "sha256": "f363eb0a22614e817f9587931db004189a7f8e4d9a46f79605adf54582f4c2b3"
+    },
+    {
+      "file": "dense_370_430_1_7.jpg",
+      "sha256": "87f05dc9123437ad3d1b350013fd553fdb97ba7defd7c53139317ca805c5a321"
+    },
+    {
+      "file": "dense_370_430_1_8.jpg",
+      "sha256": "c965ba7fc9e7c8e6ccc4b5bb9c6854c9d4a1ec8c1d4912eb9dd618bc19a80b62"
+    },
+    {
+      "file": "dense_370_430_1_9.jpg",
+      "sha256": "e30f836981c2779bc1e1ef9e7b7d909f76296b37908356f88212638c6d5b8b6e"
+    },
+    {
+      "file": "dense_370_430_1_10.jpg",
+      "sha256": "65cc6ed53ea558246875e7ec17d7acd1db12d93d0d6546e274562eea7afe16f7"
+    },
+    {
+      "file": "dense_370_430_1_11.jpg",
+      "sha256": "42a102f847bfdb24b69cfe0f0fa3df40cc5a9b208e905447d3b08f9c1b0b6acc"
+    },
+    {
+      "file": "dense_430_500_1_1.jpg",
+      "sha256": "8160d804be085fc7589a482b833bc3d71732af1a96ae0dbb628f96144e890644"
+    },
+    {
+      "file": "dense_430_500_1_2.jpg",
+      "sha256": "960fe53d4c552f603dff981a162c086024ee0a1ab39e41c7c6f6341edab35ee7"
+    },
+    {
+      "file": "dense_430_500_1_3.jpg",
+      "sha256": "59bfb58bc15e212a160da0f08251ed5ba44ac016dca3cb8f30c532c2b05250da"
+    },
+    {
+      "file": "dense_430_500_1_4.jpg",
+      "sha256": "ee76137b3a4abfc585d4b86b28b80fffb7b1c58a170b6f81419776fa47889e34"
+    },
+    {
+      "file": "dense_430_500_1_5.jpg",
+      "sha256": "53b31e9e233e64efdbb09ed35c46737d2d6a2bc00adf25a68823f177d4435ad1"
+    },
+    {
+      "file": "dense_430_500_1_6.jpg",
+      "sha256": "945f197c8c06e2bd87b92fcd62a89a3361d2e2367ee39b5284b4771a595e7880"
+    },
+    {
+      "file": "dense_430_500_1_7.jpg",
+      "sha256": "36f68ff7597b254f55cd5d548bb74aba724a58670443505d1fd0ecefd9da4853"
+    },
+    {
+      "file": "dense_430_500_1_8.jpg",
+      "sha256": "a73e6273a97c87615c5a8fc827d189318623304d2abca89363de851634df111c"
+    },
+    {
+      "file": "dense_430_500_1_9.jpg",
+      "sha256": "df5ea17784b1b2199f0b01ad8b05ef38f5c3632f9e6242561df9a6d82e720eb3"
+    },
+    {
+      "file": "dense_430_500_1_10.jpg",
+      "sha256": "4999fccd11f0075724b97768dca9959424272a40da91d761201297e24ee79d35"
+    },
+    {
+      "file": "dense_430_500_1_11.jpg",
+      "sha256": "da9dcc9499330ed359bec6af7684d4ecbe528145fdc9b3c5b47919463c454fc8"
+    },
+    {
+      "file": "dense_430_500_1_12.jpg",
+      "sha256": "56fc846c72bb2b15ffa522ad3c59e3a8deed978cc9230a2d71cdbada3343fec3"
+    },
+    {
+      "file": "dense_500_560_1_1.jpg",
+      "sha256": "b6099cfa2bebb7507b822b2b1df86eea95e18458bf201810803606e2b6954cd4"
+    },
+    {
+      "file": "dense_500_560_1_2.jpg",
+      "sha256": "8dde34412b5b5bdade26b8e817efd1d033db76911a654563b4f6dfbd4c7948e1"
+    },
+    {
+      "file": "dense_500_560_1_3.jpg",
+      "sha256": "f8a3ef5b856f902665a1e9b3294b3f4cbbc426a171b1786574df961a49b25509"
+    },
+    {
+      "file": "dense_500_560_1_4.jpg",
+      "sha256": "304c6566b84dfd35faa41af7691f290bcd306876a61b4fea165d198269e39980"
+    },
+    {
+      "file": "dense_500_560_1_5.jpg",
+      "sha256": "3a5661af03b8bbc9138586db5092023cd4cb6a363044983026da37b81ab8b3a5"
+    },
+    {
+      "file": "dense_500_560_1_6.jpg",
+      "sha256": "80b47d6f5a5ce27ca51bc29d805368f9ff904d027614e327967788189ead70f7"
+    },
+    {
+      "file": "dense_500_560_1_7.jpg",
+      "sha256": "d5fc9d6e4c0e52084fcd9c180d268464bab4624757ff413d06a933ea53a9cfba"
+    },
+    {
+      "file": "dense_500_560_1_8.jpg",
+      "sha256": "ba40a98edfbfea5ce94209c4016ec96a0029938e7233d38a0c4eeeee3a89adf0"
+    },
+    {
+      "file": "dense_500_560_1_9.jpg",
+      "sha256": "8e3bf3b9321fa6d2d1195e84abe28dfa32308886858785a10e69d558b9185e58"
+    },
+    {
+      "file": "dense_500_560_1_10.jpg",
+      "sha256": "2878468cfa5a0f517e1809d3f1e6e6120a3ba7e4b1e1068cb258564b49ccfbce"
+    },
+    {
+      "file": "dense_500_560_1_11.jpg",
+      "sha256": "c23ad188d5776ec028201aa8ebbf62826a60a4fe0779e948bbe7bca5912964a5"
+    },
+    {
+      "file": "dense_560_600_1_1.jpg",
+      "sha256": "6772ab521aa35c9c490d99a35d65735b2c2e023835215316e52c0e7e201e4525"
+    },
+    {
+      "file": "dense_560_600_1_2.jpg",
+      "sha256": "10f5987538a77dd7eab849798f0069114df39892a87e4823f537f322fe118229"
+    },
+    {
+      "file": "dense_560_600_1_3.jpg",
+      "sha256": "ab653079c9f72d7782cf137c38bf2b9fa74a48906e8767bad3ddf6a98beac9a1"
+    },
+    {
+      "file": "dense_560_600_1_4.jpg",
+      "sha256": "f3a00b8e5328a5c7acea808f2d2bf5e6628ffa9ca21e0594cab5cc1e4597fe20"
+    },
+    {
+      "file": "dense_560_600_1_5.jpg",
+      "sha256": "1a9f2d5dc721950e438ab2562b996cd663f9861e71edba555c1362c1cc184b6c"
+    },
+    {
+      "file": "dense_560_600_1_6.jpg",
+      "sha256": "fa5a42459be7853f96ed787a635c6b75c1f734bf860c983bb923a3b759e12ace"
+    },
+    {
+      "file": "dense_560_600_1_7.jpg",
+      "sha256": "af389ba6e28579582a3fd77c5eba7c35c2d23cb03fceffa600a88f67d8c8b48c"
+    },
+    {
+      "file": "dense_600_980_10_1.jpg",
+      "sha256": "3ecdd83118bfd089504b57398f07b333e0880bcaa20a57f33a1f5722369a1491"
+    },
+    {
+      "file": "dense_600_980_10_2.jpg",
+      "sha256": "b41caaf223ba92bf5a3d3195eea1cf7a4f67e5afde3a22185830732d69a48624"
+    },
+    {
+      "file": "dense_600_980_10_3.jpg",
+      "sha256": "99da44bb35c5c8ba013d919a4190cfcb95c30c028ac4ac6e953c75cc9789d1b6"
+    },
+    {
+      "file": "dense_600_980_10_4.jpg",
+      "sha256": "f5bcf923b59808721692c49ee53db45b08842427e5d5f13e83c44a46d745f88a"
+    },
+    {
+      "file": "dense_600_980_10_5.jpg",
+      "sha256": "e6d430b7d235fa36b307ab76a511916532f291b28c67a2b0d798c79e02f60613"
+    },
+    {
+      "file": "dense_600_980_10_6.jpg",
+      "sha256": "c4c54bf9d4c8dddd2a34ae83c363e8ec46963d1a0d16c05f68d2006bb103b1e7"
+    },
+    {
+      "file": "dense_600_980_10_7.jpg",
+      "sha256": "816fae678372ec56188e0e466ca9bbc9ccc09aad4c9e30fe378dca855374472c"
+    },
+    {
+      "file": "dense_720_760_1_1.jpg",
+      "sha256": "1309ee5231cd220816ac244836be9806913b20e4ac189d70b09b03c3d229cc72"
+    },
+    {
+      "file": "dense_720_760_1_2.jpg",
+      "sha256": "2b88adcaeaf6f5ae7caa4f93d80b23bba0cc02edb5f2e9d84beb634135e4d07f"
+    },
+    {
+      "file": "dense_720_760_1_3.jpg",
+      "sha256": "efa5a698fa8d0e072d42fe6a2bf5792e8002ca2a5f4302a6191e483e1ed8fd47"
+    },
+    {
+      "file": "dense_720_760_1_4.jpg",
+      "sha256": "b67a0a92c0eff69fb4a72a647b8d7eef3b9e314fce23e986849b8fa607396fd3"
+    },
+    {
+      "file": "dense_720_760_1_5.jpg",
+      "sha256": "aab0889f2d885ea8e9d1dec227ea87166a2e8b7ebc9060d1f7aa4fded12c4090"
+    },
+    {
+      "file": "dense_720_760_1_6.jpg",
+      "sha256": "dc71dea4bd095213700395f904a28b2b772dea748b02b208048180dd0d624d77"
+    },
+    {
+      "file": "dense_720_760_1_7.jpg",
+      "sha256": "d397c7d09a2f0723891ee7a89087a8723ef6b3f3f085052a02a7cb88adca4d6d"
+    },
+    {
+      "file": "path_menu_404.jpg",
+      "sha256": "50d5690c436cbd7dcf27dffa03d966baaeed0854909a41cb99b91f5e768c4add"
+    },
+    {
+      "file": "path_menu_446.jpg",
+      "sha256": "1d254eca9abb0f8fe7cdd5c7e9dde5acb68e5526dd05a3f4f48ec482ff59f740"
+    },
+    {
+      "file": "0404.80.jpg",
+      "sha256": "2330c388423c9025847ec63590a59ca1e05790db7b3fa41bd158d0786601edc2"
+    },
+    {
+      "file": "0446.80.jpg",
+      "sha256": "ccbe1a219bed779930a13143b8991dd07cd3974a76e4881c5b527ce8ba2d022d"
+    },
+    {
+      "file": "0401_00.jpg",
+      "sha256": "63604b4b95e7cd402944b28fe38572ca55e795d6f02847ec0dfdb05929e46066"
+    },
+    {
+      "file": "0404_00.jpg",
+      "sha256": "969a9fa9cd596949e3e8141ac9ec5c88602eb7be3875a9caa32a8d35777d7452"
+    },
+    {
+      "file": "0405_00.jpg",
+      "sha256": "152526365a39310b64779770ff453323530c73d3f048ca174425d08631c4d684"
+    },
+    {
+      "file": "0441_00.jpg",
+      "sha256": "7dcc4a571b76ce397cc8a3a4c064a94659c8d333eb5b93e4f55cabeb3340d0ee"
+    },
+    {
+      "file": "0445_00.jpg",
+      "sha256": "3aa29b52465b2fa18333cab8165ea7bb085aed61363c773dfc766300064ddb9f"
+    },
+    {
+      "file": "0446_00.jpg",
+      "sha256": "58da48e917ffc1bde02a0dda60449b384abcbfd195b4fd9fcb09925911be84f9"
+    },
+    {
+      "file": "0447_00.jpg",
+      "sha256": "084d27d923ca8726ce4e26d5c7892a50701bae98bc69a9b69f38bb5dc2b140b3"
+    },
+    {
+      "file": "0551_00.jpg",
+      "sha256": "1ace36cf63f883c1573159cc821cb9198af0b2bd95dbf326687d4abbe047e89f"
+    },
+    {
+      "file": "0559_00.jpg",
+      "sha256": "daa57ca79f7c67f86698fb5fbaadf96f3d4ad517437501700d1db16b5164e1b8"
+    },
+    {
+      "file": "0572_00.jpg",
+      "sha256": "776579f7611e972a41188d728bb94f1bad1219f6e2daca48f1756cb0832983d5"
+    },
+    {
+      "file": "0590_00.jpg",
+      "sha256": "f1874f85c8a1f61f5c8c9faae71ef8d762b1b7946832a11ee3e61f77ca90dec8"
+    },
+    {
+      "file": "0600_00.jpg",
+      "sha256": "41110fe10b8a893abd68b29d70fd9609880a0e9bb7b6c3e27660695bfc7b749b"
+    },
+    {
+      "file": "0722_00.jpg",
+      "sha256": "f5435610d2f0bc83156e0d5e917f8d35c916eadd777233369a2dc9a9137e175d"
+    },
+    {
+      "file": "0724_00.jpg",
+      "sha256": "ebef02295d4da4be8bc95df7a2c5f7f31af5fcd32b467272d385ad2c4ac259b7"
+    },
+    {
+      "file": "0731_00.jpg",
+      "sha256": "ec5729f03579c1bcc18faf8e7e151bf3188b33c91d19e6fb3e7257f557ac338f"
+    },
+    {
+      "file": "0733_00.jpg",
+      "sha256": "78189263856f5d03252979906ee80a8e61d8a37c705d22d42b5f8fdaa71b25d3"
+    },
+    {
+      "file": "0735_00.jpg",
+      "sha256": "b9304812a1cd125be8342de23a7def89cf85ce04128649a0b73579e8e769b945"
+    },
+    {
+      "file": "0736_00.jpg",
+      "sha256": "c38187fe1def222b6dbe696563bb092cf85ad9fb7373262ab4e1b164aa68aed6"
+    },
+    {
+      "file": "0756_00.jpg",
+      "sha256": "6bdd20ae1d5041597a3f24bb87a543530ac4b3cc2874d843c503cfae13e31313"
+    }
+  ],
+  "MAX_app_input_performed": false,
+  "new_MAX_files": 0,
+  "checkpoint_status": "01–18 unchanged;03–10 retain SOURCE_ASSISTED",
+  "remaining": [
+    "Exact accepted vertex and tangent coordinates",
+    "Later knot-count change to the final12-knot source",
+    "Later Path Constraint AxisY toX/Flip transition",
+    "Focused Point helper placement, snapping and linking chronology",
+    "MAX implementation, final effect, continuous playback and full rubric acceptance"
+  ],
+  "full_assignment_acceptance": "0/7"
+}

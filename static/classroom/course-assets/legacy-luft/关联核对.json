@@ -1,0 +1,35 @@
+{
+  "checked_at": "2026-11-11T13:41:52.437879+08:00",
+  "scope": "Existing combined study scene shared by course01–03; not three independently replayed checkpoints",
+  "files": [
+    {
+      "file": "/classroom/course-assets/legacy-luft/Arnold_Luft.max",
+      "sha256": "4a5184edefb777117db203bfb124636c0396ded999dbccb2329f5a306b764ce8",
+      "matches_historical_manifest": true
+    },
+    {
+      "file": "/classroom/course-assets/legacy-luft/%E5%8F%82%E6%95%B0%E4%B8%8E%E8%AF%81%E6%8D%AE.json",
+      "sha256": "017e3f28d21cf4a71b02ab81699a75983e0a24990fa6ede785a88175b13d1b37",
+      "matches_historical_manifest": true
+    },
+    {
+      "file": "/classroom/course-assets/legacy-luft/%E5%B7%A5%E7%A8%8B%E8%AF%BB%E5%9B%9E%E6%A0%B8%E9%AA%8C.json",
+      "sha256": "2032fb41fedfedc8c0ab8522f5c334971393913413925840a3521a9669d2b8fe",
+      "matches_historical_manifest": true
+    },
+    {
+      "file": "/classroom/course-assets/legacy-luft/%E9%AA%8C%E8%AF%81%E7%BB%93%E6%9E%9C.json",
+      "sha256": "06978f3d9db8beaddb51b758a6943b06f4325592744a8f12b490d82a96bdfdc9",
+      "matches_historical_manifest": true
+    }
+  ],
+  "MAX_app_input_performed": false,
+  "new_MAX_reopen_performed": false,
+  "new_scene_created": false,
+  "full_assignment_acceptance": "0/7",
+  "limitations": [
+    "INFERRED curve formulas and SUPPLEMENT per-frame key baking/camera/defaults",
+    "Historical PASS covers only listed checks, not all lessons or rubric",
+    "No continuous playback verification in this turn"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "checks": [
+    {
+      "file": "[本机资料路径]",
+      "UV_vertices_and_face_indices_equal": true,
+      "modifier_count": 6
+    },
+    {
+      "file": "[本机资料路径]",
+      "UV_vertices_and_face_indices_equal": true,
+      "modifier_count": 6
+    },
+    {
+      "file": "[本机资料路径]",
+      "UV_vertices_and_face_indices_equal": true,
+      "modifier_count": 6
+    },
+    {
+      "file": "[本机资料路径]",
+      "UV_vertices_and_face_indices_equal": true,
+      "modifier_count": 6
+    },
+    {
+      "file": "[本机资料路径]",
+      "UV_vertices_and_face_indices_equal": true,
+      "modifier_count": 6
+    }
+  ],
+  "all_pass": true,
+  "final_assignment_pass": false
+}

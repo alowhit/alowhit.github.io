@@ -1,0 +1,33 @@
+{
+  "checked_at": "2026-11-12",
+  "assignment": "Gas Buff revision 07 native output sequence",
+  "method": "Visible Microsoft Edge page using the actual embedded Course57 video player; the player was scrolled into view, played from the beginning, and reached the ended event.",
+  "browser": "Microsoft Edge 157.0.4341.46",
+  "page": "http://127.0.0.1:1313/learn/course57/",
+  "media_url": "/classroom/course-assets/gasbuff-output07/07_GasBuff_NativeOutput_Animation.mp4",
+  "media_sha256": "892926daf52e78226ccdf1b356b88e6004b5f645dac3f6eaf6f2f940b51df5d6",
+  "status": "natural_end_reached",
+  "duration_seconds": 3.366667,
+  "final_current_time_seconds": 3.366667,
+  "resolution": [640, 480],
+  "timeupdate_events": 13,
+  "presented_video_frame_callbacks": 101,
+  "unique_presented_frame_ids": 101,
+  "presented_frame_id_range": [1, 101],
+  "total_video_frames": 101,
+  "dropped_video_frames": 0,
+  "midpoint_screenshot": {
+    "path": "/classroom/course-assets/gasbuff-output07/Course57_Player_Visible_Midpoint_2026-11-12.png",
+    "sha256": "01fa1cb95e5de42fcc85358f6db323b4104d607f543e5042ee748c0bc9af726a",
+    "observation": "The embedded player displayed the cyan particle core and spiral bands during playback."
+  },
+  "diagnostics": [
+    "Earlier off-screen/headless measurements were inconsistent and are not used as acceptance evidence.",
+    "This verifies playback and frame delivery for the local Course57 player; it does not establish teacher visual match or final-resolution quality."
+  ],
+  "remaining_review": [
+    "Teacher workflow and appearance comparison",
+    "Preview resolution versus final required resolution",
+    "Rubric items outside native sequence playback"
+  ]
+}

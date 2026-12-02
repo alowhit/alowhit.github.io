@@ -1,0 +1,374 @@
+{
+  "numeric_checks": [
+    {
+      "stage": "16_VOffset_InitialBlocking",
+      "samples": 201,
+      "linear_interpolation_max_error": 7.856975892117646e-08,
+      "file_hash_match": true
+    },
+    {
+      "stage": "17_VOffset_VideoRounded",
+      "samples": 201,
+      "linear_interpolation_max_error": 3.3527612686157227e-08,
+      "file_hash_match": true
+    },
+    {
+      "stage": "19_VOffset_UVDirectionCorrected_INFERRED",
+      "save_reopen_equal": true,
+      "animation_unchanged": true,
+      "UV_topology": {
+        "vertex_slots": 205,
+        "used_vertices": 195,
+        "faces": 152,
+        "components": [
+          {
+            "faces": 152,
+            "vertices": 195
+          }
+        ],
+        "boundary_edges": 84,
+        "nonmanifold_edges": 0,
+        "degenerate_faces": 0,
+        "consistent_face_orientation": true,
+        "axis_aligned_rectangles": true,
+        "overlapping_face_pairs": 0,
+        "total_absolute_area": 1.0,
+        "u_range": [
+          0.0,
+          1.0
+        ],
+        "v_range": [
+          0.0,
+          1.0
+        ]
+      }
+    }
+  ],
+  "render_frames": [
+    {
+      "frame": 24,
+      "sha256": "6ac825af4bff4e7dea6f06f19ab38ac9151c226184673c61330e43a955aad14d",
+      "bright_pixel_count": 0,
+      "bright_bounds": null,
+      "max_channel": 68
+    },
+    {
+      "frame": 25,
+      "sha256": "bae3bc060d585264a1493ad955d9adaf182660b90a92b80dacda3d85807fc49b",
+      "bright_pixel_count": 0,
+      "bright_bounds": null,
+      "max_channel": 68
+    },
+    {
+      "frame": 26,
+      "sha256": "5759e3fb7315b8a02e19278972a006e69fbaee4531965594e3bfd0877603e49c",
+      "bright_pixel_count": 0,
+      "bright_bounds": null,
+      "max_channel": 68
+    },
+    {
+      "frame": 27,
+      "sha256": "aad3fc284bb5a6d0d6b60028631572d1db5862c42442fd016557c23f2b48aed1",
+      "bright_pixel_count": 0,
+      "bright_bounds": null,
+      "max_channel": 68
+    },
+    {
+      "frame": 28,
+      "sha256": "5df0e75c7db57e8be0264b2657b71dcb8e38778f2641c72b1724a0eb2edc25a3",
+      "bright_pixel_count": 77,
+      "bright_bounds": [
+        315,
+        39,
+        333,
+        48
+      ],
+      "max_channel": 254
+    },
+    {
+      "frame": 29,
+      "sha256": "a3bbef6d47a4e0d764c0e3b0da13c9f0969fb33df4fc14fd9cf4f738cfae2976",
+      "bright_pixel_count": 436,
+      "bright_bounds": [
+        274,
+        29,
+        333,
+        57
+      ],
+      "max_channel": 255
+    },
+    {
+      "frame": 30,
+      "sha256": "431c08b3132a29d06f0de6c2d8a84f6eec11387c87f7da185cce3c6e7dc4c47c",
+      "bright_pixel_count": 1212,
+      "bright_bounds": [
+        258,
+        19,
+        332,
+        64
+      ],
+      "max_channel": 255
+    },
+    {
+      "frame": 31,
+      "sha256": "eefc763b42ec51dd2aed769d0e59b0875379d891c327bfc6b5e0cc407335f681",
+      "bright_pixel_count": 4140,
+      "bright_bounds": [
+        211,
+        15,
+        332,
+        96
+      ],
+      "max_channel": 254
+    },
+    {
+      "frame": 32,
+      "sha256": "4302765ea72c0c704b392ed87ddfcd7d9eb61caf75c09c8962a864bfb10ffc9f",
+      "bright_pixel_count": 7880,
+      "bright_bounds": [
+        155,
+        16,
+        330,
+        160
+      ],
+      "max_channel": 255
+    },
+    {
+      "frame": 33,
+      "sha256": "c69644b077594ae6d0eb78eacfc6968ba832d50fc4cb03961f7b419b0aed7707",
+      "bright_pixel_count": 9456,
+      "bright_bounds": [
+        128,
+        17,
+        286,
+        225
+      ],
+      "max_channel": 254
+    },
+    {
+      "frame": 34,
+      "sha256": "8548b5a443cfb2f4f805e8122a6c8a2eb0d299e4cdff53386739e4800f0f6448",
+      "bright_pixel_count": 9612,
+      "bright_bounds": [
+        128,
+        150,
+        305,
+        337
+      ],
+      "max_channel": 255
+    },
+    {
+      "frame": 35,
+      "sha256": "55c90a425f0f9afc35b2dab8e49692597a59743dcbfe2702356a86c5d33b5fa0",
+      "bright_pixel_count": 9010,
+      "bright_bounds": [
+        187,
+        292,
+        427,
+        385
+      ],
+      "max_channel": 255
+    },
+    {
+      "frame": 36,
+      "sha256": "add1198de9ebc050d72a878e4a4f54b611ec2856370042b8763a80be076aed9a",
+      "bright_pixel_count": 9069,
+      "bright_bounds": [
+        205,
+        299,
+        445,
+        385
+      ],
+      "max_channel": 255
+    },
+    {
+      "frame": 37,
+      "sha256": "3839c1903dcf9bee0a33c5e6c508f8e754271a3d280c5e55acdd818019ddf488",
+      "bright_pixel_count": 9219,
+      "bright_bounds": [
+        216,
+        303,
+        454,
+        385
+      ],
+      "max_channel": 255
+    },
+    {
+      "frame": 38,
+      "sha256": "262198afc23b2612ffcbcd16f4d2d4e58fd0b1482320c292b53e6070d6844d8f",
+      "bright_pixel_count": 9339,
+      "bright_bounds": [
+        248,
+        277,
+        466,
+        385
+      ],
+      "max_channel": 255
+    },
+    {
+      "frame": 39,
+      "sha256": "edd4f5fe9a509cd3f218fc415e9ae01523e687f6557ec9c38b7756168e8a040e",
+      "bright_pixel_count": 9600,
+      "bright_bounds": [
+        322,
+        216,
+        474,
+        385
+      ],
+      "max_channel": 255
+    },
+    {
+      "frame": 40,
+      "sha256": "f7517e489eb0a2ba7881a14c53676a8ee6a16fc3aff0846a8259f620061274c7",
+      "bright_pixel_count": 9947,
+      "bright_bounds": [
+        379,
+        177,
+        475,
+        384
+      ],
+      "max_channel": 255
+    },
+    {
+      "frame": 41,
+      "sha256": "1f2330213d1fea9cd50bf869c6e0bc7b6d56001736682cb031212344ae123543",
+      "bright_pixel_count": 10055,
+      "bright_bounds": [
+        416,
+        142,
+        476,
+        381
+      ],
+      "max_channel": 255
+    },
+    {
+      "frame": 42,
+      "sha256": "2ba2e6188a9084c73f0f0b088e9dff89ce1d129c8429a6d8c32dab1d00ca35ee",
+      "bright_pixel_count": 10230,
+      "bright_bounds": [
+        425,
+        134,
+        476,
+        379
+      ],
+      "max_channel": 255
+    },
+    {
+      "frame": 43,
+      "sha256": "1ffd3c41b89b32bc189f1e2740c23b629d45f6fb74466ee16473c1919bcc172b",
+      "bright_pixel_count": 9879,
+      "bright_bounds": [
+        414,
+        110,
+        475,
+        363
+      ],
+      "max_channel": 255
+    },
+    {
+      "frame": 44,
+      "sha256": "f7f33b28e569e4fb795d970367265a378e324af7fe5218faf368a9ef0dc27665",
+      "bright_pixel_count": 10096,
+      "bright_bounds": [
+        412,
+        109,
+        476,
+        363
+      ],
+      "max_channel": 255
+    },
+    {
+      "frame": 45,
+      "sha256": "96ab1d94e651c717869597757dcb4203f38f4429b455ec966f1cae20cc230363",
+      "bright_pixel_count": 10039,
+      "bright_bounds": [
+        402,
+        95,
+        475,
+        349
+      ],
+      "max_channel": 255
+    },
+    {
+      "frame": 46,
+      "sha256": "e7dd515c0bb329a708502984ddd301a44b9a20e209c9432580ee0cbf1c110150",
+      "bright_pixel_count": 9676,
+      "bright_bounds": [
+        393,
+        82,
+        475,
+        326
+      ],
+      "max_channel": 254
+    },
+    {
+      "frame": 47,
+      "sha256": "928ddc6085e54aef3c69fcf7cbbc05f238a826cf682643b57bc762b5efbaeaae",
+      "bright_pixel_count": 9978,
+      "bright_bounds": [
+        390,
+        86,
+        475,
+        334
+      ],
+      "max_channel": 255
+    },
+    {
+      "frame": 48,
+      "sha256": "1870ed0d1a5ee91bcdc535c86b8470e4cc4e9e0adabfcdc114ac2ea4bbeb05ce",
+      "bright_pixel_count": 8547,
+      "bright_bounds": [
+        356,
+        74,
+        475,
+        274
+      ],
+      "max_channel": 254
+    },
+    {
+      "frame": 49,
+      "sha256": "2cefd6fec1f08e9aa2b00fd40e7119665c4d6f431e32794d3af891d224c7ee55",
+      "bright_pixel_count": 2237,
+      "bright_bounds": [
+        351,
+        74,
+        458,
+        111
+      ],
+      "max_channel": 154
+    },
+    {
+      "frame": 50,
+      "sha256": "483685358f88bcea65321a5ab9da85302a911f7117c51b9d498be6e078c5ba4b",
+      "bright_pixel_count": 0,
+      "bright_bounds": null,
+      "max_channel": 68
+    },
+    {
+      "frame": 51,
+      "sha256": "13aa75a05657d46b4b33ac6f0f203d734831d993987620b43c863c3294bed6c5",
+      "bright_pixel_count": 0,
+      "bright_bounds": null,
+      "max_channel": 68
+    },
+    {
+      "frame": 52,
+      "sha256": "502707e0eb8518ea290b8e2edd25a2ce5644152695d8811a13d3da54926e4de8",
+      "bright_pixel_count": 0,
+      "bright_bounds": null,
+      "max_channel": 68
+    },
+    {
+      "frame": 53,
+      "sha256": "710008d55bf773af7bf246154d5b643e83388da472be4572fe28a7bba995d36f",
+      "bright_pixel_count": 0,
+      "bright_bounds": null,
+      "max_channel": 68
+    }
+  ],
+  "render_scope": "Frames24–53; native Arnold original stage17 material; not full assignment effect",
+  "visual_review": "All30 corrected native render frames visually reviewed in3 contact sheets; band direction now follows sword travel. Exact positional alignment remains limited by inferred UV spacing and source-assisted motion. Black opaque strip remains; transparency/Composite/Noise pending. No continuous playback review claimed.",
+  "final_assignment_pass": false,
+  "temporal_direction_pass": true,
+  "full_teacher_effect_match": false
+}

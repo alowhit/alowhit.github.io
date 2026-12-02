@@ -1,0 +1,240 @@
+{
+  "observed_at": "2026-11-11T03:19:24+08:00",
+  "source": "11月10课堂2.mp4",
+  "course": "course59",
+  "source_sha256": "fa5ba1d4fa01d986f0a4bf2a26b7e71a4756b48ca00524338cb60c94ccbbb54c",
+  "reviewed_seconds": [
+    0.0,
+    60.0,
+    120.0,
+    180.0,
+    240.0,
+    300.0,
+    310.0,
+    320.0,
+    330.0,
+    340.0,
+    350.0,
+    360.0,
+    370.0,
+    380.0,
+    390.0,
+    400.0,
+    410.0,
+    420.0,
+    430.0,
+    440.0,
+    450.0,
+    460.0,
+    470.0,
+    480.0,
+    490.0,
+    500.0,
+    510.0,
+    520.0,
+    530.0,
+    540.0,
+    550.0,
+    560.0,
+    570.0,
+    580.0,
+    590.0,
+    600.0,
+    610.0,
+    620.0,
+    630.0,
+    640.0,
+    650.0,
+    660.0,
+    720.0,
+    780.0,
+    840.0,
+    850.0,
+    860.0,
+    870.0,
+    880.0,
+    890.0,
+    900.0,
+    910.0,
+    920.0,
+    930.0,
+    960.0,
+    1020.0,
+    1080.0,
+    1090.0,
+    1100.0,
+    1110.0,
+    1120.0,
+    1130.0,
+    1140.0,
+    1150.0,
+    1160.0,
+    1170.0,
+    1200.0,
+    1260.0,
+    1320.0,
+    1380.0,
+    1390.0,
+    1400.0,
+    1410.0,
+    1420.0,
+    1430.0,
+    1440.0,
+    1450.0,
+    1460.0,
+    1470.0,
+    1480.0,
+    1490.0,
+    1500.0,
+    1510.0,
+    1520.0,
+    1530.0,
+    1540.0,
+    1550.0,
+    1560.0,
+    1570.0,
+    1580.0,
+    1590.0,
+    1600.0,
+    1610.0,
+    1620.0,
+    1630.0,
+    1640.0
+  ],
+  "reviewed_sample_count": 96,
+  "steps": [
+    {
+      "seconds": [
+        310,
+        330,
+        480,
+        490
+      ],
+      "operation": "Motion Paths > Convert To",
+      "evidence": "Point_Top在Motion Paths面板中转换路径；480/490秒可见Start Time26、End Time48、Samples22。",
+      "status": "video_visible"
+    },
+    {
+      "seconds": [
+        500,
+        520,
+        540,
+        550,
+        570,
+        580,
+        610,
+        620
+      ],
+      "operation": "Top path retry",
+      "evidence": "第一条Editable Spline出现并进入顶点编辑，随后该路径从画面/根层列表消失；重新选择Point_Top，610秒仍为26/48/22，620秒再次出现样条。",
+      "status": "video_visible_states; removal command not verified"
+    },
+    {
+      "seconds": [
+        640,
+        660,
+        720,
+        780,
+        840,
+        870
+      ],
+      "operation": "Edit spline / Top_Path",
+      "evidence": "顶点、Bezier手柄和右键菜单编辑；随后命名Top_Path。",
+      "status": "not_all_edits_verified"
+    },
+    {
+      "seconds": [
+        880,
+        890,
+        900,
+        910,
+        920,
+        1100
+      ],
+      "operation": "Point_Middle / Middle_Path",
+      "evidence": "880秒Point_Middle被选中，890秒新样条已出现且转换面板保持26/48/22；910秒可见Middle_Path并继续编辑顶点与切线。",
+      "status": "video_visible; exact conversion click not captured"
+    },
+    {
+      "seconds": [
+        1130,
+        1140,
+        1150,
+        1170,
+        1320,
+        1390
+      ],
+      "operation": "Point_Bottom / Bottom_Path",
+      "evidence": "1130秒选择Point_Bottom，1140秒转换设置26/48/22，1150秒新样条出现；后续编辑，1390秒名称为Bottom_Path。",
+      "status": "video_visible"
+    },
+    {
+      "seconds": [
+        1430,
+        1450,
+        1460,
+        1480,
+        1490
+      ],
+      "operation": "Edit Spline > Attach",
+      "evidence": "Top_Path上增加Edit Spline；1450秒Attach启用，1460秒Middle_Path不再独立列于根层，1480秒鼠标指向Bottom_Path，1490秒三条曲线归于Top_Path。",
+      "status": "video_visible_before_after; exact knot ordering pending"
+    },
+    {
+      "seconds": [
+        1540,
+        1550,
+        1570,
+        1580,
+        1590
+      ],
+      "operation": "CrossSection",
+      "evidence": "1540秒CrossSection可见且选Linear；1550秒堆栈回到Edit Spline/Editable Spline；后续重新添加CrossSection，1580/1590秒Smooth选中。",
+      "status": "video_visible_states; removal/undo mechanism not verified"
+    },
+    {
+      "seconds": [
+        1620,
+        1630,
+        1640
+      ],
+      "operation": "Surface",
+      "evidence": "1630/1640秒生成带状曲面。1640秒Threshold1.0cm，Flip Normals关闭，Remove Interior Patches开启，Use Only Selected Segments关闭，Steps5。",
+      "status": "video_visible"
+    }
+  ],
+  "confirmed_parameters": {
+    "conversion": {
+      "start_frame": 26,
+      "end_frame": 48,
+      "samples": 22,
+      "evidence_seconds": [
+        480,
+        490,
+        610,
+        890,
+        1140
+      ]
+    },
+    "CrossSection": {
+      "initial_mode": "Linear at1540s",
+      "later_mode": "Smooth at1580/1590s"
+    },
+    "Surface": {
+      "threshold_cm": 1.0,
+      "flip_normals": false,
+      "remove_interior_patches": true,
+      "use_only_selected_segments": false,
+      "steps": 5,
+      "evidence_seconds": 1640
+    }
+  },
+  "reproduction": "pending; Course58 animation prerequisite incomplete",
+  "scope": "Sampled video evidence; not continuous playback or every mouse/keyboard operation",
+  "remaining": [
+    "All spline knot edits, tangent values and topology ordering",
+    "Animation prerequisite fidelity",
+    "Native recreated ribbon and save/reopen verification"
+  ],
+  "final_assignment_pass": false
+}

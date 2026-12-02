@@ -1,0 +1,410 @@
+{
+  "created_at": "2026-11-11T03:30:08.057577+08:00",
+  "file": "/classroom/course-assets/course58-initial-keys/02_InitialKeys_0-10_VIDEO_PARTIAL.max",
+  "sha256": "cf7056f549efd9e7758c553ecb4c18f9088be17c911fe79827fa0244439ef8ed",
+  "source_hashes_unchanged": {
+    "01_Helper_VertexSnap_VIDEO_MATCH.max": "15c2ac0b0e393eb5c4549822c6ff7d3d1370520957cc862dadbae6d8b36138bc",
+    "Sward.max": "5004ca252ea4f9d62fc3a5898aaee4acfa043f39dffa1b7b80d76ef1cc95e49d"
+  },
+  "save_reopen_verified": true,
+  "scene_object_count": 5,
+  "video": "11月10课堂1.mp4",
+  "video_checkpoint_seconds": 536,
+  "events": [
+    {
+      "seconds": 395,
+      "frame": 0,
+      "kind": "rotation_y",
+      "value": -180,
+      "evidence": "390s delta -175,395s released UI equivalent +180; signed -180 follows drag direction"
+    },
+    {
+      "seconds": 410,
+      "frame": 0,
+      "kind": "position",
+      "value": [
+        9.989,
+        0,
+        111.685
+      ]
+    },
+    {
+      "seconds": 425,
+      "frame": 5,
+      "kind": "position",
+      "value": [
+        9.989,
+        0,
+        186.365
+      ]
+    },
+    {
+      "seconds": 438,
+      "frame": 3,
+      "kind": "rotation_y",
+      "value": -185,
+      "evidence": "436–437s delta -5;438s released equivalent +175"
+    },
+    {
+      "seconds": 442,
+      "frame": 3,
+      "kind": "position",
+      "value": [
+        0.052,
+        0,
+        109.393
+      ]
+    },
+    {
+      "seconds": 472,
+      "frame": 4,
+      "kind": "rotation_y",
+      "value": -170,
+      "evidence": "released Transform Type-In; drag uses Front View coordinates"
+    },
+    {
+      "seconds": 476,
+      "frame": 4,
+      "kind": "position",
+      "value": [
+        27.274,
+        0,
+        147.879
+      ]
+    },
+    {
+      "seconds": 485,
+      "frame": 5,
+      "kind": "rotation_y",
+      "value": -180
+    },
+    {
+      "seconds": 500,
+      "frame": 4,
+      "kind": "position",
+      "value": [
+        27.274,
+        0,
+        109.705
+      ]
+    },
+    {
+      "seconds": 531,
+      "frame": 10,
+      "kind": "rotation_y",
+      "value": -90
+    },
+    {
+      "seconds": 536,
+      "frame": 10,
+      "kind": "position",
+      "value": [
+        -267.874,
+        0,
+        186.365
+      ]
+    }
+  ],
+  "verified_poses": [
+    {
+      "frame": 0,
+      "position": [
+        9.98900032043457,
+        0.0,
+        111.68499755859375
+      ],
+      "y_rotation_degrees": -180.0,
+      "helper_local_max_delta": {
+        "Point_Bottom": 0.0,
+        "Point_Middle": 0.0,
+        "Point_Top": 9.5367431640625e-07
+      }
+    },
+    {
+      "frame": 3,
+      "position": [
+        0.052000001072883606,
+        0.0,
+        109.39299774169922
+      ],
+      "y_rotation_degrees": -185.0,
+      "helper_local_max_delta": {
+        "Point_Bottom": 7.62939453125e-06,
+        "Point_Middle": 7.62939453125e-06,
+        "Point_Top": 7.62939453125e-06
+      }
+    },
+    {
+      "frame": 4,
+      "position": [
+        27.27400016784668,
+        0.0,
+        109.70500183105469
+      ],
+      "y_rotation_degrees": -170.0,
+      "helper_local_max_delta": {
+        "Point_Bottom": 1.9073486328125e-06,
+        "Point_Middle": 7.62939453125e-06,
+        "Point_Top": 7.62939453125e-06
+      }
+    },
+    {
+      "frame": 5,
+      "position": [
+        9.98900032043457,
+        0.0,
+        186.36500549316406
+      ],
+      "y_rotation_degrees": -180.0,
+      "helper_local_max_delta": {
+        "Point_Bottom": 9.5367431640625e-07,
+        "Point_Middle": 9.5367431640625e-07,
+        "Point_Top": 0.0
+      }
+    },
+    {
+      "frame": 10,
+      "position": [
+        -267.8739929199219,
+        0.0,
+        186.36500549316406
+      ],
+      "y_rotation_degrees": -90.0,
+      "helper_local_max_delta": {
+        "Point_Bottom": 1.52587890625e-05,
+        "Point_Middle": 7.62939453125e-06,
+        "Point_Top": 5.7220458984375e-06
+      }
+    }
+  ],
+  "reopened_tracks": {
+    "position": [
+      {
+        "axis": "X",
+        "keys": [
+          {
+            "time": "0f",
+            "value": 9.98900032043457,
+            "in_tangent": "smooth",
+            "out_tangent": "smooth"
+          },
+          {
+            "time": "3f",
+            "value": 0.052000001072883606,
+            "in_tangent": "smooth",
+            "out_tangent": "smooth"
+          },
+          {
+            "time": "4f",
+            "value": 27.27400016784668,
+            "in_tangent": "smooth",
+            "out_tangent": "smooth"
+          },
+          {
+            "time": "5f",
+            "value": 9.98900032043457,
+            "in_tangent": "smooth",
+            "out_tangent": "smooth"
+          },
+          {
+            "time": "10f",
+            "value": -267.8739929199219,
+            "in_tangent": "smooth",
+            "out_tangent": "smooth"
+          }
+        ]
+      },
+      {
+        "axis": "Y",
+        "keys": [
+          {
+            "time": "0f",
+            "value": 0.0,
+            "in_tangent": "smooth",
+            "out_tangent": "smooth"
+          },
+          {
+            "time": "3f",
+            "value": 0.0,
+            "in_tangent": "smooth",
+            "out_tangent": "smooth"
+          },
+          {
+            "time": "4f",
+            "value": 0.0,
+            "in_tangent": "smooth",
+            "out_tangent": "smooth"
+          },
+          {
+            "time": "5f",
+            "value": 0.0,
+            "in_tangent": "smooth",
+            "out_tangent": "smooth"
+          },
+          {
+            "time": "10f",
+            "value": 0.0,
+            "in_tangent": "smooth",
+            "out_tangent": "smooth"
+          }
+        ]
+      },
+      {
+        "axis": "Z",
+        "keys": [
+          {
+            "time": "0f",
+            "value": 111.68499755859375,
+            "in_tangent": "smooth",
+            "out_tangent": "smooth"
+          },
+          {
+            "time": "3f",
+            "value": 109.39299774169922,
+            "in_tangent": "smooth",
+            "out_tangent": "smooth"
+          },
+          {
+            "time": "4f",
+            "value": 109.70500183105469,
+            "in_tangent": "smooth",
+            "out_tangent": "smooth"
+          },
+          {
+            "time": "5f",
+            "value": 186.36500549316406,
+            "in_tangent": "smooth",
+            "out_tangent": "smooth"
+          },
+          {
+            "time": "10f",
+            "value": 186.36500549316406,
+            "in_tangent": "smooth",
+            "out_tangent": "smooth"
+          }
+        ]
+      }
+    ],
+    "rotation": [
+      {
+        "axis": "X",
+        "keys": [
+          {
+            "time": "0f",
+            "value": 0.0,
+            "in_tangent": "smooth",
+            "out_tangent": "smooth"
+          },
+          {
+            "time": "3f",
+            "value": 0.0,
+            "in_tangent": "smooth",
+            "out_tangent": "smooth"
+          },
+          {
+            "time": "4f",
+            "value": 0.0,
+            "in_tangent": "smooth",
+            "out_tangent": "smooth"
+          },
+          {
+            "time": "5f",
+            "value": 0.0,
+            "in_tangent": "smooth",
+            "out_tangent": "smooth"
+          },
+          {
+            "time": "10f",
+            "value": 0.0,
+            "in_tangent": "smooth",
+            "out_tangent": "smooth"
+          }
+        ]
+      },
+      {
+        "axis": "Y",
+        "keys": [
+          {
+            "time": "0f",
+            "value": -180.0,
+            "in_tangent": "smooth",
+            "out_tangent": "smooth"
+          },
+          {
+            "time": "3f",
+            "value": -185.0,
+            "in_tangent": "smooth",
+            "out_tangent": "smooth"
+          },
+          {
+            "time": "4f",
+            "value": -170.0,
+            "in_tangent": "smooth",
+            "out_tangent": "smooth"
+          },
+          {
+            "time": "5f",
+            "value": -180.0,
+            "in_tangent": "smooth",
+            "out_tangent": "smooth"
+          },
+          {
+            "time": "10f",
+            "value": -90.0,
+            "in_tangent": "smooth",
+            "out_tangent": "smooth"
+          }
+        ]
+      },
+      {
+        "axis": "Z",
+        "keys": [
+          {
+            "time": "0f",
+            "value": 0.0,
+            "in_tangent": "smooth",
+            "out_tangent": "smooth"
+          },
+          {
+            "time": "3f",
+            "value": 0.0,
+            "in_tangent": "smooth",
+            "out_tangent": "smooth"
+          },
+          {
+            "time": "4f",
+            "value": 0.0,
+            "in_tangent": "smooth",
+            "out_tangent": "smooth"
+          },
+          {
+            "time": "5f",
+            "value": 0.0,
+            "in_tangent": "smooth",
+            "out_tangent": "smooth"
+          },
+          {
+            "time": "10f",
+            "value": 0.0,
+            "in_tangent": "smooth",
+            "out_tangent": "smooth"
+          }
+        ]
+      }
+    ]
+  },
+  "classification": {
+    "positions": "VIDEO_VISIBLE rounded Transform Type-In fields",
+    "rotation": "VIDEO_VISIBLE released angles; negative unwrapping at0/3 INFERRED from continuous drag direction",
+    "tangents": "INFERRED Smooth; early interpolation not fully verified",
+    "key_topology": "SUPPLEMENT explicit XYZ keys at0,3,4,5,10; channel-specific Auto Key creation not fully verified",
+    "viewport": "SUPPLEMENT framing"
+  },
+  "operation_method": "Native animated property edits entered by Python from Max Scripting Listener through Computer Use; no source controller transfer. Individual mouse drags not replayed.",
+  "limits": [
+    "Only first animation blocking checkpoint, not final Course58 motion",
+    "No later frame7/8 edits, later poses or Curve Editor adjustments",
+    "No trail, UV animation, particles, render or complete assignment acceptance"
+  ],
+  "final_assignment_pass": false
+}

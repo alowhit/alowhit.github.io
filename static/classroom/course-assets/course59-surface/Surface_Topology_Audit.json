@@ -1,0 +1,24 @@
+{
+  "vertex_count": 1651,
+  "triangle_count": 3024,
+  "bounds": [
+    [
+      -307.9822998046875,
+      -468.6324462890625,
+      139.0624542236328
+    ],
+    [
+      423.2924499511719,
+      317.6683654785156,
+      208.47689819335938
+    ]
+  ],
+  "connected_components_vertices": [
+    1651
+  ],
+  "boundary_edges": 276,
+  "nonmanifold_edges": 0,
+  "zero_area_triangles": 0,
+  "minimum_triangle_area_cm2": 0.7671748752639304,
+  "mesh_scope": "Evaluated tessellation at Surface Steps5, index-based connectivity. Does not establish visual teacher tangent match."
+}

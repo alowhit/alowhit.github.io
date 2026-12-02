@@ -1,0 +1,131 @@
+{
+  "09_UV_ThreeShells": {
+    "vertex_slots": 205,
+    "used_vertices": 205,
+    "faces": 152,
+    "components": [
+      {
+        "faces": 52,
+        "vertices": 70
+      },
+      {
+        "faces": 48,
+        "vertices": 65
+      },
+      {
+        "faces": 52,
+        "vertices": 70
+      }
+    ],
+    "boundary_edges": 100,
+    "nonmanifold_edges": 0,
+    "degenerate_faces": 0,
+    "consistent_face_orientation": true,
+    "axis_aligned_rectangles": false,
+    "overlapping_face_pairs": null,
+    "total_absolute_area": 0.30523833260747724,
+    "u_range": [
+      0.07810866832733154,
+      1.328108549118042
+    ],
+    "v_range": [
+      -0.3470945954322815,
+      0.9029054045677185
+    ]
+  },
+  "10_UV_Straightened_INFERRED": {
+    "vertex_slots": 205,
+    "used_vertices": 205,
+    "faces": 152,
+    "components": [
+      {
+        "faces": 52,
+        "vertices": 70
+      },
+      {
+        "faces": 48,
+        "vertices": 65
+      },
+      {
+        "faces": 52,
+        "vertices": 70
+      }
+    ],
+    "boundary_edges": 100,
+    "nonmanifold_edges": 0,
+    "degenerate_faces": 0,
+    "consistent_face_orientation": true,
+    "axis_aligned_rectangles": true,
+    "overlapping_face_pairs": 0,
+    "total_absolute_area": 0.7753498314972437,
+    "u_range": [
+      0.04545454680919647,
+      0.9727272987365723
+    ],
+    "v_range": [
+      0.00917431153357029,
+      0.963302731513977
+    ]
+  },
+  "11_UV_Stacked_INFERRED": {
+    "vertex_slots": 205,
+    "used_vertices": 205,
+    "faces": 152,
+    "components": [
+      {
+        "faces": 52,
+        "vertices": 70
+      },
+      {
+        "faces": 48,
+        "vertices": 65
+      },
+      {
+        "faces": 52,
+        "vertices": 70
+      }
+    ],
+    "boundary_edges": 100,
+    "nonmanifold_edges": 0,
+    "degenerate_faces": 0,
+    "consistent_face_orientation": true,
+    "axis_aligned_rectangles": true,
+    "overlapping_face_pairs": 0,
+    "total_absolute_area": 1.0,
+    "u_range": [
+      0.0,
+      1.0
+    ],
+    "v_range": [
+      0.0,
+      1.0
+    ]
+  },
+  "12_UV_Welded_INFERRED": {
+    "vertex_slots": 205,
+    "used_vertices": 195,
+    "faces": 152,
+    "components": [
+      {
+        "faces": 152,
+        "vertices": 195
+      }
+    ],
+    "boundary_edges": 84,
+    "nonmanifold_edges": 0,
+    "degenerate_faces": 0,
+    "consistent_face_orientation": true,
+    "axis_aligned_rectangles": true,
+    "overlapping_face_pairs": 0,
+    "total_absolute_area": 1.0,
+    "u_range": [
+      0.0,
+      1.0
+    ],
+    "v_range": [
+      0.0,
+      1.0
+    ]
+  },
+  "limits": "Numerical topology checks do not establish exact teacher UV coordinates or manual edit chronology. Final coordinates are INFERRED from sampled video pixels; materials and animation remain pending."
+}

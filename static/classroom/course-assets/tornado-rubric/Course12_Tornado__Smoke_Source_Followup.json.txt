@@ -1,0 +1,450 @@
+{
+  "checked_at": "2026-11-11T15:21:13.160734+08:00",
+  "source": {
+    "course": "course12",
+    "name": "11月9课堂4.mp4",
+    "sha256": "591b9d5485a00711764c721c556f6e8dcab41978b14b9927524ca2510b284c7b",
+    "duration_seconds": 1745.06
+  },
+  "method": "Survey contact sheets and dense parameter crops inspected; selected complete source frames retained. Sampled frames, not continuous playback.",
+  "survey_groups": {
+    "smoke_survey": [
+      150,
+      160,
+      170,
+      180,
+      190,
+      200,
+      210,
+      220,
+      230,
+      240,
+      250,
+      260,
+      270,
+      280,
+      290,
+      300,
+      310,
+      320,
+      330,
+      340,
+      350,
+      360,
+      370,
+      380,
+      390,
+      400,
+      410,
+      420
+    ],
+    "smoke_detail": [
+      290,
+      292,
+      294,
+      296,
+      298,
+      300,
+      302,
+      304,
+      306,
+      308,
+      310,
+      312,
+      314,
+      316,
+      318,
+      320,
+      322,
+      324,
+      326,
+      328,
+      330,
+      332,
+      334,
+      336,
+      338,
+      340,
+      342,
+      344
+    ]
+  },
+  "unique_survey_timestamps": 50,
+  "key_full_frames": 11,
+  "observations": [
+    {
+      "seconds": 240,
+      "node": "Smoke #29",
+      "scene_frame": 0,
+      "visible_values": {
+        "Size": 101.6,
+        "Iterations": 5,
+        "Exponent": 1.5,
+        "Phase": 0,
+        "Map Channel": 1,
+        "Tiling": [
+          1,
+          1,
+          1
+        ],
+        "Angle": [
+          0,
+          0,
+          0
+        ]
+      },
+      "explanation": "初始阶段；不能把这些初始数值当作后段目标。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course12_0240.png",
+      "sha256": "4fc17d749540e20c30348ae5c07fdf8d5cda5964e3048b246453ca3e83f394b1"
+    },
+    {
+      "seconds": 270,
+      "node": "Smoke #29",
+      "scene_frame": 0,
+      "visible_values": {
+        "Size": 0.3,
+        "Iterations": 5,
+        "Exponent": 1.5,
+        "Phase": 0,
+        "Map Channel": 1,
+        "Tiling": [
+          1,
+          0.2,
+          1
+        ],
+        "Angle": [
+          0,
+          0,
+          0
+        ]
+      },
+      "explanation": "Size与V Tiling已改变；U Tiling和Exponent仍继续调整。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course12_0270.png",
+      "sha256": "9d2c12e33256379e6b9b36dcee9837be7324c42eac6e9add7f5610deb1a8e0b5"
+    },
+    {
+      "seconds": 300,
+      "node": "Smoke #29",
+      "scene_frame": 0,
+      "visible_values": {
+        "Source": "Explicit Map Channel",
+        "Size": 0.3,
+        "Iterations": 5,
+        "Exponent": 1,
+        "Phase": 0,
+        "Tiling": [
+          2,
+          0.2,
+          1
+        ],
+        "Offset": [
+          0,
+          0,
+          0
+        ],
+        "Blur": 1,
+        "Blur Offset": 0,
+        "Map Channel": 1,
+        "Angle": [
+          0,
+          0,
+          0
+        ]
+      },
+      "explanation": "05:00时W Angle还是0；旧教程引用此刻支持Size等参数，但不能用它证明45°。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course12_0300.png",
+      "sha256": "8a2ca80465d66b45aed8459be1720f98ab23d44a9f4026f4536237acfc81639d"
+    },
+    {
+      "seconds": 302,
+      "node": "Smoke #29",
+      "scene_frame": 0,
+      "visible_values": {
+        "Source": "Explicit Map Channel",
+        "Size": 0.3,
+        "Iterations": 5,
+        "Exponent": 1,
+        "Phase": 0,
+        "Tiling": [
+          2,
+          0.2,
+          1
+        ],
+        "Offset": [
+          0,
+          0,
+          0
+        ],
+        "Blur": 1,
+        "Blur Offset": 0,
+        "Map Channel": 1,
+        "Angle": [
+          0,
+          0,
+          45
+        ]
+      },
+      "explanation": "05:02首次在本轮抽样中看到W Angle45，输入框仍高亮；后续310秒字段不再高亮且保持45。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course12_0302.png",
+      "sha256": "742880d0b55fa6eb2bda695cfcb1a755e18c0e8abb8a3f81d08650fde9c789e6"
+    },
+    {
+      "seconds": 310,
+      "node": "Smoke #29",
+      "scene_frame": 0,
+      "visible_values": {
+        "Source": "Explicit Map Channel",
+        "Size": 0.3,
+        "Iterations": 5,
+        "Exponent": 1,
+        "Phase": 0,
+        "Tiling": [
+          2,
+          0.2,
+          1
+        ],
+        "Offset": [
+          0,
+          0,
+          0
+        ],
+        "Blur": 1,
+        "Blur Offset": 0,
+        "Map Channel": 1,
+        "Angle": [
+          0,
+          0,
+          45
+        ]
+      },
+      "explanation": "05:10直接确认W Angle45，已不需从斜纹缩略图推断。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course12_0310.png",
+      "sha256": "bcfe54aff33ceff5897e1a5a2f96edfe5d05030444840000bb011c418fb2c139"
+    },
+    {
+      "seconds": 322,
+      "node": "Smoke #30",
+      "scene_frame": 0,
+      "visible_values": {
+        "Source": "Explicit Map Channel",
+        "Size": 0.3,
+        "Iterations": 5,
+        "Exponent": 1,
+        "Phase": 0,
+        "Tiling": [
+          2,
+          0.2,
+          1
+        ],
+        "Offset": [
+          0,
+          0,
+          0
+        ],
+        "Blur": 1,
+        "Blur Offset": 0,
+        "Map Channel": 1,
+        "Angle": [
+          0,
+          0,
+          45
+        ]
+      },
+      "explanation": "第二张Smoke初期仍为Channel1；其Size、Iterations、Exponent、Phase、Tiling与45°角度均直接可读。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course12_0322.png",
+      "sha256": "97a7f14df7eac3445c15ca9aa1e41e99abde49c1a26082236a41e1409d2747f8"
+    },
+    {
+      "seconds": 330,
+      "node": "Smoke #30",
+      "scene_frame": 0,
+      "visible_values": {
+        "Source": "Explicit Map Channel",
+        "Size": 0.3,
+        "Iterations": 5,
+        "Exponent": 1,
+        "Phase": 0,
+        "Tiling": [
+          2,
+          0.2,
+          1
+        ],
+        "Offset": [
+          0,
+          0,
+          0
+        ],
+        "Blur": 1,
+        "Blur Offset": 0,
+        "Map Channel": 1,
+        "Angle": [
+          0,
+          0,
+          45
+        ]
+      },
+      "explanation": "05:30第二张仍Channel1；这是改通道之前的阶段。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course12_0330.png",
+      "sha256": "22c70fc0b6797989271f5939b1b4f303bf397efa71ea6e2785aa9ce82081c858"
+    },
+    {
+      "seconds": 334,
+      "node": "Smoke #30",
+      "scene_frame": 0,
+      "visible_values": {
+        "Source": "Explicit Map Channel",
+        "Size": 0.3,
+        "Iterations": 5,
+        "Exponent": 1,
+        "Phase": 0,
+        "Tiling": [
+          2,
+          0.2,
+          1
+        ],
+        "Offset": [
+          0,
+          0,
+          0
+        ],
+        "Blur": 1,
+        "Blur Offset": 0,
+        "Map Channel": 2,
+        "Angle": [
+          0,
+          0,
+          45
+        ]
+      },
+      "explanation": "05:34直接看到第二张已改为Channel2。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course12_0334.png",
+      "sha256": "7b5d18528c831b3c2ab5930f27d2e033636d063d6e99ebda71ab403342d229a2"
+    },
+    {
+      "seconds": 344,
+      "node": "Smoke #30",
+      "scene_frame": 0,
+      "visible_values": {
+        "Source": "Explicit Map Channel",
+        "Size": 0.3,
+        "Iterations": 5,
+        "Exponent": 1,
+        "Phase": 0,
+        "Tiling": [
+          2,
+          0.2,
+          1
+        ],
+        "Offset": [
+          0,
+          0,
+          0
+        ],
+        "Blur": 1,
+        "Blur Offset": 0,
+        "Map Channel": 2,
+        "Angle": [
+          0,
+          0,
+          45
+        ]
+      },
+      "explanation": "05:44再次确认Channel2、W Angle45与其余数值；可作为该阶段复刻目标。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course12_0344.png",
+      "sha256": "62805ecb4eddd3fb760d670702b7a8fd0ae41b31e3924777c05593c801791b52"
+    },
+    {
+      "seconds": 360,
+      "node": "Composite #31",
+      "scene_frame": 0,
+      "visible_values": {
+        "Layer1 Blend Mode": "Normal",
+        "Layer1 Opacity": 100,
+        "Layer2 Blend Mode": "Multiply",
+        "Layer2 Opacity": 100
+      },
+      "explanation": "右侧明确是#31的面板；图中正在为#32选择插入Layer1，不能把该面板误认成#32已完成设置。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course12_0360.png",
+      "sha256": "5fbc91f5d38081b484bf6ca3e83b33014749f9bd48d439b2113bcd36d19ebe57"
+    },
+    {
+      "seconds": 400,
+      "node": "Smoke #29",
+      "scene_frame": 0,
+      "visible_values": {
+        "Source": "Explicit Map Channel",
+        "Size": 0.3,
+        "Iterations": 5,
+        "Exponent": 1,
+        "Phase": 0,
+        "Tiling": [
+          2,
+          0.2,
+          1
+        ],
+        "Offset": [
+          0,
+          0,
+          0
+        ],
+        "Blur": 1,
+        "Blur Offset": 0,
+        "Map Channel": 1,
+        "Angle": [
+          0,
+          0,
+          45
+        ]
+      },
+      "explanation": "06:40第一张再次显示Channel1和W Angle45。这里只证明该阶段；不外推全部后期控制器或最终材质绑定。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course12_0400.png",
+      "sha256": "f03d5a803bcf9d656a4136fadd02a2923f9e6cfe7da4f78ad0c069c79e3bc73d"
+    }
+  ],
+  "saved_record": {
+    "file": "Historical_Smoke_Readback.json",
+    "sha256": "b08c313ebc5541978b3b2be433ac996dac7a6968babbd88263f3f157a79d0195"
+  },
+  "historical_comparison": {
+    "record": "Course12_Tornado/Readback.json",
+    "stage_file": "01_Smoke_Multiply.max",
+    "current_stage_file_sha256": "39f0915c7fef5620277892b94deb0e2e7792d20119296b800d00eac403666336",
+    "parameters_match_within_display_precision": true,
+    "matching_fields": [
+      "size",
+      "iterations",
+      "exponent",
+      "phase",
+      "channel",
+      "tiling",
+      "angle"
+    ],
+    "scope": "Historical readback comparison only. Current MAX hash recorded as identity, not proof of a fresh reopen or unchanged-since-readback state."
+  },
+  "supersedes_evidence_gaps": [
+    "Smoke W angle45 inferred from diagonal thumbnail",
+    "Second Smoke copied values and channel2 pending source parameter check"
+  ],
+  "scope_limits": [
+    "Only the reviewed source stage is confirmed; full final graph, exact hidden precision and all later changes are not verified.",
+    "Phase0 at scene frame0 does not prove animation keys or interpolation.",
+    "The second UV channel layout is a separate question; confirming a map channel number does not verify UV coordinates.",
+    "Inherited flags, UV, camera, lights, material weights and final assignment acceptance remain unresolved."
+  ],
+  "MAX_app_input_performed": false,
+  "new_MAX_files": 0,
+  "continuous_playback_verified": false,
+  "published": false,
+  "full_assignment_acceptance": "0/7"
+}

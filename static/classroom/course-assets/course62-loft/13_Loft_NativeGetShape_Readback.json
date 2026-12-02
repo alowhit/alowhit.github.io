@@ -1,0 +1,24 @@
+{
+  "file": "[本机资料路径]",
+  "sha256": "9b32c6efe902e865ab862f2b2db66875fbe2db3ad2a1824355a9c91fc9d0beba",
+  "save_reopen_equal": true,
+  "data": {
+    "class": "Loft",
+    "vertices": 7080,
+    "triangles": 14156,
+    "properties": {
+      "Def_Scale_X": "ReferenceTarget:LoftDeformCurve",
+      "Def_Scale_Y": "ReferenceTarget:LoftDeformCurve",
+      "Def_Twist": "ReferenceTarget:LoftDeformCurve",
+      "Def_Teeter_X": "ReferenceTarget:LoftDeformCurve",
+      "Def_Teeter_Y": "ReferenceTarget:LoftDeformCurve",
+      "Def_Bevel": "ReferenceTarget:LoftDeformCurve",
+      "Def_Fit_X": "ReferenceTarget:LoftDeformCurve",
+      "Def_Fit_Y": "ReferenceTarget:LoftDeformCurve",
+      "Editable_Spline": "Editable Spline",
+      "Ellipse": "Ellipse"
+    }
+  },
+  "classification": "Native Loft UI; SOURCE_ASSISTED upstream motion; VIDEO_VISIBLE rounded ellipse; default skin parameters SUPPLEMENT pending video review",
+  "final_assignment_pass": false
+}

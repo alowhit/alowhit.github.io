@@ -1,0 +1,22 @@
+{
+  "all_pass": true,
+  "scope": "Corrected UV and animation persistence, not full assignment acceptance.",
+  "stages": [
+    {
+      "file": "[本机资料路径]",
+      "keys": 25,
+      "samples_verified": 201,
+      "save_reopen_equal": true,
+      "geometry_unchanged": true,
+      "UV_change": "V=1-V;195 active vertices; topology retained"
+    },
+    {
+      "file": "[本机资料路径]",
+      "save_reopen_equal": true,
+      "UV_and_animation_equal_to_stage19": true
+    }
+  ],
+  "temporal_direction_visual_check": true,
+  "precise_teacher_drag_replay": false,
+  "final_assignment_pass": false
+}

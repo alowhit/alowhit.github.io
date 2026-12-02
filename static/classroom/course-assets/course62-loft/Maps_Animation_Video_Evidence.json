@@ -1,0 +1,488 @@
+{
+  "source_video": "[本机资料路径]",
+  "source_video_sha256": "6abfbf8cd598001c322c5ea2169b3fb51c037d8562e78baec2483567e9ce3527",
+  "checked_at": "2026-11-11T12:41:44.180305+08:00",
+  "implemented_in_MAX": false,
+  "continuous_playback_verified": false,
+  "final_assignment_pass": false,
+  "review_groups": [
+    {
+      "files": [
+        "maps_2010_2018_1_1.png",
+        "maps_2010_2018_1_2.png"
+      ],
+      "seconds": [
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018
+      ],
+      "scope": "material panel and current-frame/Auto Key crops; not whole-frame or continuous playback review"
+    },
+    {
+      "files": [
+        "maps_2010_2105_5_1.png",
+        "maps_2010_2105_5_2.png",
+        "maps_2010_2105_5_3.png",
+        "maps_2010_2105_5_4.png"
+      ],
+      "seconds": [
+        2010,
+        2015,
+        2020,
+        2025,
+        2030,
+        2035,
+        2040,
+        2045,
+        2050,
+        2055,
+        2060,
+        2065,
+        2070,
+        2075,
+        2080,
+        2085,
+        2090,
+        2095,
+        2100,
+        2105
+      ],
+      "scope": "material panel and current-frame/Auto Key crops; not whole-frame or continuous playback review"
+    },
+    {
+      "files": [
+        "maps_2105_2225_2_1.png",
+        "maps_2105_2225_2_2.png",
+        "maps_2105_2225_2_3.png",
+        "maps_2105_2225_2_4.png",
+        "maps_2105_2225_2_5.png",
+        "maps_2105_2225_2_6.png",
+        "maps_2105_2225_2_7.png",
+        "maps_2105_2225_2_8.png",
+        "maps_2105_2225_2_9.png",
+        "maps_2105_2225_2_10.png",
+        "maps_2105_2225_2_11.png"
+      ],
+      "seconds": [
+        2105,
+        2107,
+        2109,
+        2111,
+        2113,
+        2115,
+        2117,
+        2119,
+        2121,
+        2123,
+        2125,
+        2127,
+        2129,
+        2131,
+        2133,
+        2135,
+        2137,
+        2139,
+        2141,
+        2143,
+        2145,
+        2147,
+        2149,
+        2151,
+        2153,
+        2155,
+        2157,
+        2159,
+        2161,
+        2163,
+        2165,
+        2167,
+        2169,
+        2171,
+        2173,
+        2175,
+        2177,
+        2179,
+        2181,
+        2183,
+        2185,
+        2187,
+        2189,
+        2191,
+        2193,
+        2195,
+        2197,
+        2199,
+        2201,
+        2203,
+        2205,
+        2207,
+        2209,
+        2211,
+        2213,
+        2215,
+        2217,
+        2219,
+        2221,
+        2223,
+        2225
+      ],
+      "scope": "material panel and current-frame/Auto Key crops; not whole-frame or continuous playback review"
+    }
+  ],
+  "static_setup": {
+    "Smoke": {
+      "frame": 50,
+      "AutoKey": false,
+      "Exponent_chronology": [
+        {
+          "seconds": [
+            2010,
+            2011
+          ],
+          "value": 1.5
+        },
+        {
+          "seconds": [
+            2012,
+            2013
+          ],
+          "value": 5,
+          "status": "transient trial"
+        },
+        {
+          "seconds": [
+            2014,
+            2018
+          ],
+          "value": 3,
+          "status": "settled before Auto Key"
+        }
+      ],
+      "Size": 0.1,
+      "Iterations": 2,
+      "Phase": 0,
+      "UVW_Offset": [
+        0,
+        0,
+        0
+      ],
+      "UVW_Tiling": [
+        1,
+        1,
+        1
+      ],
+      "UVW_Angle": [
+        0,
+        0,
+        0
+      ]
+    },
+    "Cellular": {
+      "seconds": [
+        2100,
+        2105,
+        2107
+      ],
+      "frame": 50,
+      "AutoKey": false,
+      "UVW_Offset": [
+        0,
+        0,
+        0
+      ],
+      "UVW_Tiling": [
+        1,
+        0.5,
+        1
+      ],
+      "UVW_Angle": [
+        0,
+        0,
+        0
+      ],
+      "Chips": true,
+      "Size": 0.1,
+      "Spread": 1.15,
+      "Fractal": true,
+      "Iterations": 3,
+      "Adaptive": true,
+      "Variation": 0,
+      "lower_panel": {
+        "seconds": 2203,
+        "Bump_Smoothing": 0.1,
+        "Roughness": 0,
+        "Threshold_Low": 0,
+        "Threshold_Mid": 0.5,
+        "Threshold_High": 1
+      }
+    }
+  },
+  "animated_changes": [
+    {
+      "seconds": 2109,
+      "frame": 100,
+      "AutoKey": true,
+      "action": "First sampled frame100 with Auto Key on; Cellular offsets still0"
+    },
+    {
+      "seconds": [
+        2127,
+        2129
+      ],
+      "frame": 100,
+      "map": "Cellular",
+      "V_Offset": 5,
+      "status": "transient trial"
+    },
+    {
+      "seconds": [
+        2131,
+        2133,
+        2135
+      ],
+      "frame": 100,
+      "map": "Cellular",
+      "V_Offset": -5,
+      "status": "accepted, red key brackets visible for U/V/W offsets"
+    },
+    {
+      "seconds": [
+        2161,
+        2163
+      ],
+      "frame": 100,
+      "map": "Smoke",
+      "UVW_Offset": [
+        0,
+        0,
+        0
+      ],
+      "Phase": 0,
+      "Exponent": 3,
+      "status": "pre-edit values"
+    },
+    {
+      "seconds": [
+        2167,
+        2169,
+        2171
+      ],
+      "frame": 100,
+      "map": "Smoke",
+      "V_Offset": -8,
+      "status": "accepted; U/V/W offset red key brackets visible"
+    },
+    {
+      "seconds": [
+        2183,
+        2185
+      ],
+      "frame": 100,
+      "map": "Smoke",
+      "Phase": 0,
+      "status": "pre-edit"
+    },
+    {
+      "seconds": [
+        2187,
+        2189,
+        2191,
+        2193
+      ],
+      "frame": 100,
+      "map": "Smoke",
+      "Phase": 1,
+      "status": "accepted, Phase red key brackets visible"
+    },
+    {
+      "seconds": [
+        2205,
+        2207
+      ],
+      "frame": 100,
+      "map": "Cellular",
+      "V_Offset": -5,
+      "W_Offset": 0,
+      "status": "pre-edit W Offset"
+    },
+    {
+      "seconds": [
+        2211,
+        2213
+      ],
+      "frame": 100,
+      "map": "Cellular",
+      "V_Offset": -5,
+      "W_Offset": -0.5,
+      "status": "accepted"
+    },
+    {
+      "seconds": 2215,
+      "frame": 100,
+      "AutoKey": false,
+      "action": "Auto Key off after map edits"
+    },
+    {
+      "seconds": [
+        2217,
+        2219,
+        2221,
+        2223,
+        2225
+      ],
+      "frames": [
+        20,
+        22,
+        27,
+        33,
+        42
+      ],
+      "action": "scrub with stale Cellular fields V=-5,W=-.5; not evaluated animation samples"
+    }
+  ],
+  "start_values": {
+    "classification": "INFERRED for membership in frame0 keys",
+    "basis": "Zero pre-animation offsets visible at frame50 and frame100; Phase0 before edit. No final frame0 controller/key readback.",
+    "Cellular_V_Offset": 0,
+    "Cellular_W_Offset": 0,
+    "Smoke_V_Offset": 0,
+    "Smoke_Phase": 0
+  },
+  "Composite_trials": {
+    "frame": 50,
+    "AutoKey": false,
+    "observations": [
+      {
+        "seconds": 2025,
+        "label": "聚光灯",
+        "english": "unverified; retain source label"
+      },
+      {
+        "seconds": [
+          2030,
+          2035,
+          2040,
+          2045,
+          2050
+        ],
+        "label": "聚光灯混合",
+        "english": "unverified; retain source label"
+      },
+      {
+        "seconds": [
+          2055,
+          2060
+        ],
+        "mode": "Overlay"
+      },
+      {
+        "seconds": 2065,
+        "mode": "Soft Light"
+      },
+      {
+        "seconds": 2070,
+        "mode": "Hard Light"
+      },
+      {
+        "seconds": 2075,
+        "mode": "Lighten"
+      },
+      {
+        "seconds": 2080,
+        "mode": "Color Burn"
+      },
+      {
+        "seconds": [
+          2085,
+          2090,
+          2095
+        ],
+        "mode": "Darken"
+      }
+    ],
+    "correction": "Earlier preliminary record called2070 Soft Light. Panel label at2070 is强光 (Hard Light); Soft Light appears at2065. Final Darken observation is unchanged."
+  },
+  "limits": [
+    "The frame100 edits are video observations, not saved/reopened MAX controller validation.",
+    "No controller class, tangent settings, exact key count or frame0 key listing was displayed.",
+    "U/W offset key brackets appear together with V; do not infer independent controller topology from the brackets.",
+    "All source renders are teacher reference renders.",
+    "Only sampled panel regions are reviewed; no claim of every intervening mouse action."
+  ],
+  "evidence_files": [
+    {
+      "file": "maps_2010_2018_1_1.png",
+      "sha256": "357ceb87f8204b2d7c9cde06a0fbac9f602f0a083013f265f35d5ed64d16250b"
+    },
+    {
+      "file": "maps_2010_2018_1_2.png",
+      "sha256": "91c7d515f4f5b615263ce65f2ca1b53a6650ff104ad6e532dd8f6f3ef44c991e"
+    },
+    {
+      "file": "maps_2010_2105_5_1.png",
+      "sha256": "1ec07e4e5bd7ab4b7c4fdd3e27b706cecdc690e11ef746e3640a9d98030a94a0"
+    },
+    {
+      "file": "maps_2010_2105_5_2.png",
+      "sha256": "f111d328763570314071e7992adf7d69f3cd896eebbe8c7271d01d3a076c2e7c"
+    },
+    {
+      "file": "maps_2010_2105_5_3.png",
+      "sha256": "a601b84c87ab24a23187d05804f5099154b92c16d008067f4ab854cd97ba8b8d"
+    },
+    {
+      "file": "maps_2010_2105_5_4.png",
+      "sha256": "a7f2563dc54c87c4c219a662bdaba525a6ac7820f8e9e1ae3f1a9b796b5246a7"
+    },
+    {
+      "file": "maps_2105_2225_2_1.png",
+      "sha256": "9d7954ddb38680dc2b3f9a63290a624c3758b19b94121c2c98ee5cf901e31361"
+    },
+    {
+      "file": "maps_2105_2225_2_10.png",
+      "sha256": "17b82f96f77c56a249eb2f46472f84aef1063477fedfee425bb3c2e112f99abc"
+    },
+    {
+      "file": "maps_2105_2225_2_11.png",
+      "sha256": "08b47bf1e647ba1e7fae2005a32de21dbf3a05011ce3c29b50c7af516c73d560"
+    },
+    {
+      "file": "maps_2105_2225_2_2.png",
+      "sha256": "35ea61afbf991a243ef005432b4e9b1e82f05721a18902b39d9a31afb4ff659d"
+    },
+    {
+      "file": "maps_2105_2225_2_3.png",
+      "sha256": "7cfe37bb8e6a3ae771b23350bc003ec5b9660b49929814ad95253f7fd6496eac"
+    },
+    {
+      "file": "maps_2105_2225_2_4.png",
+      "sha256": "dae7517d509a2e7d21c8676df520d767abf34b4eee1840ed1a550a39a5be4555"
+    },
+    {
+      "file": "maps_2105_2225_2_5.png",
+      "sha256": "43db6ef5757df61d5ce4da9612dde8d80c370dad36b68af60e0fa954d542a590"
+    },
+    {
+      "file": "maps_2105_2225_2_6.png",
+      "sha256": "3a6bb6b0d4718e81ecdff58d71d71b9c8ed8ad14984beee1e1ae1266ccfbae9b"
+    },
+    {
+      "file": "maps_2105_2225_2_7.png",
+      "sha256": "f9d4ae43337f2627e337f4b2830b5de1d1435170096a6accc05e046130f2a8c0"
+    },
+    {
+      "file": "maps_2105_2225_2_8.png",
+      "sha256": "ba195282ac6fb93f7270eb0e06953fe0aab4e89fcc91be1093be0b3cee4dfb80"
+    },
+    {
+      "file": "maps_2105_2225_2_9.png",
+      "sha256": "839a27736b7d508a4363e97a51b1c6b60457c250fd7bde203249fdbd832d2108"
+    }
+  ]
+}

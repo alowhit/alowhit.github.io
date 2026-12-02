@@ -1,0 +1,41 @@
+{
+  "course": "course59",
+  "source": "11月10课堂2.mp4",
+  "source_sha256": "fa5ba1d4fa01d986f0a4bf2a26b7e71a4756b48ca00524338cb60c94ccbbb54c",
+  "duration_seconds": 1642.0,
+  "observations": [
+    {
+      "seconds": 32.84,
+      "observation": "继续检查刀的运动。",
+      "image": "/classroom/course-assets/course59-slash/source_0.jpg.webp"
+    },
+    {
+      "seconds": 328.4,
+      "observation": "刀周围已出现多条路径线。",
+      "image": "/classroom/course-assets/course59-slash/source_1.jpg.webp"
+    },
+    {
+      "seconds": 656.8,
+      "observation": "编辑样条顶点与切线手柄。",
+      "image": "/classroom/course-assets/course59-slash/source_2.jpg.webp"
+    },
+    {
+      "seconds": 985.2,
+      "observation": "近景检查曲线与刀的位置关系。",
+      "image": "/classroom/course-assets/course59-slash/source_3.jpg.webp"
+    },
+    {
+      "seconds": 1313.6,
+      "observation": "刀与上、下路径同时可见。",
+      "image": "/classroom/course-assets/course59-slash/source_4.jpg.webp"
+    },
+    {
+      "seconds": 1592.74,
+      "observation": "路径之间出现带状线框；建模命令和顺序待连续核对。",
+      "image": "/classroom/course-assets/course59-slash/source_5.jpg.webp"
+    }
+  ],
+  "review_scope": "Six source snapshots; no claim of complete step-by-step parameter verification.",
+  "editable_reproduction": "pending",
+  "final_assignment_pass": false
+}

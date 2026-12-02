@@ -1,0 +1,41 @@
+{
+  "course": "course61",
+  "source": "11月10课堂4.mp4",
+  "source_sha256": "20afb05dd3ae25e44783753d4f4a921a3da61af56a808e420ce90c0ac1f550b0",
+  "duration_seconds": 3748.13,
+  "observations": [
+    {
+      "seconds": 74.96,
+      "observation": "Arnold RenderView显示金色刀光。",
+      "image": "/classroom/course-assets/course61-slash/source_0.jpg.webp"
+    },
+    {
+      "seconds": 749.63,
+      "observation": "Edit UVWs与渲染窗口同时打开，检查当前帧效果。",
+      "image": "/classroom/course-assets/course61-slash/source_1.jpg.webp"
+    },
+    {
+      "seconds": 1499.25,
+      "observation": "另一时间点显示金色长尾；UV动画轨道待读取。",
+      "image": "/classroom/course-assets/course61-slash/source_2.jpg.webp"
+    },
+    {
+      "seconds": 2248.88,
+      "observation": "后段刀光变为紫、蓝等颜色。",
+      "image": "/classroom/course-assets/course61-slash/source_3.jpg.webp"
+    },
+    {
+      "seconds": 2998.5,
+      "observation": "Particle View出现多算子事件结构。",
+      "image": "/classroom/course-assets/course61-slash/source_4.jpg.webp"
+    },
+    {
+      "seconds": 3635.69,
+      "observation": "可见Birth、Position Object、Shape Instance、Material、Scale、Speed等粒子流程，精确值需放大及连续检查。",
+      "image": "/classroom/course-assets/course61-slash/source_5.jpg.webp"
+    }
+  ],
+  "review_scope": "Six source snapshots; no claim of complete step-by-step parameter verification.",
+  "editable_reproduction": "pending",
+  "final_assignment_pass": false
+}

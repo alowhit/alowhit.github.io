@@ -1,0 +1,57 @@
+{
+  "27_UV_VideoMeasured_INFERRED": {
+    "vertex_slots": 205,
+    "used_vertices": 195,
+    "faces": 152,
+    "components": [
+      {
+        "faces": 152,
+        "vertices": 195
+      }
+    ],
+    "boundary_edges": 84,
+    "nonmanifold_edges": 0,
+    "degenerate_faces": 0,
+    "consistent_face_orientation": true,
+    "axis_aligned_rectangles": false,
+    "overlapping_face_pairs": 0,
+    "total_absolute_area": 1.0,
+    "u_range": [
+      0.0,
+      1.0
+    ],
+    "v_range": [
+      0.0,
+      1.0
+    ],
+    "overlap_method": "Convex polygon clipping; excludes shared edges with zero area"
+  },
+  "29_UV_ColumnsAdjusted_INFERRED": {
+    "vertex_slots": 205,
+    "used_vertices": 195,
+    "faces": 152,
+    "components": [
+      {
+        "faces": 152,
+        "vertices": 195
+      }
+    ],
+    "boundary_edges": 84,
+    "nonmanifold_edges": 0,
+    "degenerate_faces": 0,
+    "consistent_face_orientation": true,
+    "axis_aligned_rectangles": false,
+    "overlapping_face_pairs": 0,
+    "total_absolute_area": 1.0,
+    "u_range": [
+      0.0,
+      1.0
+    ],
+    "v_range": [
+      0.0,
+      1.0
+    ],
+    "overlap_method": "Convex polygon clipping; excludes shared edges with zero area"
+  },
+  "limits": "INFERRED video raster coordinates; topology and save/reopen checks do not prove exact teacher mouse chronology or full effect acceptance."
+}

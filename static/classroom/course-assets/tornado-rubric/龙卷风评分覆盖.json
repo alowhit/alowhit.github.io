@@ -1,0 +1,594 @@
+{
+  "checked_at": "2026-11-11T15:27:45.257225+08:00",
+  "rubric_source_sha256": "603b28f9cbe4aeb4287054b534b8f34d226b578d141bb28dba339c234729688b",
+  "assignment": "龙卷风",
+  "scope": "Offline review of existing records and implementation code; no new MAX observation, input, reopen or video playback",
+  "sha256_scope": "Hashes describe original files and delivery/dist copies. Static/public website text copies redact local machine paths; verification separately checks that transformation. Code downloads are evidence text, not executable deliverables.",
+  "rows": [
+    {
+      "cell": "F3",
+      "text": "尺寸设置",
+      "coverage": "有圆柱Radius 30、Height 90、Height Segs 30、Sides 48的历史读回。脚本指定SystemType centimeters、SystemScale 1。",
+      "remaining": "尺寸读回与单位设置代码需区分；最终03场景的System/Display Unit及全场景比例尚未独立读回验收。",
+      "evidence": [
+        {
+          "path": "Course10_Tornado/Readback.json",
+          "sha256": "5e49b268488f6b6d5bd47d17b26bd0bdb514c443051fc1c8debf3fd6f069ed41",
+          "download": "Course10_Tornado__Readback.json.txt",
+          "kind": "historical_native_or_video_record"
+        },
+        {
+          "path": "../../work/build_course10_tornado.py",
+          "sha256": "70387e436ea23389513c644885235d5bf1fe3d43f061af10b1cb6d4bacfeccd2",
+          "download": "work__build_course10_tornado.py.txt",
+          "kind": "implementation_code"
+        }
+      ],
+      "mapping_status": "partial_evidence",
+      "accepted": false
+    },
+    {
+      "cell": "F4",
+      "text": "渲染器设置",
+      "coverage": "初始构建脚本指定Arnold、AA 3；03版历史记录有101帧640×480输出。",
+      "remaining": "脚本设置和图像输出不能替代最终03工程渲染器及采样参数读回；最终画质未验收。",
+      "evidence": [
+        {
+          "path": "../../work/build_course10_tornado.py",
+          "sha256": "70387e436ea23389513c644885235d5bf1fe3d43f061af10b1cb6d4bacfeccd2",
+          "download": "work__build_course10_tornado.py.txt",
+          "kind": "implementation_code"
+        },
+        {
+          "path": "Tornado_Assessment/Vortex_Animation_Verification.json",
+          "sha256": "5bed62cf7024dffc46ef22f934f87c4b30cc2101d9d4771ab2240463efa8aeef",
+          "download": "Tornado_Assessment__Vortex_Animation_Verification.json.txt",
+          "kind": "historical_native_or_video_record"
+        }
+      ],
+      "mapping_status": "partial_evidence",
+      "accepted": false
+    },
+    {
+      "cell": "F5",
+      "text": "标准材质设置",
+      "coverage": "材质阶段读回ai_standard_surface；后续记录Base 0、Specular 0、Emission 1为补设。",
+      "remaining": "保留SUPPLEMENT；不能把这些权重称为已核实的教师最终值。最终全部材质仍待验收。",
+      "evidence": [
+        {
+          "path": "Course10_Tornado/Shader_Readback.json",
+          "sha256": "b85bca6e3119b34a5f07ebf7efccb21f423a374527b39378182b368b5aa991a2",
+          "download": "Course10_Tornado__Shader_Readback.json.txt",
+          "kind": "historical_native_or_video_record"
+        },
+        {
+          "path": "Course12_Tornado/Color_Readback.json",
+          "sha256": "90bf562f227620f5d2525792fbf97a06b08572698c846793e2024c821cc8c356",
+          "download": "Course12_Tornado__Color_Readback.json.txt",
+          "kind": "historical_native_or_video_record"
+        }
+      ],
+      "mapping_status": "partial_evidence",
+      "accepted": false
+    },
+    {
+      "cell": "F6",
+      "text": "程序纹理贴图设置",
+      "coverage": "Gradient Ramp、Composite、Smoke和Color Correction有阶段记录；新增原片核对直接确认Smoke29/30的W Angle45、Channel1/2与Size0.3、Tiling2/0.2/1等数值。历史01阶段读回与源画面显示精度相符。 高度遮罩白34与黑98已有直接原片依据；后段还出现黑2、白51及白80。",
+      "remaining": "Smoke来源缺口已补证；高度遮罩旧构建1/34/59尚未更新为后段2/51/80，组合六色标仍为INFERRED。精确旗标、后期变化与最终材质仍未验收。",
+      "evidence": [
+        {
+          "path": "Course10_Tornado/Shader_Readback.json",
+          "sha256": "b85bca6e3119b34a5f07ebf7efccb21f423a374527b39378182b368b5aa991a2",
+          "download": "Course10_Tornado__Shader_Readback.json.txt",
+          "kind": "historical_native_or_video_record"
+        },
+        {
+          "path": "Course12_Tornado/Readback.json",
+          "sha256": "b08c313ebc5541978b3b2be433ac996dac7a6968babbd88263f3f157a79d0195",
+          "download": "Course12_Tornado__Readback.json.txt",
+          "kind": "historical_native_or_video_record"
+        },
+        {
+          "path": "Course12_Tornado/CC_Readback.json",
+          "sha256": "dc4c0cbffdfc604cd7fe3e4098ceae7d2410668cdbff42c84235068732811d7d",
+          "download": "Course12_Tornado__CC_Readback.json.txt",
+          "kind": "historical_native_or_video_record"
+        },
+        {
+          "path": "Course12_Tornado/Smoke_Source_Followup.json",
+          "sha256": "b24a720cb5af4d06bc5a43d297cf394904648cc78019a59beaa61088b12592ad",
+          "download": "Course12_Tornado__Smoke_Source_Followup.json.txt",
+          "kind": "historical_native_or_video_record"
+        },
+        {
+          "path": "Course12_Tornado/Height_Source_Followup.json",
+          "sha256": "04c663fe9c7bbc26f5682f613beb572b6af972cfb444e1c75007fa48b0685b96",
+          "download": "Course12_Tornado__Height_Source_Followup.json.txt",
+          "kind": "historical_native_or_video_record"
+        }
+      ],
+      "mapping_status": "partial_evidence",
+      "accepted": false
+    },
+    {
+      "cell": "F7",
+      "text": "材质及贴图应用设置",
+      "coverage": "历史场景重开记录包含Tornado和Base_Smoke的color_map、opacity_map；两路有Gradient Ramp与Composite连接。",
+      "remaining": "只覆盖记录列出的连接；最终03粒子材质绑定及全部贴图链仍需原生读回。",
+      "evidence": [
+        {
+          "path": "Course12_Tornado/Scene_Integration_Readback.json",
+          "sha256": "9783135ae660d8298f38cebd7981132441b8352ae0147ccf19d12e73287171cc",
+          "download": "Course12_Tornado__Scene_Integration_Readback.json.txt",
+          "kind": "historical_native_or_video_record"
+        },
+        {
+          "path": "Course11_Tornado/Readback.json",
+          "sha256": "d5f27d75074fecb648ee874efd43c99edb914f9289a16822321e6e991c320dfa",
+          "download": "Course11_Tornado__Readback.json.txt",
+          "kind": "historical_native_or_video_record"
+        }
+      ],
+      "mapping_status": "partial_evidence",
+      "accepted": false
+    },
+    {
+      "cell": "F8",
+      "text": "动态纹理设置",
+      "coverage": "0–100帧stripe U Offset、Smoke Phase与base noise phase补设关键帧已记录。",
+      "remaining": "SUPPLEMENT动画，不证明教师键值、所有控制器或连续效果一致；不声明无缝循环。",
+      "evidence": [
+        {
+          "path": "Tornado_Assessment/Motion_Readback.json",
+          "sha256": "db9bd43edd43b56855408d2481e6d993f4f419b50f035cf4252fda1adbeb2229",
+          "download": "Tornado_Assessment__Motion_Readback.json.txt",
+          "kind": "historical_native_or_video_record"
+        }
+      ],
+      "mapping_status": "partial_evidence",
+      "accepted": false
+    },
+    {
+      "cell": "F9",
+      "text": "场景模型设置",
+      "coverage": "背景3个面、两台补设Camera及主体/底部烟雾材质已有历史重开记录。",
+      "remaining": "相机、灯光及背景坐标含SUPPLEMENT，完整教师场景与最终构图未验收。",
+      "evidence": [
+        {
+          "path": "Course12_Tornado/Scene_Integration_Readback.json",
+          "sha256": "9783135ae660d8298f38cebd7981132441b8352ae0147ccf19d12e73287171cc",
+          "download": "Course12_Tornado__Scene_Integration_Readback.json.txt",
+          "kind": "historical_native_or_video_record"
+        },
+        {
+          "path": "Tornado_Assessment/Motion_Readback.json",
+          "sha256": "db9bd43edd43b56855408d2481e6d993f4f419b50f035cf4252fda1adbeb2229",
+          "download": "Tornado_Assessment__Motion_Readback.json.txt",
+          "kind": "historical_native_or_video_record"
+        }
+      ],
+      "mapping_status": "partial_evidence",
+      "accepted": false
+    },
+    {
+      "cell": "F10",
+      "text": "多边形编辑设置",
+      "coverage": "主圆柱删除两端盖；底部模型64顶点32面，记录Height 40、底半径32、顶半径38.4。",
+      "remaining": "底部两个端盖删除中，底盖删除尚无教师视频确认；顶环96%是最后可见拖动值，精确接受后坐标未证实。",
+      "evidence": [
+        {
+          "path": "Course10_Tornado/Readback.json",
+          "sha256": "5e49b268488f6b6d5bd47d17b26bd0bdb514c443051fc1c8debf3fd6f069ed41",
+          "download": "Course10_Tornado__Readback.json.txt",
+          "kind": "historical_native_or_video_record"
+        },
+        {
+          "path": "Course12_Tornado/Base_Mesh_Detail_Readback.json",
+          "sha256": "f260267ad93dcc46d5f59ee7381bb405b9e2f1fe4f430d4bdc566a6736b016bb",
+          "download": "Course12_Tornado__Base_Mesh_Detail_Readback.json.txt",
+          "kind": "historical_native_or_video_record"
+        }
+      ],
+      "mapping_status": "partial_evidence",
+      "accepted": false
+    },
+    {
+      "cell": "F11",
+      "text": "UV编辑设置",
+      "coverage": "已有Unwrap编辑、恢复矩形、折叠Editable Poly的学习阶段；1548个有效UV，折叠前后逐面误差0；Channel 2另有位移矩形。",
+      "remaining": "顶点1518位移[-0.06,0.02,0]为SUPPLEMENT；Channel 2接缝为INFERRED。数据保持不等于教师UV逐值复刻。",
+      "evidence": [
+        {
+          "path": "Course10_UV_Study/UV_Readback.json",
+          "sha256": "ce6dbed30dabb8e3958bf53f932376db70ed02a77c23967ffe52d57b34a84170",
+          "download": "Course10_UV_Study__UV_Readback.json.txt",
+          "kind": "historical_native_or_video_record"
+        },
+        {
+          "path": "Course10_UV_Review/Source_Checkpoints.json",
+          "sha256": "da483ff766d8cdddcc36d539121ee1b21b2fa628ad3a01cdce8bef53581e9f67",
+          "download": "Course10_UV_Review__Source_Checkpoints.json.txt",
+          "kind": "historical_native_or_video_record"
+        },
+        {
+          "path": "Course11_Tornado/Readback.json",
+          "sha256": "d5f27d75074fecb648ee874efd43c99edb914f9289a16822321e6e991c320dfa",
+          "download": "Course11_Tornado__Readback.json.txt",
+          "kind": "historical_native_or_video_record"
+        }
+      ],
+      "mapping_status": "partial_evidence",
+      "accepted": false
+    },
+    {
+      "cell": "F12",
+      "text": "挤压、拉伸、噪波修改器设置",
+      "coverage": "堆栈记录Stretch、Noise、Taper；Stretch约0.1、Amplify 10，Noise Scale 20、Strength[2,2,0]，Taper Amount 1。",
+      "remaining": "仅证实所列阶段修改器；评分原文“挤压、拉伸、噪波”与具体操作对应及最终03堆栈仍需核实。Noise Phase键为SUPPLEMENT。",
+      "evidence": [
+        {
+          "path": "Course10_Tornado/Readback.json",
+          "sha256": "5e49b268488f6b6d5bd47d17b26bd0bdb514c443051fc1c8debf3fd6f069ed41",
+          "download": "Course10_Tornado__Readback.json.txt",
+          "kind": "historical_native_or_video_record"
+        }
+      ],
+      "mapping_status": "partial_evidence",
+      "accepted": false
+    },
+    {
+      "cell": "F13",
+      "text": "扭曲修改器设置",
+      "coverage": "已有记录将Twist列为待完成；斜向条纹W Angle 45不能证明添加Twist修改器。",
+      "remaining": "须核对课程并在最终工程实现或明确核实本项适用性，当前无完成证据。",
+      "evidence": [
+        {
+          "path": "Course10_Tornado/Readback.json",
+          "sha256": "5e49b268488f6b6d5bd47d17b26bd0bdb514c443051fc1c8debf3fd6f069ed41",
+          "download": "Course10_Tornado__Readback.json.txt",
+          "kind": "historical_native_or_video_record"
+        },
+        {
+          "path": "Tornado_Assessment/Vortex_Animation_Verification.json",
+          "sha256": "5bed62cf7024dffc46ef22f934f87c4b30cc2101d9d4771ab2240463efa8aeef",
+          "download": "Tornado_Assessment__Vortex_Animation_Verification.json.txt",
+          "kind": "historical_native_or_video_record"
+        }
+      ],
+      "mapping_status": "no_final_evidence",
+      "accepted": false
+    },
+    {
+      "cell": "F14",
+      "text": "转动关键帧动画设置",
+      "coverage": "Z Rotation记录Frame 0为0°、Frame 100为360°，并有101个采样时刻。",
+      "remaining": "键值为SUPPLEMENT；未完成教师旋转曲线及完整画面匹配。",
+      "evidence": [
+        {
+          "path": "Tornado_Assessment/Motion_Readback.json",
+          "sha256": "db9bd43edd43b56855408d2481e6d993f4f419b50f035cf4252fda1adbeb2229",
+          "download": "Tornado_Assessment__Motion_Readback.json.txt",
+          "kind": "historical_native_or_video_record"
+        }
+      ],
+      "mapping_status": "partial_evidence",
+      "accepted": false
+    },
+    {
+      "cell": "F15",
+      "text": "粒子系统发射动态图形",
+      "coverage": "构建代码创建Sphere并交给Shape Instance；位置采样只能证明粒子在运动。代码未写形状变化关键帧，记录未验证Animated Shape。",
+      "remaining": "动态图形尚未证明。历史rubric_partial中的F15不能直接沿用为该项覆盖；恢复MAX后须检查形状随年龄变化及对应设置。",
+      "evidence": [
+        {
+          "path": "../../work/build_tornado_vortex.py",
+          "sha256": "64090339ab0110c73435ff2a0379336186d46275f422573b29f93bb7b87ae7d3",
+          "download": "work__build_tornado_vortex.py.txt",
+          "kind": "implementation_code"
+        },
+        {
+          "path": "Tornado_Assessment/Vortex_Readback.json",
+          "sha256": "51b5ff0c1dd30efff221fc3a8a9f4321077296cb9f6878e3b0d5696ef7dbca74",
+          "download": "Tornado_Assessment__Vortex_Readback.json.txt",
+          "kind": "historical_native_or_video_record"
+        }
+      ],
+      "mapping_status": "no_final_evidence",
+      "accepted": false
+    },
+    {
+      "cell": "F16",
+      "text": "粒子系统应用静态材质",
+      "coverage": "构建代码添加Material Static、Assigned_Material及ai_standard_surface材质。现有Vortex读回未逐项输出这些绑定。",
+      "remaining": "这是实现代码证据；需保存重开后核对Material Static的Assign Material、Assigned Material及实际粒子材质，当前不能声称已独立验证绑定。",
+      "evidence": [
+        {
+          "path": "../../work/build_tornado_vortex.py",
+          "sha256": "64090339ab0110c73435ff2a0379336186d46275f422573b29f93bb7b87ae7d3",
+          "download": "work__build_tornado_vortex.py.txt",
+          "kind": "implementation_code"
+        },
+        {
+          "path": "Tornado_Assessment/Vortex_Readback.json",
+          "sha256": "51b5ff0c1dd30efff221fc3a8a9f4321077296cb9f6878e3b0d5696ef7dbca74",
+          "download": "Tornado_Assessment__Vortex_Readback.json.txt",
+          "kind": "historical_native_or_video_record"
+        }
+      ],
+      "mapping_status": "partial_evidence",
+      "accepted": false
+    },
+    {
+      "cell": "F17",
+      "text": "设置粒子发射速度及方向",
+      "coverage": "Speed 8、Variation 2、Divergence 15及多个时点位置已有历史读回。",
+      "remaining": "SUPPLEMENT参数；教师速度、方向与所有出生时刻仍待核对。",
+      "evidence": [
+        {
+          "path": "Tornado_Assessment/Vortex_Readback.json",
+          "sha256": "51b5ff0c1dd30efff221fc3a8a9f4321077296cb9f6878e3b0d5696ef7dbca74",
+          "download": "Tornado_Assessment__Vortex_Readback.json.txt",
+          "kind": "historical_native_or_video_record"
+        }
+      ],
+      "mapping_status": "partial_evidence",
+      "accepted": false
+    },
+    {
+      "cell": "F18",
+      "text": "设置粒子寿命",
+      "coverage": "Life 40帧，历史Frame 100粒子数为0；出生范围0–60帧。",
+      "remaining": "仅列出的采样与构建设置有证据；教师寿命与逐粒子年龄删除仍未全部验收。",
+      "evidence": [
+        {
+          "path": "Tornado_Assessment/Vortex_Readback.json",
+          "sha256": "51b5ff0c1dd30efff221fc3a8a9f4321077296cb9f6878e3b0d5696ef7dbca74",
+          "download": "Tornado_Assessment__Vortex_Readback.json.txt",
+          "kind": "historical_native_or_video_record"
+        }
+      ],
+      "mapping_status": "partial_evidence",
+      "accepted": false
+    },
+    {
+      "cell": "F19",
+      "text": "对粒子系统设置漩涡空间扭曲",
+      "coverage": "Force Influence 0/1000对照在Frame 30最大位置差约70.737；Vortex各方向参数已读回。",
+      "remaining": "证实补设力场改变位置，不证明教师参数和最终视觉匹配。",
+      "evidence": [
+        {
+          "path": "Tornado_Assessment/Vortex_Readback.json",
+          "sha256": "51b5ff0c1dd30efff221fc3a8a9f4321077296cb9f6878e3b0d5696ef7dbca74",
+          "download": "Tornado_Assessment__Vortex_Readback.json.txt",
+          "kind": "historical_native_or_video_record"
+        }
+      ],
+      "mapping_status": "partial_evidence",
+      "accepted": false
+    },
+    {
+      "cell": "F20",
+      "text": "设置FumeFX烟雾发射器",
+      "coverage": "03版验证记录仍将FumeFX列为未完成。",
+      "remaining": "尚无FumeFX烟雾发射器的本作业原生设置与模拟证据；历史安装情况不代表本次运行状态。",
+      "evidence": [
+        {
+          "path": "Tornado_Assessment/Vortex_Animation_Verification.json",
+          "sha256": "5bed62cf7024dffc46ef22f934f87c4b30cc2101d9d4771ab2240463efa8aeef",
+          "download": "Tornado_Assessment__Vortex_Animation_Verification.json.txt",
+          "kind": "historical_native_or_video_record"
+        }
+      ],
+      "mapping_status": "no_final_evidence",
+      "accepted": false
+    },
+    {
+      "cell": "F21",
+      "text": "设置FumeFX烟雾发射形状",
+      "coverage": "没有FumeFX烟雾发射形状的本作业证据。",
+      "remaining": "Particle Flow的GeoSphere或Shape Instance不能替代FumeFX发射形状。",
+      "evidence": [
+        {
+          "path": "Tornado_Assessment/Vortex_Animation_Verification.json",
+          "sha256": "5bed62cf7024dffc46ef22f934f87c4b30cc2101d9d4771ab2240463efa8aeef",
+          "download": "Tornado_Assessment__Vortex_Animation_Verification.json.txt",
+          "kind": "historical_native_or_video_record"
+        }
+      ],
+      "mapping_status": "no_final_evidence",
+      "accepted": false
+    },
+    {
+      "cell": "F22",
+      "text": "设置FumeFX烟雾材质",
+      "coverage": "现有Smoke为程序贴图节点，FumeFX仍列为待完成。",
+      "remaining": "Smoke程序纹理不等于FumeFX烟雾材质；须另行制作及验证。",
+      "evidence": [
+        {
+          "path": "Course12_Tornado/Readback.json",
+          "sha256": "b08c313ebc5541978b3b2be433ac996dac7a6968babbd88263f3f157a79d0195",
+          "download": "Course12_Tornado__Readback.json.txt",
+          "kind": "historical_native_or_video_record"
+        },
+        {
+          "path": "Tornado_Assessment/Vortex_Animation_Verification.json",
+          "sha256": "5bed62cf7024dffc46ef22f934f87c4b30cc2101d9d4771ab2240463efa8aeef",
+          "download": "Tornado_Assessment__Vortex_Animation_Verification.json.txt",
+          "kind": "historical_native_or_video_record"
+        }
+      ],
+      "mapping_status": "no_final_evidence",
+      "accepted": false
+    },
+    {
+      "cell": "F23",
+      "text": "设置FumeFX烟雾灯光",
+      "coverage": "已有场景灯光为补设，尚无FumeFX烟雾灯光证据。",
+      "remaining": "普通场景灯光存在不能证明FumeFX灯光配置或烟雾照明通过。",
+      "evidence": [
+        {
+          "path": "Course12_Tornado/Scene_Integration_Readback.json",
+          "sha256": "9783135ae660d8298f38cebd7981132441b8352ae0147ccf19d12e73287171cc",
+          "download": "Course12_Tornado__Scene_Integration_Readback.json.txt",
+          "kind": "historical_native_or_video_record"
+        },
+        {
+          "path": "Tornado_Assessment/Vortex_Animation_Verification.json",
+          "sha256": "5bed62cf7024dffc46ef22f934f87c4b30cc2101d9d4771ab2240463efa8aeef",
+          "download": "Tornado_Assessment__Vortex_Animation_Verification.json.txt",
+          "kind": "historical_native_or_video_record"
+        }
+      ],
+      "mapping_status": "no_final_evidence",
+      "accepted": false
+    },
+    {
+      "cell": "F27",
+      "text": "多通道渲染设置",
+      "coverage": "03版验证记录仍将AOV列为待完成。",
+      "remaining": "最终工程须核对AOV配置、实际各通道输出与合成使用。",
+      "evidence": [
+        {
+          "path": "Tornado_Assessment/Vortex_Animation_Verification.json",
+          "sha256": "5bed62cf7024dffc46ef22f934f87c4b30cc2101d9d4771ab2240463efa8aeef",
+          "download": "Tornado_Assessment__Vortex_Animation_Verification.json.txt",
+          "kind": "historical_native_or_video_record"
+        }
+      ],
+      "mapping_status": "no_final_evidence",
+      "accepted": false
+    },
+    {
+      "cell": "F28",
+      "text": "设置渲染输出格式",
+      "coverage": "03版历史输出记录为101帧、30fps、640×480，完整解码101帧。",
+      "remaining": "这是预览输出；最终格式、Alpha、帧范围、输出设置与画质仍待验收。本次未重播。",
+      "evidence": [
+        {
+          "path": "Tornado_Assessment/Vortex_Animation_Verification.json",
+          "sha256": "5bed62cf7024dffc46ef22f934f87c4b30cc2101d9d4771ab2240463efa8aeef",
+          "download": "Tornado_Assessment__Vortex_Animation_Verification.json.txt",
+          "kind": "historical_native_or_video_record"
+        }
+      ],
+      "mapping_status": "partial_evidence",
+      "accepted": false
+    }
+  ],
+  "partial_evidence_rows": 16,
+  "explicit_gap_rows": 7,
+  "files": [
+    {
+      "path": "Course10_Tornado/Readback.json",
+      "sha256": "5e49b268488f6b6d5bd47d17b26bd0bdb514c443051fc1c8debf3fd6f069ed41",
+      "download": "Course10_Tornado__Readback.json.txt",
+      "kind": "historical_native_or_video_record"
+    },
+    {
+      "path": "../../work/build_course10_tornado.py",
+      "sha256": "70387e436ea23389513c644885235d5bf1fe3d43f061af10b1cb6d4bacfeccd2",
+      "download": "work__build_course10_tornado.py.txt",
+      "kind": "implementation_code"
+    },
+    {
+      "path": "Tornado_Assessment/Vortex_Animation_Verification.json",
+      "sha256": "5bed62cf7024dffc46ef22f934f87c4b30cc2101d9d4771ab2240463efa8aeef",
+      "download": "Tornado_Assessment__Vortex_Animation_Verification.json.txt",
+      "kind": "historical_native_or_video_record"
+    },
+    {
+      "path": "Course10_Tornado/Shader_Readback.json",
+      "sha256": "b85bca6e3119b34a5f07ebf7efccb21f423a374527b39378182b368b5aa991a2",
+      "download": "Course10_Tornado__Shader_Readback.json.txt",
+      "kind": "historical_native_or_video_record"
+    },
+    {
+      "path": "Course12_Tornado/Color_Readback.json",
+      "sha256": "90bf562f227620f5d2525792fbf97a06b08572698c846793e2024c821cc8c356",
+      "download": "Course12_Tornado__Color_Readback.json.txt",
+      "kind": "historical_native_or_video_record"
+    },
+    {
+      "path": "Course12_Tornado/Readback.json",
+      "sha256": "b08c313ebc5541978b3b2be433ac996dac7a6968babbd88263f3f157a79d0195",
+      "download": "Course12_Tornado__Readback.json.txt",
+      "kind": "historical_native_or_video_record"
+    },
+    {
+      "path": "Course12_Tornado/CC_Readback.json",
+      "sha256": "dc4c0cbffdfc604cd7fe3e4098ceae7d2410668cdbff42c84235068732811d7d",
+      "download": "Course12_Tornado__CC_Readback.json.txt",
+      "kind": "historical_native_or_video_record"
+    },
+    {
+      "path": "Course12_Tornado/Smoke_Source_Followup.json",
+      "sha256": "b24a720cb5af4d06bc5a43d297cf394904648cc78019a59beaa61088b12592ad",
+      "download": "Course12_Tornado__Smoke_Source_Followup.json.txt",
+      "kind": "historical_native_or_video_record"
+    },
+    {
+      "path": "Course12_Tornado/Height_Source_Followup.json",
+      "sha256": "04c663fe9c7bbc26f5682f613beb572b6af972cfb444e1c75007fa48b0685b96",
+      "download": "Course12_Tornado__Height_Source_Followup.json.txt",
+      "kind": "historical_native_or_video_record"
+    },
+    {
+      "path": "Course12_Tornado/Scene_Integration_Readback.json",
+      "sha256": "9783135ae660d8298f38cebd7981132441b8352ae0147ccf19d12e73287171cc",
+      "download": "Course12_Tornado__Scene_Integration_Readback.json.txt",
+      "kind": "historical_native_or_video_record"
+    },
+    {
+      "path": "Course11_Tornado/Readback.json",
+      "sha256": "d5f27d75074fecb648ee874efd43c99edb914f9289a16822321e6e991c320dfa",
+      "download": "Course11_Tornado__Readback.json.txt",
+      "kind": "historical_native_or_video_record"
+    },
+    {
+      "path": "Tornado_Assessment/Motion_Readback.json",
+      "sha256": "db9bd43edd43b56855408d2481e6d993f4f419b50f035cf4252fda1adbeb2229",
+      "download": "Tornado_Assessment__Motion_Readback.json.txt",
+      "kind": "historical_native_or_video_record"
+    },
+    {
+      "path": "Course12_Tornado/Base_Mesh_Detail_Readback.json",
+      "sha256": "f260267ad93dcc46d5f59ee7381bb405b9e2f1fe4f430d4bdc566a6736b016bb",
+      "download": "Course12_Tornado__Base_Mesh_Detail_Readback.json.txt",
+      "kind": "historical_native_or_video_record"
+    },
+    {
+      "path": "Course10_UV_Study/UV_Readback.json",
+      "sha256": "ce6dbed30dabb8e3958bf53f932376db70ed02a77c23967ffe52d57b34a84170",
+      "download": "Course10_UV_Study__UV_Readback.json.txt",
+      "kind": "historical_native_or_video_record"
+    },
+    {
+      "path": "Course10_UV_Review/Source_Checkpoints.json",
+      "sha256": "da483ff766d8cdddcc36d539121ee1b21b2fa628ad3a01cdce8bef53581e9f67",
+      "download": "Course10_UV_Review__Source_Checkpoints.json.txt",
+      "kind": "historical_native_or_video_record"
+    },
+    {
+      "path": "../../work/build_tornado_vortex.py",
+      "sha256": "64090339ab0110c73435ff2a0379336186d46275f422573b29f93bb7b87ae7d3",
+      "download": "work__build_tornado_vortex.py.txt",
+      "kind": "implementation_code"
+    },
+    {
+      "path": "Tornado_Assessment/Vortex_Readback.json",
+      "sha256": "51b5ff0c1dd30efff221fc3a8a9f4321077296cb9f6878e3b0d5696ef7dbca74",
+      "download": "Tornado_Assessment__Vortex_Readback.json.txt",
+      "kind": "historical_native_or_video_record"
+    }
+  ],
+  "corrections": [
+    "Vortex_Readback rubric_partial F15 does not prove animated shape",
+    "F16 implementation code is not independent saved native material-binding evidence",
+    "Smoke procedural map is not FumeFX",
+    "Texture W Angle is not a Twist modifier"
+  ],
+  "MAX_app_input_performed": false,
+  "new_MAX_files": 0,
+  "final_pass": false
+}

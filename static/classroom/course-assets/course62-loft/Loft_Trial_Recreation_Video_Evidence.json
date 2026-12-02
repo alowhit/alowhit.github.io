@@ -1,0 +1,344 @@
+{
+  "updated_at": "2026-11-11T13:33:05.046734+08:00",
+  "source_video": "[本机资料路径]",
+  "source_video_sha256": "6abfbf8cd598001c322c5ea2169b3fb51c037d8562e78baec2483567e9ce3527",
+  "review_scope": {
+    "method": "Offline full-frame sampled contact sheets and selected individual full frames; no continuous playback",
+    "reviewed_seconds": [
+      1060,
+      1065,
+      1070,
+      1075,
+      1080,
+      1085,
+      1090,
+      1095,
+      1100,
+      1105,
+      1106,
+      1107,
+      1108,
+      1109,
+      1110,
+      1111,
+      1112,
+      1113,
+      1114,
+      1115,
+      1116,
+      1117,
+      1118,
+      1119,
+      1120,
+      1121,
+      1122,
+      1123,
+      1124,
+      1125,
+      1126,
+      1127,
+      1128,
+      1129,
+      1130,
+      1131,
+      1132,
+      1135,
+      1140,
+      1145,
+      1150,
+      1154,
+      1155,
+      1156,
+      1158,
+      1160,
+      1162,
+      1164,
+      1165,
+      1166,
+      1168,
+      1170,
+      1172,
+      1174,
+      1175,
+      1176,
+      1178,
+      1180,
+      1182,
+      1184,
+      1185,
+      1186,
+      1187,
+      1188,
+      1189,
+      1190,
+      1191,
+      1192,
+      1193,
+      1194,
+      1195,
+      1196,
+      1197,
+      1198,
+      1199,
+      1200,
+      1201,
+      1202,
+      1203,
+      1204,
+      1205,
+      1206,
+      1207,
+      1208,
+      1209,
+      1210,
+      1211,
+      1212,
+      1215,
+      1220,
+      1225
+    ],
+    "contact_sheets": [
+      "dense_1060_1225_5_1.jpg",
+      "dense_1060_1225_5_2.jpg",
+      "dense_1060_1225_5_3.jpg",
+      "dense_1060_1225_5_4.jpg",
+      "dense_1060_1225_5_5.jpg",
+      "dense_1060_1225_5_6.jpg",
+      "dense_1105_1132_1_1.jpg",
+      "dense_1105_1132_1_2.jpg",
+      "dense_1105_1132_1_3.jpg",
+      "dense_1105_1132_1_4.jpg",
+      "dense_1105_1132_1_5.jpg",
+      "dense_1185_1212_1_1.jpg",
+      "dense_1185_1212_1_2.jpg",
+      "dense_1185_1212_1_3.jpg",
+      "dense_1185_1212_1_4.jpg",
+      "dense_1185_1212_1_5.jpg",
+      "dense_1154_1184_2_1.jpg",
+      "dense_1154_1184_2_2.jpg",
+      "dense_1154_1184_2_3.jpg"
+    ],
+    "individual_full_frames": [
+      1110,
+      1124,
+      1125,
+      1130,
+      1203,
+      1205
+    ],
+    "focused_intervals_seconds": [
+      [
+        1060,
+        1225,
+        5
+      ],
+      [
+        1105,
+        1132,
+        1
+      ],
+      [
+        1185,
+        1212,
+        1
+      ],
+      [
+        1154,
+        1184,
+        2
+      ]
+    ]
+  },
+  "events": [
+    {
+      "seconds": [
+        1060,
+        1075,
+        1085,
+        1090,
+        1095,
+        1105,
+        1110,
+        1111,
+        1112,
+        1113
+      ],
+      "operation": "First Loft uses Get Path",
+      "observed": "Generated helper trajectory exists by1060s. Ellipse creation follows, with the previously verified dimensions9.75×55.043cm. At1110s Ellipse001 is the selected base and Loft offers Get Path with Instance.1111s Get Path is active;1112s trajectory highlights;1113s the first Loft appears, offset from the original trajectory and initially upright."
+    },
+    {
+      "seconds": [
+        1124,
+        1125,
+        1130
+      ],
+      "operation": "First Loft subdivision trials",
+      "observed": "1124s Shape Steps5 and Path Steps5;1125s both0;1130s Shape Steps1 and Path Steps0.",
+      "limits": "These are sampled readouts, not exact click timestamps."
+    },
+    {
+      "seconds": [
+        1154,
+        1156,
+        1158,
+        1160,
+        1162,
+        1164,
+        1166,
+        1168,
+        1170,
+        1172,
+        1174,
+        1176,
+        1178,
+        1180,
+        1182,
+        1184
+      ],
+      "operation": "Inspect and transform first Loft",
+      "observed": "Rotation tool/gizmo appears by1156–1158s. Rotation drags are visible at1160s,1164s and1166s, with a flatter result by1168s. Move gizmo appears at1170s;1172s the Loft is repositioned toward the original blade/path region relative to the fixed grid. Later frames include view and rotation inspection.",
+      "limits": "Exact angles and translation offsets are unverified. A visible gizmo alone is not evidence of an edit; view orbit is not object transformation."
+    },
+    {
+      "seconds": [
+        1185,
+        1186,
+        1187,
+        1188,
+        1189,
+        1193,
+        1196
+      ],
+      "operation": "Abandon first Loft and select trajectory",
+      "observed": "First Loft remains through1188s but is absent from viewport and Scene Explorer at1189s. Ellipse,Kneif,Line001 and the generated trajectory remain.1193s selects the generated trajectory 图形001;1196s opens Create Compound Objects.",
+      "limits": "The removal command/hotkey is not visible. The trial is abandoned; it is not classified as an error solely from its different placement."
+    },
+    {
+      "seconds": [
+        1201,
+        1203,
+        1205,
+        1206,
+        1207,
+        1208,
+        1212,
+        1220,
+        1225
+      ],
+      "operation": "Second Loft uses Get Shape",
+      "observed": "Loft controls by1201s.1203s already shows Shape Steps1,Path Steps0,Cap Start/End ON and Morph before shape picking.1205s Get Shape with Instance and Path0;1206s Ellipse highlights;1207s the second Loft is created along the trajectory. View inspection follows;1220s retains1/0 and1225s Edit Poly appears.",
+      "limits": "Existing reconstruction stage13 uses Get Shape at5/5, then stage14 changes to1/0. This split is SUPPLEMENT and differs from the teacher trial5/5→0/0→1/0, deletion, and second creation already at1/0."
+    }
+  ],
+  "limits": [
+    "The trial chronology is documented offline but has not been replayed in MAX.",
+    "No exact first-trial transform values or removal command inferred.",
+    "Existing18 checkpoints unchanged; Scale/Twist/materials/animation and full acceptance remain pending."
+  ],
+  "evidence_files": [
+    {
+      "file": "dense_1060_1225_5_1.jpg",
+      "sha256": "f438919eef2c928677de7f32d1adf1473e58b555e8d01d6d0fca960bfe701a8f"
+    },
+    {
+      "file": "dense_1060_1225_5_2.jpg",
+      "sha256": "bdff07893d240cb6d76dd250414f64596c0f1102ae1a2e6d71a69e914200474c"
+    },
+    {
+      "file": "dense_1060_1225_5_3.jpg",
+      "sha256": "096049f217aadc1cc3102eed900dbfcceacb034b7e5f95e9a5cf60e1a68f7204"
+    },
+    {
+      "file": "dense_1060_1225_5_4.jpg",
+      "sha256": "5d922cceb9d1c461cca40f6a34d49f956dc963f351cd619ccfa7ea1b38fd5c7d"
+    },
+    {
+      "file": "dense_1060_1225_5_5.jpg",
+      "sha256": "d213a2ee11dbe53e803e371db70cb92983bef4a0760e61df80e9e217f4d17c04"
+    },
+    {
+      "file": "dense_1060_1225_5_6.jpg",
+      "sha256": "f43a60169a660a6b5c1aa27f55b79f8df213ad5d5d14cb4557abcb73b61e5964"
+    },
+    {
+      "file": "dense_1105_1132_1_1.jpg",
+      "sha256": "718c8c4499d558d95056bddc46e6231a4235b8e24fee2c6aee6e1e35316c17f4"
+    },
+    {
+      "file": "dense_1105_1132_1_2.jpg",
+      "sha256": "618c2853cfa7a9f6832a163da8c0cb98cfba1714998c4e866501b44576fee5b7"
+    },
+    {
+      "file": "dense_1105_1132_1_3.jpg",
+      "sha256": "402e189871357c024506d41258e2f82c10079bf1b0e4838230e2e71c525ae8e2"
+    },
+    {
+      "file": "dense_1105_1132_1_4.jpg",
+      "sha256": "a4ae12098f4a007534b8ba101d77c7a2197f728c3bed892370efa100a288ce4d"
+    },
+    {
+      "file": "dense_1105_1132_1_5.jpg",
+      "sha256": "4c1d8b7af783cc004106d7d1f6f9f13a3eba226cb360f3274de6975f85f17f52"
+    },
+    {
+      "file": "dense_1185_1212_1_1.jpg",
+      "sha256": "b208c45867844d49eb0352383055b2060daaeb5bc56b565af9c0cbfafd33be33"
+    },
+    {
+      "file": "dense_1185_1212_1_2.jpg",
+      "sha256": "7bca77776042c4776b31089f4b48d7084fea6c3e9bdf0a94d7b20afccc6b60f3"
+    },
+    {
+      "file": "dense_1185_1212_1_3.jpg",
+      "sha256": "85a3071672460b3c5a1d547dc81b7b034e0a1f1dff8c18d096c29dc99a819ef4"
+    },
+    {
+      "file": "dense_1185_1212_1_4.jpg",
+      "sha256": "29706d047cc178988cb0ec3f77c1fe14e94937c01f91a75f3de12da27a3ae8d2"
+    },
+    {
+      "file": "dense_1185_1212_1_5.jpg",
+      "sha256": "fea3ebb12b1f9b45e0365debd1517168ff42933bc08a07ade67e774970c53a91"
+    },
+    {
+      "file": "dense_1154_1184_2_1.jpg",
+      "sha256": "c37669741be4b5d11f49ad0fb1aa6c3fd13baf09b9405833bdf3bc60c2cdf226"
+    },
+    {
+      "file": "dense_1154_1184_2_2.jpg",
+      "sha256": "574b395077558bc400fd4ab9f71cc4216426eb73293f53f428dfea91f62373d7"
+    },
+    {
+      "file": "dense_1154_1184_2_3.jpg",
+      "sha256": "b0493004138103be1e4770c7001ea4a6a3fbf4a856394c3ab1f476f51a7028f5"
+    },
+    {
+      "file": "1110_00.jpg",
+      "sha256": "f9828ef61ab4ddaf44844d188610e79ed10022a2403a91cba710066767c39f81"
+    },
+    {
+      "file": "1124_00.jpg",
+      "sha256": "1c1fdd34de1786879af98a977e00107a846589d81b9bd2491bcb86193b277dc5"
+    },
+    {
+      "file": "1125_00.jpg",
+      "sha256": "a9652bd122e699e7b3825ec19dd14f86b8a9e6f174d19236c46b3842a5304e06"
+    },
+    {
+      "file": "1130_00.jpg",
+      "sha256": "83da4fff7c5f4cf4c42e721b5300525e885f6a44ddfd9a8b5f33bf5b8a430c7d"
+    },
+    {
+      "file": "1203_00.jpg",
+      "sha256": "6603c58f256e67b37733aac0ac3c24629b738e4dfe509b239533545bf9fdcce8"
+    },
+    {
+      "file": "1205_00.jpg",
+      "sha256": "c71cf32e70ae82e7730ff8203909c8a884d143cdccbee95aba905491c818f829"
+    }
+  ],
+  "MAX_app_input_performed": false,
+  "new_MAX_files": 0,
+  "checkpoint_status": "01–18 unchanged;03–10 retain SOURCE_ASSISTED",
+  "full_assignment_acceptance": "0/7"
+}

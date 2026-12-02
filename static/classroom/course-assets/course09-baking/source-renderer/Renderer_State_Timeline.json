@@ -1,0 +1,59 @@
+{
+  "lesson": "course09",
+  "source_video": "11月9课堂1.mp4",
+  "source_sha256": "9d1651fa2a84dd071d20c4a4c7b606dd23bd9ccd8b8dd9ba3e2cc0a77226aeff",
+  "source_duration_seconds": 1418.93,
+  "method": "Direct visual review of extracted source frames at 670, 675, 680, 710, 715, and 730 seconds.",
+  "observations": [
+    {
+      "source_seconds": 670,
+      "timecode": "00:11:10",
+      "observation": "Slate Composite shows three layers: Layer 1 Normal at 100%, Layer 2 Hard Mix at 100%, and Layer 3 Multiply at 20% opacity.",
+      "classification": "time-specific visible values; consistent with the course page's 11:05 parameter note",
+      "image": "source-670.jpg"
+    },
+    {
+      "source_seconds": 675,
+      "timecode": "00:11:15",
+      "observation": "The Render Setup window title reads Arnold and its renderer dropdown is open with Arnold highlighted.",
+      "classification": "brief intermediate UI state; not treated as the final renderer setting",
+      "image": "source-675.jpg"
+    },
+    {
+      "source_seconds": 680,
+      "timecode": "00:11:20",
+      "observation": "The Render Setup window title reads Scanline Renderer; the visible active range is 0–100 and output dimensions are 640×480.",
+      "classification": "visible state at this sampled time; does not prove saved final settings or rendered sequence output",
+      "image": "source-680.jpg"
+    },
+    {
+      "source_seconds": 710,
+      "timecode": "00:11:50",
+      "observation": "In the Add Render Element dialog, AlphaMap is selected in the available-elements list. The dialog is still open; this frame does not show the element being added.",
+      "classification": "selected option only; addition and output are unverified",
+      "image": "source-710.jpg"
+    },
+    {
+      "source_seconds": 715,
+      "timecode": "00:11:55",
+      "observation": "The Add Render Element dialog remains visible with AlphaMap selected; no resulting element row or completed bake output is established by this frame.",
+      "classification": "selected option only; addition and output are unverified",
+      "image": "source-715.jpg"
+    },
+    {
+      "source_seconds": 730,
+      "timecode": "00:12:10",
+      "observation": "The Add Render Element dialog is no longer visible. The exposed Render Elements table appears empty, with no AlphaMap row visible in this sampled frame.",
+      "classification": "no row visible at this sampled time; does not establish later state or output success",
+      "image": "source-730.jpg"
+    }
+  ],
+  "interpretation": "The renderer UI changes from an Arnold-titled state at 675s to a Scanline Renderer state at 680s. At 710–715s AlphaMap is selected in the Add Render Element dialog; at 730s the dialog is closed and the exposed element table appears empty, with no AlphaMap row visible. These are time-specific observations and do not establish later state or successful bake output.",
+  "limits": [
+    "Composite blend modes and opacity are already documented on the course page at 11:05; this report does not replace that evidence.",
+    "The sampled UI does not establish which renderer was saved after the lesson, nor whether an image sequence was successfully produced.",
+    "AlphaMap is visibly selected at 710–715s, but selection is not proof that the render element was added; no bake output success is established.",
+    "At 730s the exposed render-elements table appears empty, but one sampled frame cannot establish the full later scene state.",
+    "Course09 reproduction and related assignment acceptance remain incomplete."
+  ]
+}

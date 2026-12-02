@@ -1,0 +1,9 @@
+{
+  "file": "[本机资料路径]",
+  "sha256": "bc4842f1d20a45ced882e4e3442911dfa48d9b5768e3deacc67448e1a6f6b549",
+  "save_reopen_equal": true,
+  "particle_material_geometry_equal48": true,
+  "camera_equal39": true,
+  "classification": "SUPPLEMENT camera,600x400,AA2,frames24-75;sourceStar hidden only in preview rig",
+  "final_assignment_pass": false
+}

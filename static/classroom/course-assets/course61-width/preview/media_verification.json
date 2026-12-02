@@ -1,0 +1,28 @@
+{
+  "checks": [
+    {
+      "file": "/classroom/course-assets/course61-width/preview/WidthGradient_30fps.mp4",
+      "full_decode_passed": true,
+      "frames": 30,
+      "fps": 30.0,
+      "duration": 1.0,
+      "size": [
+        600,
+        400
+      ]
+    },
+    {
+      "file": "/classroom/course-assets/course61-width/preview/WidthGradient_Slow6fps.mp4",
+      "full_decode_passed": true,
+      "frames": 30,
+      "fps": 6.0,
+      "duration": 5.0,
+      "size": [
+        600,
+        400
+      ]
+    }
+  ],
+  "note": "Original30fps and intentional5x slow6fps; no synthetic frames; MP4 background baked, PNG retains alpha",
+  "final_assignment_pass": false
+}

@@ -1,0 +1,875 @@
+{
+  "source_video": "[本机资料路径]",
+  "source_video_sha256": "6abfbf8cd598001c322c5ea2169b3fb51c037d8562e78baec2483567e9ce3527",
+  "checked_at": "2026-11-11T12:29:30.570495+08:00",
+  "implemented_in_MAX": false,
+  "continuous_playback_verified": false,
+  "final_assignment_pass": false,
+  "precision": "Visible rounded readouts only; hidden precision not established",
+  "render_scope": "All renders in video evidence belong to the teacher, not our reconstruction",
+  "status": "Refined later video evidence; animation controller and exact reconstruction remain incomplete",
+  "supersedes_uncertainties_in": "Material_Later_Preliminary_Review.json; historical trial observations remain valid",
+  "review_groups": [
+    {
+      "files": [
+        "color_1895_1910_1_1.png",
+        "color_1895_1910_1_2.png",
+        "color_1895_1910_1_3.png"
+      ],
+      "seconds": [
+        1895,
+        1896,
+        1897,
+        1898,
+        1899,
+        1900,
+        1901,
+        1902,
+        1903,
+        1904,
+        1905,
+        1906,
+        1907,
+        1908,
+        1909,
+        1910
+      ],
+      "scope": "color dialog crops only"
+    },
+    {
+      "files": [
+        "maps_2110_2225_5_1.png",
+        "maps_2110_2225_5_2.png",
+        "maps_2110_2225_5_3.png",
+        "maps_2110_2225_5_4.png"
+      ],
+      "seconds": [
+        2110,
+        2115,
+        2120,
+        2125,
+        2130,
+        2135,
+        2140,
+        2145,
+        2150,
+        2155,
+        2160,
+        2165,
+        2170,
+        2175,
+        2180,
+        2185,
+        2190,
+        2195,
+        2200,
+        2205,
+        2210,
+        2215,
+        2220,
+        2225
+      ],
+      "scope": "material panel plus current frame and Auto Key crops"
+    },
+    {
+      "files": [
+        "gradient_2300_2620_10_1.png",
+        "gradient_2300_2620_10_2.png",
+        "gradient_2300_2620_10_3.png",
+        "gradient_2300_2620_10_4.png",
+        "gradient_2300_2620_10_5.png",
+        "gradient_2300_2620_10_6.png"
+      ],
+      "seconds": [
+        2300,
+        2310,
+        2320,
+        2330,
+        2340,
+        2350,
+        2360,
+        2370,
+        2380,
+        2390,
+        2400,
+        2410,
+        2420,
+        2430,
+        2440,
+        2450,
+        2460,
+        2470,
+        2480,
+        2490,
+        2500,
+        2510,
+        2520,
+        2530,
+        2540,
+        2550,
+        2560,
+        2570,
+        2580,
+        2590,
+        2600,
+        2610,
+        2620
+      ],
+      "scope": "Gradient panel plus current frame and Auto Key crops"
+    },
+    {
+      "files": [
+        "gradient_2440_2496_2_1.png",
+        "gradient_2440_2496_2_2.png",
+        "gradient_2440_2496_2_3.png",
+        "gradient_2440_2496_2_4.png",
+        "gradient_2440_2496_2_5.png"
+      ],
+      "seconds": [
+        2440,
+        2442,
+        2444,
+        2446,
+        2448,
+        2450,
+        2452,
+        2454,
+        2456,
+        2458,
+        2460,
+        2462,
+        2464,
+        2466,
+        2468,
+        2470,
+        2472,
+        2474,
+        2476,
+        2478,
+        2480,
+        2482,
+        2484,
+        2486,
+        2488,
+        2490,
+        2492,
+        2494,
+        2496
+      ],
+      "scope": "Gradient panel, color dialogs and frame/Auto Key crops"
+    },
+    {
+      "files": [
+        "dense_2620_2690_5_1.jpg",
+        "dense_2620_2690_5_2.jpg",
+        "dense_2620_2690_5_3.jpg"
+      ],
+      "seconds": [
+        2620,
+        2625,
+        2630,
+        2635,
+        2640,
+        2645,
+        2650,
+        2655,
+        2660,
+        2665,
+        2670,
+        2675,
+        2680,
+        2685,
+        2690
+      ],
+      "scope": "full-frame contact sheets"
+    },
+    {
+      "files": [
+        "dense_3010_3160_10_1.jpg",
+        "dense_3010_3160_10_2.jpg",
+        "dense_3010_3160_10_3.jpg"
+      ],
+      "seconds": [
+        3010,
+        3020,
+        3030,
+        3040,
+        3050,
+        3060,
+        3070,
+        3080,
+        3090,
+        3100,
+        3110,
+        3120,
+        3130,
+        3140,
+        3150,
+        3160
+      ],
+      "scope": "full-frame contact sheets"
+    },
+    {
+      "files": [
+        "dense_3090_3126_2_1.jpg",
+        "dense_3090_3126_2_2.jpg",
+        "dense_3090_3126_2_3.jpg",
+        "dense_3090_3126_2_4.jpg"
+      ],
+      "seconds": [
+        3090,
+        3092,
+        3094,
+        3096,
+        3098,
+        3100,
+        3102,
+        3104,
+        3106,
+        3108,
+        3110,
+        3112,
+        3114,
+        3116,
+        3118,
+        3120,
+        3122,
+        3124,
+        3126
+      ],
+      "scope": "full-frame contact sheets"
+    },
+    {
+      "files": [
+        "2630_00.jpg",
+        "2635_00.jpg",
+        "2655_00.jpg",
+        "2656_00.jpg",
+        "2657_00.jpg",
+        "2658_00.jpg",
+        "3100_00.jpg",
+        "3106_00.jpg",
+        "3112_00.jpg"
+      ],
+      "seconds": [
+        2630,
+        2635,
+        2655,
+        2656,
+        2657,
+        2658,
+        3100,
+        3106,
+        3112
+      ],
+      "scope": "individual full frames"
+    },
+    {
+      "files": [
+        "3102_final_detail.png",
+        "3106_final_detail.png",
+        "3112_final_detail.png"
+      ],
+      "seconds": [
+        3102,
+        3106,
+        3112
+      ],
+      "scope": "enlarged crops: RGB Gain, opacity connection, emission color"
+    }
+  ],
+  "Cellular": {
+    "Division_Color_1": {
+      "seconds": 1902,
+      "Scene_RGB": [
+        0.191,
+        0.191,
+        0.191
+      ],
+      "Display_RGB": [
+        120,
+        120,
+        120
+      ],
+      "hex": "787878",
+      "exclude_transient_refresh_seconds": 1901
+    },
+    "frame100_AutoKey_ON": [
+      {
+        "seconds": [
+          2125,
+          2130
+        ],
+        "V_Offset": 5,
+        "status": "transient"
+      },
+      {
+        "seconds": [
+          2135,
+          2155
+        ],
+        "V_Offset": -5
+      },
+      {
+        "seconds": 2210,
+        "V_Offset": -5,
+        "W_Offset": -0.5
+      }
+    ],
+    "limits": "Frame0 keys and controller interpolation not verified. Fields at2220/frame22 and2225/frame42 appear stale; not evaluated animation samples.",
+    "animation_refinement": "Maps_Animation_Video_Evidence.json; chronological frame100 edits confirmed; frame0 key membership remains INFERRED",
+    "lower_panel": {
+      "seconds": 2203,
+      "Bump_Smoothing": 0.1,
+      "Roughness": 0,
+      "Threshold_Low": 0,
+      "Threshold_Mid": 0.5,
+      "Threshold_High": 1
+    }
+  },
+  "Smoke": {
+    "frame100_AutoKey_ON": [
+      {
+        "seconds": [
+          2170,
+          2180
+        ],
+        "V_Offset": -8
+      },
+      {
+        "seconds": 2190,
+        "Phase": 1
+      }
+    ],
+    "limits": "Start keys and controller interpolation not directly verified.",
+    "animation_refinement": "Maps_Animation_Video_Evidence.json; chronological frame100 edits confirmed; frame0 key membership remains INFERRED",
+    "static_Exponent": {
+      "value": 3,
+      "seconds": [
+        2014,
+        2018
+      ],
+      "frame": 50,
+      "AutoKey": false,
+      "not_a_frame100_animation_edit": true
+    }
+  },
+  "Gradient_Ramp": {
+    "W_Angle": 90,
+    "offset_observations": [
+      {
+        "seconds": [
+          2310,
+          2320
+        ],
+        "frame": 0,
+        "AutoKey": false,
+        "U_Offset": 0,
+        "V_Offset": 0
+      },
+      {
+        "seconds": 2330,
+        "U_Offset": 0.3,
+        "status": "transient"
+      },
+      {
+        "seconds": 2340,
+        "U_Offset": 0,
+        "V_Offset": -0.45
+      },
+      {
+        "seconds": 2350,
+        "frame": 0,
+        "AutoKey": false,
+        "V_Offset": -0.51
+      },
+      {
+        "seconds": 2360,
+        "frame": 50,
+        "AutoKey": false,
+        "V_Offset": -0.51
+      },
+      {
+        "seconds": 2370,
+        "frame": 50,
+        "AutoKey": true,
+        "V_Offset": 0.51
+      },
+      {
+        "seconds": 2530,
+        "frame": 20,
+        "V_Offset": -0.102,
+        "AutoKey": true,
+        "status": "refreshed pre-edit readout at20"
+      },
+      {
+        "seconds": 2540,
+        "frame": 14,
+        "AutoKey": true,
+        "V_Offset": -0.152,
+        "status": "STALE field from frame20; not an edit or evaluated value at14"
+      },
+      {
+        "seconds": 2550,
+        "frame": 12,
+        "AutoKey": true,
+        "V_Offset": -0.295,
+        "status": "refreshed pre-edit readout at12; later modified to-.275"
+      },
+      {
+        "seconds": 2560,
+        "frame": 13,
+        "V_Offset": -0.275,
+        "status": "STALE field from frame12; not evaluated at13"
+      },
+      {
+        "seconds": 2580,
+        "frame": 40,
+        "V_Offset": 0.049,
+        "status": "STALE field from frame30"
+      },
+      {
+        "seconds": 2590,
+        "frame": 40,
+        "V_Offset": 0.289,
+        "status": "transient edit at40; later settles+.259"
+      },
+      {
+        "seconds": 2600,
+        "frame": 38,
+        "V_Offset": 0.259,
+        "status": "STALE field from frame40; not evaluated at38"
+      }
+    ],
+    "stale_field_examples": "2380–2520 retains+.51 across frames;2536–2547 retains-.152 from20;2558–2572 retains-.275 from12 (2570 current frame30);2580–2585 retains+.049 from30 at40;2596–2619 retains+.259 from40.",
+    "flag_chronology": [
+      {
+        "seconds": 2440,
+        "Position": 50,
+        "color": "gray, title16"
+      },
+      {
+        "seconds": [
+          2442,
+          2444
+        ],
+        "Position": 42
+      },
+      {
+        "seconds": 2446,
+        "Position": 43,
+        "Scene_RGB": [
+          0.064,
+          0.064,
+          0.064
+        ],
+        "Display_RGB": [
+          73,
+          73,
+          73
+        ]
+      },
+      {
+        "seconds": [
+          2448,
+          2450
+        ],
+        "Position": 43,
+        "color": "white, Scene1 Display255"
+      },
+      {
+        "seconds": [
+          2454,
+          2456
+        ],
+        "Position": 45,
+        "color": "white"
+      },
+      {
+        "seconds": 2460,
+        "Position": 51,
+        "color": "white"
+      },
+      {
+        "seconds": 2462,
+        "Position": 47,
+        "color": "white"
+      },
+      {
+        "seconds": 2464,
+        "Position": 49,
+        "color": "white"
+      },
+      {
+        "seconds": 2466,
+        "Position": 57,
+        "color": "other white flag"
+      },
+      {
+        "seconds": 2468,
+        "Position": 48,
+        "color": "black"
+      },
+      {
+        "seconds": 2470,
+        "Position": 47,
+        "color": "black"
+      },
+      {
+        "seconds": 2472,
+        "Position": 49,
+        "color": "white"
+      },
+      {
+        "seconds": 2474,
+        "Position": 47,
+        "color": "black"
+      },
+      {
+        "seconds": 2476,
+        "Position": 48,
+        "color": "black"
+      },
+      {
+        "seconds": 2478,
+        "Position": 57,
+        "color": "other white flag"
+      },
+      {
+        "seconds": 2480,
+        "Position": 54,
+        "color": "white"
+      },
+      {
+        "seconds": 2484,
+        "Position": 54,
+        "Scene_RGB": [
+          0.114,
+          0.114,
+          0.114
+        ],
+        "Display_RGB": [
+          95,
+          95,
+          95
+        ],
+        "hex": "5F5F5F",
+        "title": 29
+      }
+    ],
+    "later_flags": [
+      {
+        "Position": 0,
+        "color": "black",
+        "basis": "carried forward"
+      },
+      {
+        "Position": 48,
+        "color": "black",
+        "basis": "late numeric readout"
+      },
+      {
+        "Position": 49,
+        "color": "white",
+        "basis": "late numeric readout"
+      },
+      {
+        "Position": 54,
+        "color": "gray",
+        "basis": "late numeric readout"
+      },
+      {
+        "Position": 62,
+        "color": "black",
+        "basis": "carried forward; not newly selected for a late numeric readout"
+      },
+      {
+        "Position": 100,
+        "color": "black",
+        "basis": "carried forward"
+      }
+    ],
+    "Interpolation": {
+      "initial": "Ease In",
+      "seconds": [
+        2492,
+        2496
+      ],
+      "later": "Ease Out"
+    },
+    "flag_edit_AutoKey": false,
+    "limits": [
+      "Flag identity continuity between samples is INFERRED.",
+      "Six supported animation time/value pairs are in Gradient_Animation_Video_Evidence.json; controller class, tangents and exact hidden float precision remain unresolved.",
+      "Visible Scene RGB values are rounded; title29 does not establish exact29/255."
+    ],
+    "animation_refinement": "Gradient_Animation_Video_Evidence.json supersedes earlier frame/edit interpretations; six supported times0/12/20/30/40/50; exact controller/tangents unknown"
+  },
+  "Composite": {
+    "layer_panel_seconds": [
+      2630,
+      2635
+    ],
+    "layers": [
+      {
+        "Layer": 1,
+        "map": "Color",
+        "Mode": "Normal",
+        "Opacity": 100,
+        "note": "empty at2630/2635; Color connected by2655"
+      },
+      {
+        "Layer": 2,
+        "map": "Gradient Ramp",
+        "Mode": "Normal",
+        "Opacity": 100
+      },
+      {
+        "Layer": 3,
+        "map": "Falloff",
+        "Mode": "Multiply",
+        "Opacity": 100
+      },
+      {
+        "Layer": 4,
+        "map": "Cellular",
+        "Mode": "Multiply",
+        "Opacity": 100
+      },
+      {
+        "Layer": 5,
+        "map": "Smoke",
+        "Mode": "Darken",
+        "Opacity": 100
+      }
+    ],
+    "masks": "All none in the inspected layer panel",
+    "Color": {
+      "seconds": [
+        2656,
+        2657
+      ],
+      "Scene_RGB": [
+        0,
+        0,
+        0
+      ],
+      "Display_RGB": [
+        0,
+        0,
+        0
+      ],
+      "hex": "000000",
+      "Gamma": 2.2,
+      "Gain": 1,
+      "Reverse_Gamma": true
+    }
+  },
+  "Color_Correction": {
+    "parameter_seconds": [
+      3100,
+      3102
+    ],
+    "input": "Map #3 Composite",
+    "Lightness": "Advanced",
+    "mode": "Gain",
+    "RGB_Gain": 600.0,
+    "RGB_Gamma_Contrast": 1,
+    "RGB_Pivot": 1,
+    "RGB_Lift_Offset": 0,
+    "R_Gain": 100,
+    "Hue_Shift": 0,
+    "Saturation": 0,
+    "Tint_Strength": 0,
+    "wire_seconds": 3106,
+    "wire": "Composite -> Color Correction -> Standard Surface opacity",
+    "limits": "Lower per-channel rows are outside the visible panel; no asserted values for those rows."
+  },
+  "Emission_Color": {
+    "seconds": 3112,
+    "Scene_RGB": [
+      1,
+      0.828,
+      0.033
+    ],
+    "Display_RGB": [
+      255,
+      234,
+      54
+    ],
+    "hex": "FFEA36",
+    "Emission": 1,
+    "later_yellow_teacher_render_seconds": [
+      3118,
+      3120
+    ],
+    "limits": "Scene values rounded; final color is not the earlier white."
+  },
+  "remaining": [
+    "Animation controller class/tangents and final key enumeration; six supported time/value pairs now recorded",
+    "Falloff Mix Curve exact coordinates and handles",
+    "Live MAX implementation and final render/continuous playback acceptance"
+  ],
+  "evidence_files": [
+    {
+      "file": "2630_00.jpg",
+      "sha256": "2df25874025c1937e1e0bd81157fdc06ceaafce3f6367cf19fd0ff8ddb882083"
+    },
+    {
+      "file": "2635_00.jpg",
+      "sha256": "c226460e8368871b38f46e98d0aa1bbaffc637cf6d9a8c72fe246bad6b773294"
+    },
+    {
+      "file": "2655_00.jpg",
+      "sha256": "a7d650e78c899bd2938353eaef0ca653d5584e91cae8c3b9764ab9b70e854483"
+    },
+    {
+      "file": "2656_00.jpg",
+      "sha256": "fac25c809830da4270f9ead0251be12c03fdab1302ae6df49e7a214e2da87fa9"
+    },
+    {
+      "file": "2657_00.jpg",
+      "sha256": "4786824ae54fdee83dd301cd8d4b87ff2c502a2a31b703a84a9ca5123a8a72b0"
+    },
+    {
+      "file": "2658_00.jpg",
+      "sha256": "f38a8064da6169b405b717698e82cdc9e5ddca6c7a904ec647250367ac140260"
+    },
+    {
+      "file": "3100_00.jpg",
+      "sha256": "05347c7ed08852e0453fff6740493bbce468092da442a015b68d7a3a88eb9db5"
+    },
+    {
+      "file": "3102_final_detail.png",
+      "sha256": "58e737b9495b01613b276ce5b5c63ec4265552d01fcb3bd3befb57de3f35af95"
+    },
+    {
+      "file": "3106_00.jpg",
+      "sha256": "ae601dc8e49d1267626b238e4fcc4a41f850b9567138b3d6755df2cec66a87ec"
+    },
+    {
+      "file": "3106_final_detail.png",
+      "sha256": "42a053242c1d2512832656af00e1310def2d1552c980dede6bd35840487c4442"
+    },
+    {
+      "file": "3112_00.jpg",
+      "sha256": "dfb7fc749efd54db07df235006bc5750d5f8ef96aa8bcd3bc9fd69cfebdc36ea"
+    },
+    {
+      "file": "3112_final_detail.png",
+      "sha256": "9b1cbb64088672d18e1148aadd35bb4dac6fb2474f1967cfd801f2637c29dbf7"
+    },
+    {
+      "file": "color_1895_1910_1_1.png",
+      "sha256": "693786e26bacbe95b80ba4277a4a00ddd02eee89bf221bc495d3348629d7d155"
+    },
+    {
+      "file": "color_1895_1910_1_2.png",
+      "sha256": "df076d32271973058fbd54d090f4df4f7eabbbc2569645142615baf8fd06ab2a"
+    },
+    {
+      "file": "color_1895_1910_1_3.png",
+      "sha256": "2e00d69cf4c038f0086fa2c8559191af500bae7f847a58e9f33175ec58232b65"
+    },
+    {
+      "file": "dense_2620_2690_5_1.jpg",
+      "sha256": "5ca7a5af671f017a2feb4d269c54df8f2428e9cd6cbb8a0a638a58aee821d9d3"
+    },
+    {
+      "file": "dense_2620_2690_5_2.jpg",
+      "sha256": "ae2acbf400f23affb10f3a077e1c4716293cf5d52d5f9ef6647b1eee3f7fc187"
+    },
+    {
+      "file": "dense_2620_2690_5_3.jpg",
+      "sha256": "e162b268f283f259ad1fd3b1bc6760b26f21326c6bc63849facd73ae2c4a14b9"
+    },
+    {
+      "file": "dense_3010_3160_10_1.jpg",
+      "sha256": "49fb4060b0ea9ce65c2100707d9d681f85dfcfaf1047f95fa31504f82e8e39c6"
+    },
+    {
+      "file": "dense_3010_3160_10_2.jpg",
+      "sha256": "1ca87970b7baa702e7daa5b5cad45a0e415dea46435990a9c23d507b12bc409b"
+    },
+    {
+      "file": "dense_3010_3160_10_3.jpg",
+      "sha256": "63985fefe705daed11cedf01a65bc34bc428f4e2d05a28147e5842ef1146f449"
+    },
+    {
+      "file": "dense_3090_3126_2_1.jpg",
+      "sha256": "d98e31ba51e52b4358661797c7288b32249bf77771340a0aae26a94a4a0bdc5f"
+    },
+    {
+      "file": "dense_3090_3126_2_2.jpg",
+      "sha256": "d990fc0fc4c9ede32ce826651313771dde5b1617885fad7bb4ef7f321a58a103"
+    },
+    {
+      "file": "dense_3090_3126_2_3.jpg",
+      "sha256": "73eb2487fad200ae3c84384a745d7c3d2466c39189812a68e1d6934a18cdbd97"
+    },
+    {
+      "file": "dense_3090_3126_2_4.jpg",
+      "sha256": "3464f1493292b9a5d5f7ee49f541759928df6bbb8aff11f01fd704cf62372694"
+    },
+    {
+      "file": "gradient_2300_2620_10_1.png",
+      "sha256": "e00d7abb22c5a6854ac78c5fab7803a35b88ffc474b43e062f19c830ab9af68d"
+    },
+    {
+      "file": "gradient_2300_2620_10_2.png",
+      "sha256": "81a266831a28ba53af0a94ddc3268a314287f60b34a5b05e6f21da54c92ad8f8"
+    },
+    {
+      "file": "gradient_2300_2620_10_3.png",
+      "sha256": "105b0d72ceb4edc3bbe674390c0005b59adfdaf2acf102900ff0a430283ef604"
+    },
+    {
+      "file": "gradient_2300_2620_10_4.png",
+      "sha256": "646e468bb0171bc6569ad98818a14313c4152644e3673d4debf2bee320fb5d28"
+    },
+    {
+      "file": "gradient_2300_2620_10_5.png",
+      "sha256": "d7f3397a5a58cc000467d3c662b00793590d2d4ca1a93b08a83cb373f741262d"
+    },
+    {
+      "file": "gradient_2300_2620_10_6.png",
+      "sha256": "131d184f25697a8104596699519c65e8138f0d4e86906ab0716035afa1883f23"
+    },
+    {
+      "file": "gradient_2440_2496_2_1.png",
+      "sha256": "562e60ccd5ca48190dc95980a8393c572d3899a7966982c1a3ba0a651adefee7"
+    },
+    {
+      "file": "gradient_2440_2496_2_2.png",
+      "sha256": "913e59d4ce57f28a79df14bb3bcfac0c7c504c9f8c30e39151f2a54fcea53dbb"
+    },
+    {
+      "file": "gradient_2440_2496_2_3.png",
+      "sha256": "9b85f41219940a9635b003c271cc84f40b1cd51ada2cbf39ee7dae0637238586"
+    },
+    {
+      "file": "gradient_2440_2496_2_4.png",
+      "sha256": "018588ecbef2a4f89706ec0f41beb1e271fc49fb3f8805c9cebb18e7358e7abb"
+    },
+    {
+      "file": "gradient_2440_2496_2_5.png",
+      "sha256": "0d3fc1b35593b2e9e465f9414069b129d9c74bbd87e45b4f02407fef7fd12f91"
+    },
+    {
+      "file": "maps_2110_2225_5_1.png",
+      "sha256": "8ff0d9b3d984f26a34e4bf982fe8c6a3a89f1a761a08b2ecc72b82f41a6c5bb3"
+    },
+    {
+      "file": "maps_2110_2225_5_2.png",
+      "sha256": "259c8c9684e68602cf7cfecc2f312bdd9b44fdd7312a6f3bbf502baf4f82a2c2"
+    },
+    {
+      "file": "maps_2110_2225_5_3.png",
+      "sha256": "734501589ed8e48a2ea043d9ce1bff74145da9c260b2058fc72a21a57ad092a1"
+    },
+    {
+      "file": "maps_2110_2225_5_4.png",
+      "sha256": "e7402b2afdc4cbb47e4f63addcd188f365f477096d351ecd5cac71c51afdd4b4"
+    }
+  ]
+}

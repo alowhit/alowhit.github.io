@@ -1,0 +1,738 @@
+{
+  "updated_at": "2026-11-11T13:22:25.672819+08:00",
+  "source_video": "[本机资料路径]",
+  "source_video_sha256": "6abfbf8cd598001c322c5ea2169b3fb51c037d8562e78baec2483567e9ce3527",
+  "review_scope": {
+    "method": "Offline full-frame sampled contact sheets plus selected full frames and axis crop; no continuous playback",
+    "reviewed_seconds": [
+      600,
+      601,
+      602,
+      603,
+      604,
+      605,
+      606,
+      607,
+      608,
+      609,
+      610,
+      611,
+      612,
+      613,
+      614,
+      615,
+      616,
+      617,
+      618,
+      619,
+      620,
+      756,
+      756.2,
+      756.4,
+      756.6,
+      756.8,
+      757,
+      760,
+      761,
+      762,
+      763,
+      764,
+      765,
+      766,
+      767,
+      768,
+      769,
+      770,
+      771,
+      772,
+      773,
+      774,
+      775,
+      776,
+      777,
+      778,
+      779,
+      780,
+      781,
+      782,
+      783,
+      784,
+      785,
+      786,
+      787,
+      788,
+      789,
+      790,
+      791,
+      792,
+      793,
+      794,
+      795,
+      796,
+      797,
+      798,
+      799,
+      800,
+      801,
+      802,
+      803,
+      804,
+      805,
+      806,
+      807,
+      808,
+      809,
+      810,
+      811,
+      812,
+      813,
+      814,
+      815,
+      816,
+      817,
+      818,
+      819,
+      820,
+      821,
+      822,
+      823,
+      824,
+      825,
+      826,
+      827,
+      828,
+      829,
+      830,
+      831,
+      832,
+      833,
+      834,
+      835,
+      836,
+      837,
+      838,
+      839,
+      840,
+      842,
+      844,
+      846,
+      848,
+      850,
+      852,
+      854,
+      856,
+      858,
+      860,
+      862,
+      864,
+      866,
+      868,
+      870,
+      872,
+      874,
+      876,
+      878,
+      880,
+      882,
+      884,
+      886,
+      888,
+      890,
+      891,
+      892,
+      893,
+      894,
+      895,
+      896,
+      897,
+      898,
+      899,
+      900,
+      901,
+      902,
+      903,
+      904,
+      905,
+      906,
+      907,
+      908,
+      909,
+      910,
+      911,
+      912,
+      913,
+      914,
+      915,
+      916,
+      918,
+      920,
+      922,
+      924,
+      926,
+      928,
+      930,
+      932,
+      934,
+      936,
+      938,
+      940,
+      942,
+      944,
+      946,
+      948,
+      950,
+      952,
+      954,
+      956,
+      958,
+      960,
+      962,
+      964,
+      966,
+      968,
+      970,
+      972,
+      974,
+      976,
+      978,
+      980
+    ],
+    "contact_sheets": [
+      "dense_600_620_1_1.jpg",
+      "dense_600_620_1_2.jpg",
+      "dense_600_620_1_3.jpg",
+      "dense_600_620_1_4.jpg",
+      "dense_760_840_1_1.jpg",
+      "dense_760_840_1_2.jpg",
+      "dense_760_840_1_3.jpg",
+      "dense_760_840_1_4.jpg",
+      "dense_760_840_1_5.jpg",
+      "dense_760_840_1_6.jpg",
+      "dense_760_840_1_7.jpg",
+      "dense_760_840_1_8.jpg",
+      "dense_760_840_1_9.jpg",
+      "dense_760_840_1_10.jpg",
+      "dense_760_840_1_11.jpg",
+      "dense_760_840_1_12.jpg",
+      "dense_760_840_1_13.jpg",
+      "dense_760_840_1_14.jpg",
+      "dense_840_980_2_1.jpg",
+      "dense_840_980_2_2.jpg",
+      "dense_840_980_2_3.jpg",
+      "dense_840_980_2_4.jpg",
+      "dense_840_980_2_5.jpg",
+      "dense_840_980_2_6.jpg",
+      "dense_840_980_2_7.jpg",
+      "dense_840_980_2_8.jpg",
+      "dense_840_980_2_9.jpg",
+      "dense_840_980_2_10.jpg",
+      "dense_840_980_2_11.jpg",
+      "dense_840_980_2_12.jpg",
+      "dense_890_916_1_1.jpg",
+      "dense_890_916_1_2.jpg",
+      "dense_890_916_1_3.jpg",
+      "dense_890_916_1_4.jpg",
+      "dense_890_916_1_5.jpg",
+      "path_menu_756.jpg"
+    ],
+    "individual_full_frames": [
+      601,
+      611,
+      774,
+      775,
+      874,
+      893,
+      904,
+      914,
+      915,
+      978,
+      756.6
+    ],
+    "focused_intervals_seconds": [
+      [
+        600,
+        620,
+        1
+      ],
+      [
+        760,
+        840,
+        1
+      ],
+      [
+        840,
+        980,
+        2
+      ],
+      [
+        890,
+        916,
+        1
+      ],
+      [
+        756,
+        757,
+        0.2
+      ]
+    ],
+    "crop": "axis_600_618_crops.jpg: original1920x1080 frames, crop[1720,730,1920,930], resized2x; only supporting the lower Path Parameters"
+  },
+  "events": [
+    {
+      "seconds": [
+        600,
+        601,
+        602,
+        603,
+        604,
+        605,
+        606,
+        607,
+        608,
+        609,
+        610,
+        611,
+        618
+      ],
+      "operation": "Path Constraint Axis X and Flip",
+      "observed": "600s still shows AxisY.601s explicitly shows AxisX with Flip OFF.606–610s cursor obscures part of Flip during interaction;611s clearly shows Flip checked, retained618s. Constant Velocity and Loop remain ON; Allow Upside Down and Relative remain OFF.",
+      "limits": "Use601s for the first sampled X state and611s for unobscured Flip confirmation. Do not assert an exact click time inside the obscured interval. Teacher playback is active, but sampled frames are not continuous playback verification."
+    },
+    {
+      "seconds": [
+        756,
+        756.2,
+        756.4,
+        756.6,
+        756.8,
+        757
+      ],
+      "operation": "Bezier for the added connection",
+      "observed": "756.0–756.2s hover Corner.756.4–756.6s explicitly highlight Bezier;756.8–757s close the menu and show the resulting handles and rounded connection.",
+      "limits": "Refines the earlier unresolved menu observation. Exact selected knot IDs and handle vectors are not established."
+    },
+    {
+      "seconds": [
+        760,
+        761,
+        762,
+        763,
+        764,
+        765,
+        766,
+        767,
+        768,
+        769,
+        770,
+        771,
+        772,
+        773,
+        774,
+        775
+      ],
+      "operation": "Refine then remove one knot",
+      "observed": "760–773s refine handles and zoom.774s shows a selected knot with two handles in the added connection region.775s the knot is absent and the adjacent curve spans its former position; surrounding grid/view and other nodes remain comparable.",
+      "limits": "Removal is supported by before/after geometry, but its command/hotkey is not shown. The source final12knots are separately SOURCE_ASSISTED; an exact13-to12 video count is not claimed."
+    },
+    {
+      "seconds": [
+        776,
+        777,
+        778,
+        779,
+        780,
+        781,
+        782,
+        783,
+        784,
+        785,
+        786,
+        787,
+        788,
+        789,
+        790,
+        791,
+        792,
+        793,
+        794,
+        795,
+        796,
+        797,
+        798,
+        799,
+        800,
+        801,
+        802,
+        803,
+        804,
+        805,
+        806,
+        807,
+        808,
+        809,
+        810,
+        811,
+        812,
+        813,
+        814,
+        815,
+        816,
+        817,
+        818,
+        819,
+        820,
+        821,
+        822,
+        823,
+        824,
+        825,
+        826,
+        827,
+        828,
+        829,
+        830,
+        831,
+        832,
+        833,
+        834,
+        835,
+        836,
+        837,
+        838,
+        839,
+        840
+      ],
+      "operation": "Further path refinement",
+      "observed": "Node/handle adjustments alternate with orbit and zoom inspections.839s exits Vertex level;840s shows the blade and refined closed path at object level.",
+      "limits": "No exact world coordinates or tangent vectors reconstructed; changes of view are not vertex motion."
+    },
+    {
+      "seconds": [
+        840,
+        842,
+        844,
+        846,
+        848,
+        850,
+        852,
+        854,
+        856,
+        858,
+        860,
+        862,
+        864,
+        866,
+        868,
+        870,
+        872
+      ],
+      "operation": "Inspect motion then create helper",
+      "observed": "840–850s show the constrained blade at different times.852–868s inspect the path from different views.870s opens Create;872s switches to Helpers.",
+      "limits": "Observed timeline/view changes do not constitute continuous playback or exhaustive motion verification."
+    },
+    {
+      "seconds": [
+        874,
+        876,
+        878,
+        880,
+        882,
+        884,
+        886,
+        888
+      ],
+      "operation": "Create Point001",
+      "observed": "By874s Point001 exists, away from the blade, at Frame9. Point parameters show Size20.0cm and Cross ON; Center Marker, Axis Tripod, Box, Constant Screen Size and Draw On Top OFF.878s returns to move mode;882s selects Kneif.",
+      "limits": "Initial free placement is not the final helper transform. Final parent-local transform in existing checkpoint10 remains SOURCE_ASSISTED."
+    },
+    {
+      "seconds": [
+        890,
+        891,
+        892,
+        893,
+        894,
+        895,
+        896,
+        897,
+        898,
+        899,
+        900,
+        901,
+        902,
+        903,
+        904,
+        905,
+        906
+      ],
+      "operation": "Vertex snapping and helper placement",
+      "observed": "Grid and Snap Settings is opened.893s clearly shows Vertex checked and other displayed snap targets unchecked;3D Snaps Toggle is ON.895s selects Point001,896–898s move it toward the blade tip region with snap feedback,899–905s inspect closely.904s status explicitly reports Vertex snapping on Kneif.906s the helper remains at the tip region after the move gizmo disappears.",
+      "limits": "Do not equate status-bar snap candidate coordinates with the accepted helper transform. Exact target vertex identity, accepted coordinates and full snap Options tab are not established."
+    },
+    {
+      "seconds": [
+        907,
+        908,
+        909,
+        910,
+        911,
+        912,
+        913,
+        914,
+        915,
+        916,
+        918,
+        920,
+        922
+      ],
+      "operation": "Select and Link Point001 to Kneif",
+      "observed": "Select and Link is active with Point001 selected.913–914s show the dotted link drag toward the highlighted blade.915s blade target flashes cyan.916s Scene Explorer collapses the helper under the blade branch;918–922s timeline changes show the helper moving with the blade.",
+      "limits": "The drag and following behavior support the parent link. Exact local matrix comes from separate SOURCE_ASSISTED readback, not this video sequence."
+    },
+    {
+      "seconds": [
+        924,
+        926,
+        928,
+        930,
+        932,
+        934,
+        936,
+        938,
+        940,
+        942,
+        944,
+        946,
+        948,
+        950,
+        952,
+        954,
+        956,
+        958,
+        960,
+        962,
+        964,
+        966,
+        968,
+        970,
+        972,
+        974,
+        976,
+        978,
+        980
+      ],
+      "operation": "Inspect helper motion and open Motion Paths",
+      "observed": "Rotation gizmos, view changes and timeline inspections follow.974s shows Hierarchy,976s Motion,978s Motion Paths with the helper trajectory displayed.",
+      "limits": "Do not infer rotation edits merely from a visible gizmo. Exact conversion settings and later Convert To belong to the separately reviewed1050s stage."
+    }
+  ],
+  "source_assisted_comparison": {
+    "report": "/classroom/course-assets/course62-loft/Sward2_Detailed_Source_Readback.json",
+    "source_sha256": "8891db13d6b2bd21ec83705c670b628a86b889173f5c1af45fc8c5b66b804d94",
+    "classification": "Final12-knot spline and exact helper local transform remain SOURCE_ASSISTED; video confirms a knot removal, X/Flip settings and helper snapping/linking chronology without enumerating all final coordinates."
+  },
+  "evidence_files": [
+    {
+      "file": "dense_600_620_1_1.jpg",
+      "sha256": "905a6d4a293b4d1ccabaadaaf02dbcc8a2d410dc591558e3bc663115c6fc6115"
+    },
+    {
+      "file": "dense_600_620_1_2.jpg",
+      "sha256": "af07de8769b0f673989a674e7b0d9fa864c39962a88c50c4dd508c98892c2b55"
+    },
+    {
+      "file": "dense_600_620_1_3.jpg",
+      "sha256": "e38669e85acb82ae4e7fdddfbc56367bedd4c00c89c4fd7a858e60bc669e23ae"
+    },
+    {
+      "file": "dense_600_620_1_4.jpg",
+      "sha256": "bddd3f8816ae37ebbddfbde96b756e2df452fc52b131a669754dfe8658f1b7f9"
+    },
+    {
+      "file": "dense_760_840_1_1.jpg",
+      "sha256": "70ae688791295b999bcd953457fe0bfac2f10db69e72fb5887c90b29de977850"
+    },
+    {
+      "file": "dense_760_840_1_2.jpg",
+      "sha256": "e55ac85434123a1a82e923c957337e68941a0105d0d18ef4d95655b7ac90514c"
+    },
+    {
+      "file": "dense_760_840_1_3.jpg",
+      "sha256": "f9adf1a30fab8f421ae10b77720fbc60662415d21ff14646cc38f926291263de"
+    },
+    {
+      "file": "dense_760_840_1_4.jpg",
+      "sha256": "e695926f14813a317db9eb28ada127decb32329eb70907bcd82720e060d24693"
+    },
+    {
+      "file": "dense_760_840_1_5.jpg",
+      "sha256": "3fca7acb559475e73567a85820bbd9fb44c03b01229a559b851b9e5adea91047"
+    },
+    {
+      "file": "dense_760_840_1_6.jpg",
+      "sha256": "46999e5677364aaf15b9cdd1e975bee29651cbc5f29fb257507f6a849dff17eb"
+    },
+    {
+      "file": "dense_760_840_1_7.jpg",
+      "sha256": "e2965b6de047df2695dcb96d82cdd1ab66d43369e250676e4d5a4a4ebbd17e92"
+    },
+    {
+      "file": "dense_760_840_1_8.jpg",
+      "sha256": "7d3e9b79b398ae244c60500157162d4da01e72696bbcd012b05b3c262e054d51"
+    },
+    {
+      "file": "dense_760_840_1_9.jpg",
+      "sha256": "2d60f40291d9b7ce2542ec14b30a54e5e3d64796a0631a42fb7e5454de164188"
+    },
+    {
+      "file": "dense_760_840_1_10.jpg",
+      "sha256": "e2fb01c4fd2e6ce3615e51d58d43bd19d5a1c73d4c0aab3023b232a87331c659"
+    },
+    {
+      "file": "dense_760_840_1_11.jpg",
+      "sha256": "4cbcc918583af59c62c10a91669636ef43f46c1a247aba65e7a85e30288e9e62"
+    },
+    {
+      "file": "dense_760_840_1_12.jpg",
+      "sha256": "572c628a19a7e632f7195a4011f13477fee58e251ba6814e796733a8f7d1f5a5"
+    },
+    {
+      "file": "dense_760_840_1_13.jpg",
+      "sha256": "1eb470db3a42d9168dcdc73ac9ba8a7ec0610fa5f337dd4a34e7e8376b99f027"
+    },
+    {
+      "file": "dense_760_840_1_14.jpg",
+      "sha256": "1c01e78ffbcaf4d14f5c1f5ac60e9ab9c1ebe5960dfd87a60ca1ab6c4b5600d0"
+    },
+    {
+      "file": "dense_840_980_2_1.jpg",
+      "sha256": "71f3dffba03ceb5b0dd9bcf9155206f97ce99c1e3bcc1fba3cd640bc280bffc4"
+    },
+    {
+      "file": "dense_840_980_2_2.jpg",
+      "sha256": "78faa4cbb9bc382b8be95e3af40a0b55988629068061c5aaff61d55aceb246cf"
+    },
+    {
+      "file": "dense_840_980_2_3.jpg",
+      "sha256": "a653c4573592716ff42c755578de0e5f534e544bd0023310f09577a9d1295fd4"
+    },
+    {
+      "file": "dense_840_980_2_4.jpg",
+      "sha256": "35a6378cb8900b1c5a0ab057ff0cda11f62cff67c61c9a1281c91924770cae5d"
+    },
+    {
+      "file": "dense_840_980_2_5.jpg",
+      "sha256": "f1dc3786f1ea28c71216fed4dd70cba6b4f12801a1c9887c015b0361789f12e9"
+    },
+    {
+      "file": "dense_840_980_2_6.jpg",
+      "sha256": "fbbc1122f3c7f92947f5b921b1e0f66d8d597c01e2ad421fdca55f79659b813e"
+    },
+    {
+      "file": "dense_840_980_2_7.jpg",
+      "sha256": "c144c538ffc987d5f71f6ddd10548e0f0e7d4d09ed855100f3a9824ed55696c7"
+    },
+    {
+      "file": "dense_840_980_2_8.jpg",
+      "sha256": "492a35496aa8525899f0ae14aa635c814f6da40d0ab3d049afabcc95373d5332"
+    },
+    {
+      "file": "dense_840_980_2_9.jpg",
+      "sha256": "a211ef5ac07827d06881ae9577460ef974676df1f900040bf66c33b5fac5257d"
+    },
+    {
+      "file": "dense_840_980_2_10.jpg",
+      "sha256": "f58d6049c75013ce84515050f2d6963921692f5b5769e0a26ab9a5e273b370ca"
+    },
+    {
+      "file": "dense_840_980_2_11.jpg",
+      "sha256": "65ae89514dea507653072212c5990af13569ddb1cdbeb98c209d1eb384dada76"
+    },
+    {
+      "file": "dense_840_980_2_12.jpg",
+      "sha256": "05987666645cdeabfc596f81567231e0d021c64a5b63a8a29f254badaf74d44f"
+    },
+    {
+      "file": "dense_890_916_1_1.jpg",
+      "sha256": "8848774318adf6007d0203df9e0035ad0a8b24c0973de2dc6d0db28573ffa9fc"
+    },
+    {
+      "file": "dense_890_916_1_2.jpg",
+      "sha256": "deb8d42ce645b89c00982b0e7af175f3b15f90999d92fb0b610cb496329a83c0"
+    },
+    {
+      "file": "dense_890_916_1_3.jpg",
+      "sha256": "55edc3eaa67ee989e3f815c4ab006080758b11789a0d83e0c6b18e5d1cbe1ee6"
+    },
+    {
+      "file": "dense_890_916_1_4.jpg",
+      "sha256": "e4dce5f8be7a9b6473f6da531fb4bc60646ee9169889151bf0ddc0a93d47bc86"
+    },
+    {
+      "file": "dense_890_916_1_5.jpg",
+      "sha256": "5288a42cd79d415ff8bf78b304b8e936796eaea360fe4b826dd8fd0ca0cea290"
+    },
+    {
+      "file": "path_menu_756.jpg",
+      "sha256": "0f6232b11755e295325ae668b17c8979638befe7c2d85a0c7f6f7acb843a8694"
+    },
+    {
+      "file": "axis_600_618_crops.jpg",
+      "sha256": "ccf9723d27e315c3acafb4e094c048056c19ea177c487744026e921ff2349cd4"
+    },
+    {
+      "file": "0756.60.jpg",
+      "sha256": "04ceaabb6c197e9a187a5a5a6306d80c1fa3f4769f5bb3691faf5b62e31e2695"
+    },
+    {
+      "file": "0601_00.jpg",
+      "sha256": "a14bc1bf3fcbef011a4895d01c536196b4bfe44cd049e0f14b702258c86a8348"
+    },
+    {
+      "file": "0611_00.jpg",
+      "sha256": "b1ac88b42e3051603aec5a72640b16dcbfe1bc3f971b920b19ab06900e10906e"
+    },
+    {
+      "file": "0774_00.jpg",
+      "sha256": "3182e62a99ccb977b587105438afe9c3c4a4372e69898d52ffd045c85800b067"
+    },
+    {
+      "file": "0775_00.jpg",
+      "sha256": "ada2f118345d3a100b438a1064927a40edaae798e070282cc555124c09c1c100"
+    },
+    {
+      "file": "0874_00.jpg",
+      "sha256": "36e220fecfd4cbe615a4ce04ad9ade091e29898fe8c9adce87d84890ea632047"
+    },
+    {
+      "file": "0893_00.jpg",
+      "sha256": "5db964eb849b767d7e4c7a4f542e5fa96f4b14d4f2c628043e6f18bcb49bbe24"
+    },
+    {
+      "file": "0904_00.jpg",
+      "sha256": "dba2911ee748275e426e59130fcb22d88180821be7cf18d54384bb7c4d4ebf84"
+    },
+    {
+      "file": "0914_00.jpg",
+      "sha256": "97da22583a0d7063aa710122f6ff943083baa35dbf9e6028b35b237ffd19f1dd"
+    },
+    {
+      "file": "0915_00.jpg",
+      "sha256": "dd839f79542e0cefb1a07c42b65ccec5f370b17df91e0b4609ce647f730e70d0"
+    },
+    {
+      "file": "0978_00.jpg",
+      "sha256": "7304fc20a58406a4f4c49a1ba683934e7fb307abfe0a3f514a2b9f90c18b656f"
+    }
+  ],
+  "MAX_app_input_performed": false,
+  "new_MAX_files": 0,
+  "checkpoint_status": "01–18 unchanged;03–10 retain SOURCE_ASSISTED",
+  "remaining": [
+    "Exact knot count at each video stage and removal command",
+    "Accepted vertex positions and tangent vectors",
+    "Exact helper snap target vertex and parent-local transform from teacher editing",
+    "Scale/Twist/material/animation implementation, final effect, continuous playback and full rubric acceptance"
+  ],
+  "full_assignment_acceptance": "0/7"
+}

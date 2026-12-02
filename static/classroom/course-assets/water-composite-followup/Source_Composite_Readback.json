@@ -1,0 +1,64 @@
+{
+  "checked_at": "2026-11-11T15:14:33.157610+08:00",
+  "classification": "SOURCE_ASSISTED / historical native readback excerpt",
+  "source_identity": "Test4.max",
+  "source_sha256": "c71a18aa39ab69d59e921c63bf946515dd78bbe698eb6ef7f310c84c51089987",
+  "historical_readback_sha256": "bb0e1cfdcc729a7d413cad77cd28ba8789699b874b997b19bc4c961f019e66a0",
+  "maps": [
+    {
+      "name": "贴图 #44",
+      "class": "CompositeTexturemap",
+      "properties": {
+        "mapEnabled": "#(true, true)",
+        "maskEnabled": "#(true, true)",
+        "blendMode": "#(0, 9)",
+        "layername": "#(\"\", \"\")",
+        "dlgOpened": "#(true, true)",
+        "opacity": "#(100.0, 10.0)",
+        "mapList": "#(贴图 #43:Gradient Ramp, 贴图 #30:Gradient Ramp)",
+        "Mask": "#(undefined, undefined)"
+      },
+      "children": [
+        {
+          "slot": 1,
+          "handle": 4025,
+          "name": "贴图 #43"
+        },
+        {
+          "slot": 3,
+          "handle": 5274,
+          "name": "贴图 #30"
+        }
+      ]
+    },
+    {
+      "name": "贴图 #42",
+      "class": "CompositeTexturemap",
+      "properties": {
+        "mapEnabled": "#(true, true)",
+        "maskEnabled": "#(true, true)",
+        "blendMode": "#(0, 11)",
+        "layername": "#(\"\", \"\")",
+        "dlgOpened": "#(true, true)",
+        "opacity": "#(100.0, 5.0)",
+        "mapList": "#(贴图 #38:Composite, 贴图 #41:Gradient Ramp)",
+        "Mask": "#(undefined, undefined)"
+      },
+      "children": [
+        {
+          "slot": 1,
+          "handle": 3346,
+          "name": "贴图 #38"
+        },
+        {
+          "slot": 3,
+          "handle": 3958,
+          "name": "贴图 #41"
+        }
+      ]
+    }
+  ],
+  "scope": "Names, classes, properties and children copied unchanged. Source hash rechecked; no live MAX inspection. Numeric blend enums preserved as raw data; source UI mode names are recorded separately.",
+  "MAX_app_input_performed": false,
+  "accepted": false
+}

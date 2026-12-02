@@ -1,0 +1,116 @@
+{
+  "file": "[本机资料路径]",
+  "sha256": "6c0a1931b4de5f9bc9ab442f06997a83db60e618df332e9da7cde054ed26035d",
+  "data": {
+    "material_class": "ai_standard_surface",
+    "base": 0.0,
+    "specular": 0.0,
+    "emission": 1.0,
+    "gradient_class": "Gradient_Ramp",
+    "gradient_type": 4,
+    "flags": [
+      {
+        "index": 1,
+        "name": "Flag__1",
+        "color": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "position": 0
+      },
+      {
+        "index": 2,
+        "name": "Flag__2",
+        "color": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "position": 100
+      },
+      {
+        "index": 3,
+        "name": "Flag__3",
+        "color": [
+          127.5,
+          127.5,
+          127.5
+        ],
+        "position": 54.000003814697266
+      },
+      {
+        "index": 4,
+        "name": "Flag__4",
+        "color": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "position": 27.000001907348633
+      },
+      {
+        "index": 5,
+        "name": "Flag__5",
+        "color": [
+          255.0,
+          255.0,
+          255.0
+        ],
+        "position": 60.000003814697266
+      },
+      {
+        "index": 6,
+        "name": "Flag__6",
+        "color": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "position": 61.0
+      }
+    ],
+    "coordinates": {
+      "W_Angle": "90.0",
+      "U_Offset": "0.0",
+      "V_Offset": "0.0",
+      "U_Tiling": "1.0",
+      "V_Tiling": "1.0",
+      "U_Tile": "False",
+      "V_Tile": "False",
+      "U_Mirror": "False",
+      "V_Mirror": "False",
+      "mapChannel": "1",
+      "blur": "1.0",
+      "Blur_Offset": "0.0"
+    }
+  },
+  "notes": {
+    "teacher_seconds": [
+      1566,
+      1574,
+      1588,
+      1592
+    ],
+    "classification": "VIDEO_VISIBLE displayed rounded final positions and checkbox states; underlying hidden decimals not inferred from source MAX",
+    "positions": [
+      0,
+      27,
+      54,
+      60,
+      61,
+      100
+    ],
+    "W_Angle": 90,
+    "Gradient_Type": "Linear",
+    "Interpolation": "Linear native default visually verified",
+    "material": "Base0,Specular0,Emission1; teacher videos1165–1185",
+    "inherited_limits": "SOURCE_ASSISTED sword motion; INFERRED UV coordinates"
+  },
+  "animation_pending": true,
+  "final_assignment_pass": false,
+  "save_reopen_equal": true,
+  "UV_equal_to_verified_stage12": true,
+  "known_UV_direction_issue": "2026-11-11更正：后续动画渲染发现原UV长向V朝向推断相反。19阶段采用V＝1−V修正，保留U、面索引、几何与动画。此前保存重开与拓扑检查证明数据一致，不证明亮带与剑运动方向一致。11–18保留为历史检查点，请从19继续。",
+  "superseded_for_direction_by": "19_VOffset_UVDirectionCorrected_INFERRED.max"
+}

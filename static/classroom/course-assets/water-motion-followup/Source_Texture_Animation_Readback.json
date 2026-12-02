@@ -1,0 +1,134 @@
+{
+  "checked_at": "2026-11-11T14:48:16.167519+08:00",
+  "classification": "SOURCE_ASSISTED / historical native readback excerpt",
+  "source_identity": "Test4.max",
+  "source_sha256": "c71a18aa39ab69d59e921c63bf946515dd78bbe698eb6ef7f310c84c51089987",
+  "source_rehashed_this_review": true,
+  "historical_readback_identity": "Test4_Source / Deep_Readback",
+  "historical_readback_sha256": "bb0e1cfdcc729a7d413cad77cd28ba8789699b874b997b19bc4c961f019e66a0",
+  "extraction": "Only names, classes, animation tracks and Coordinates copied unchanged for Cellular36/37. No live MAX readback this turn.",
+  "maps": [
+    {
+      "name": "贴图 #36",
+      "class": "Cellular",
+      "animation": [
+        {
+          "path": "贴图 #36/Coordinates/offset",
+          "controller": "bezier_point3",
+          "keys": [
+            {
+              "time": "0f",
+              "properties": {
+                "time": "0f",
+                "selected": "False",
+                "value": "[0,0,0]",
+                "inTangent": "[0,0,9]",
+                "outTangent": "[0,0,0.0005625]",
+                "inTangentLength": "[-1,-1,-1]",
+                "outTangentLength": "[-1,-1,-1]",
+                "inTangentType": "linear",
+                "outTangentType": "linear",
+                "x_locked": "True",
+                "y_locked": "True",
+                "z_locked": "True",
+                "constantVelocity": "False",
+                "freeHandle": "False"
+              }
+            },
+            {
+              "time": "100f",
+              "properties": {
+                "time": "100f",
+                "selected": "False",
+                "value": "[0,0,0.3]",
+                "inTangent": "[0,0,-0.0005625]",
+                "outTangent": "[0,0,-9]",
+                "inTangentLength": "[-1,-1,-1]",
+                "outTangentLength": "[-1,-1,-1]",
+                "inTangentType": "linear",
+                "outTangentType": "linear",
+                "x_locked": "True",
+                "y_locked": "True",
+                "z_locked": "True",
+                "constantVelocity": "False",
+                "freeHandle": "False"
+              }
+            }
+          ]
+        }
+      ],
+      "Coordinates": {
+        "blur": "1.0",
+        "offset": "[0,0,0]",
+        "angle": "[0,0,0]",
+        "coordType": "2",
+        "mapChannel": "1",
+        "Blur_Offset": "0.0",
+        "Tiling": "[1,1,1]"
+      }
+    },
+    {
+      "name": "贴图 #37",
+      "class": "Cellular",
+      "animation": [
+        {
+          "path": "贴图 #37/Coordinates/offset",
+          "controller": "bezier_point3",
+          "keys": [
+            {
+              "time": "0f",
+              "properties": {
+                "time": "0f",
+                "selected": "False",
+                "value": "[0.5,0.5,0.2]",
+                "inTangent": "[0,0,9]",
+                "outTangent": "[0,0,0.0005625]",
+                "inTangentLength": "[-1,-1,-1]",
+                "outTangentLength": "[-1,-1,-1]",
+                "inTangentType": "linear",
+                "outTangentType": "linear",
+                "x_locked": "True",
+                "y_locked": "True",
+                "z_locked": "True",
+                "constantVelocity": "False",
+                "freeHandle": "False"
+              }
+            },
+            {
+              "time": "100f",
+              "properties": {
+                "time": "100f",
+                "selected": "False",
+                "value": "[0.5,0.5,0.5]",
+                "inTangent": "[0,0,-0.0005625]",
+                "outTangent": "[0,0,-9]",
+                "inTangentLength": "[-1,-1,-1]",
+                "outTangentLength": "[-1,-1,-1]",
+                "inTangentType": "linear",
+                "outTangentType": "linear",
+                "x_locked": "True",
+                "y_locked": "True",
+                "z_locked": "True",
+                "constantVelocity": "False",
+                "freeHandle": "False"
+              }
+            }
+          ]
+        }
+      ],
+      "Coordinates": {
+        "blur": "1.0",
+        "offset": "[0.5,0.5,0.2]",
+        "angle": "[0,0,90]",
+        "coordType": "2",
+        "mapChannel": "1",
+        "Blur_Offset": "0.0",
+        "Tiling": "[1,1,1]"
+      }
+    }
+  ],
+  "rubric_cell": "E8",
+  "scope": "Direct texture-coordinate animation evidence in the source scene. Does not prove current Rain04 bindings, all texture animation, final visuals, or rubric acceptance.",
+  "MAX_app_input_performed": false,
+  "accepted": false
+}

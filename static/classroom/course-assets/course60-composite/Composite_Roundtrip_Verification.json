@@ -1,0 +1,42 @@
+{
+  "stages": [
+    {
+      "file": "/classroom/course-assets/course60-composite/21_Composite_OpacityGradient.max",
+      "material_keys_UV_roundtrip": true,
+      "sha256": "102cbc2baf86e73d87cc80895e51aa2238157dd5a99101882d474e45ac796ebc"
+    },
+    {
+      "file": "/classroom/course-assets/course60-composite/22_Composite_FractalNoise.max",
+      "material_keys_UV_roundtrip": true,
+      "sha256": "ce7db196d8e26dcbda34f94f8496a9902a4e46f9ee15ed1e6960964f0ccd818b"
+    },
+    {
+      "file": "/classroom/course-assets/course60-composite/23_Composite_BlackBase_Linear.max",
+      "material_keys_UV_roundtrip": true,
+      "sha256": "6d1e58cf73c40d545fecd4656785f0a59f5db1ea64886072573d63257ec3e74c"
+    },
+    {
+      "file": "/classroom/course-assets/course60-composite/24_Composite_EaseIn.max",
+      "material_keys_UV_roundtrip": true,
+      "sha256": "49d5586977e9ed561ac5e9d9ba9bd17d5446a3144407d309d1bc10b69d27fddb"
+    },
+    {
+      "file": "/classroom/course-assets/course60-composite/25_Composite_Golden.max",
+      "material_keys_UV_roundtrip": true,
+      "sha256": "8ddd63510c14215ab28dae5a732636dacbba7e3b94fe56da94b1214792936fed"
+    }
+  ],
+  "all_material_keys_UV_pass": true,
+  "gradient_interpolation": "Not exposed in ordinary material readback. Stage24 and25 Ease In independently visually confirmed after reopening.",
+  "UI_evidence": [
+    "native_EaseIn_before_save.png",
+    "native25_EaseIn_reopened.png",
+    "native25_graph.png",
+    "native25_Composite_upper.png",
+    "native25_Composite_bottom.png",
+    "native25_Noise_coords.png",
+    "native25_Noise_values.png",
+    "native24_EaseIn_reopened.png"
+  ],
+  "final_assignment_pass": false
+}

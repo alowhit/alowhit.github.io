@@ -1,0 +1,418 @@
+{
+  "checked_at": "2026-11-11T14:37:23.466357+08:00",
+  "source": {
+    "course": "course04",
+    "name": "11月5日教学1.mp4",
+    "sha256": "0448d3a0ea40ef581ca453ca29ccbe8741215ea24b8e6ef93ad1e01e8e6ce767",
+    "duration_seconds": 1454.1
+  },
+  "method": "Offline sampled source panels and selected full frames. The 0.1-second detail interval is sampled, not exhaustive or continuous playback. Sample timestamps deduplicated numerically.",
+  "survey_groups": {
+    "flag29": [
+      184,
+      185,
+      186,
+      187,
+      188,
+      189,
+      190,
+      191,
+      192,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199,
+      200,
+      201,
+      202,
+      203,
+      204,
+      205,
+      206,
+      207,
+      208
+    ],
+    "waves9": [
+      480,
+      492,
+      504,
+      516,
+      528,
+      540,
+      552,
+      564,
+      576,
+      588,
+      600,
+      612,
+      624,
+      636,
+      648,
+      660,
+      672,
+      684,
+      696,
+      708,
+      720,
+      732,
+      744,
+      756,
+      768,
+      780,
+      792,
+      804,
+      816,
+      828,
+      840
+    ],
+    "wave_seed": [
+      518,
+      519,
+      520,
+      521,
+      522,
+      523,
+      524,
+      525,
+      526,
+      527,
+      528,
+      529,
+      530,
+      531,
+      532,
+      533,
+      534,
+      535,
+      536,
+      537,
+      538,
+      539,
+      540
+    ],
+    "flag29_fine": [
+      215.1,
+      215.2,
+      215.3,
+      215.4,
+      215.5,
+      215.6,
+      215.7,
+      215.8,
+      215.9,
+      216.0,
+      216.1,
+      216.2,
+      216.3,
+      216.4,
+      216.5,
+      216.6,
+      216.7,
+      216.8,
+      216.9
+    ]
+  },
+  "unique_survey_timestamps": 96,
+  "key_full_frames": 13,
+  "observations": [
+    {
+      "seconds": 184,
+      "node": "Gradient Ramp #6",
+      "visible_values": {
+        "Selected Position": 28,
+        "RGB": [
+          0,
+          0,
+          0
+        ],
+        "Gradient Type": "Radial",
+        "Interpolation": "Linear"
+      },
+      "explanation": "这次选中的是黑28；历史工程的黑29尚无直接对应读数。不能为了匹配工程而把28写成29，也不能仅凭早期28证明片尾一直如此。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course04_0184.png",
+      "sha256": "b665dbb6c9a7e9a101e0d9651ed969d047012c8a2479e22438541f6f5bf261e7"
+    },
+    {
+      "seconds": 216.0,
+      "node": "Gradient Ramp #6",
+      "visible_values": {
+        "Selected Position": 3,
+        "RGB": [
+          0,
+          0,
+          0
+        ]
+      },
+      "explanation": "短暂拖动阶段确为黑3；不是黑29或黑30的可靠读数。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course04_216.0.png",
+      "sha256": "cd8bcab1a32587b3cdbf5ff38129ab090b223dc0a5b9f5eadd68908d03cc11e0"
+    },
+    {
+      "seconds": 216.4,
+      "node": "Gradient Ramp #6",
+      "visible_values": {
+        "Selected Position": 22,
+        "RGB": [
+          0,
+          0,
+          0
+        ]
+      },
+      "explanation": "相邻抽帧显示拖动继续经过22；不把拖动经过的值当作稳定目标。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course04_216.4.png",
+      "sha256": "a45868d4e23eda5e6eca437daaeba5ecd92a7fe3b1a7feab24d29c4284a3b89d"
+    },
+    {
+      "seconds": 216.7,
+      "node": "Gradient Ramp #6",
+      "visible_values": {
+        "Selected Position": 49,
+        "RGB": [
+          0,
+          0,
+          0
+        ]
+      },
+      "explanation": "随后到49；先前已记录下一阶段变到41。本段仍未直接证明黑29。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course04_216.7.png",
+      "sha256": "19e77a343a7763eac9670c48826242b4e356a2cfa92acee1da659f0d6431f187"
+    },
+    {
+      "seconds": 480,
+      "node": "Waves #9",
+      "visible_values": {
+        "Source": "Object XYZ",
+        "Wave Sets": 3,
+        "Amplitude": 1,
+        "Phase": 0,
+        "Distribution": "3D",
+        "Color 1": "White",
+        "Color 2": "Black",
+        "Wave Radius": 2540,
+        "Wave Length Max": 127,
+        "Wave Length Min": 127,
+        "Random Seed": 30159
+      },
+      "explanation": "原片显示的参数调整阶段；不是动画关键帧。529秒完整帧确认该节点进入Composite #8 Layer 3。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course04_0480.png",
+      "sha256": "a675ed2a8ac6e227e1a9120b6399c19101de7714cd64563873f20287f3e6d353"
+    },
+    {
+      "seconds": 504,
+      "node": "Waves #9",
+      "visible_values": {
+        "Source": "Object XYZ",
+        "Wave Sets": 3,
+        "Amplitude": 1,
+        "Phase": 0,
+        "Distribution": "3D",
+        "Color 1": "White",
+        "Color 2": "Black",
+        "Wave Radius": 2540,
+        "Wave Length Max": 30,
+        "Wave Length Min": 60,
+        "Random Seed": 30159
+      },
+      "explanation": "原片显示的参数调整阶段；不是动画关键帧。529秒完整帧确认该节点进入Composite #8 Layer 3。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course04_0504.png",
+      "sha256": "7489e4f03ae6b3deab7acee1d29cba12efc6b267c47b11ea5f17ba9a73e879f1"
+    },
+    {
+      "seconds": 516,
+      "node": "Waves #9",
+      "visible_values": {
+        "Source": "Object XYZ",
+        "Wave Sets": 3,
+        "Amplitude": 1,
+        "Phase": 0,
+        "Distribution": "3D",
+        "Color 1": "White",
+        "Color 2": "Black",
+        "Wave Radius": 3,
+        "Wave Length Max": 30,
+        "Wave Length Min": 60,
+        "Random Seed": 30159
+      },
+      "explanation": "原片显示的参数调整阶段；不是动画关键帧。529秒完整帧确认该节点进入Composite #8 Layer 3。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course04_0516.png",
+      "sha256": "b91ebc3f0c0e514e83f5b31e413f107b4c904773075fbc0a3a0e81b3be94ae28"
+    },
+    {
+      "seconds": 520,
+      "node": "Waves #9",
+      "visible_values": {
+        "Source": "Object XYZ",
+        "Wave Sets": 3,
+        "Amplitude": 1,
+        "Phase": 0,
+        "Distribution": "3D",
+        "Color 1": "White",
+        "Color 2": "Black",
+        "Wave Radius": 2,
+        "Wave Length Max": 30,
+        "Wave Length Min": 60,
+        "Random Seed": 30159
+      },
+      "explanation": "原片显示的参数调整阶段；不是动画关键帧。529秒完整帧确认该节点进入Composite #8 Layer 3。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course04_0520.png",
+      "sha256": "5ad24a28ce941fd5e594ed480375430c5fb344531028ea1217f1ffbee8b8b6cb"
+    },
+    {
+      "seconds": 523,
+      "node": "Waves #9",
+      "visible_values": {
+        "Source": "Object XYZ",
+        "Wave Sets": 3,
+        "Amplitude": 1,
+        "Phase": 0,
+        "Distribution": "3D",
+        "Color 1": "White",
+        "Color 2": "Black",
+        "Wave Radius": 2,
+        "Wave Length Max": 30,
+        "Wave Length Min": 60,
+        "Random Seed": 30160
+      },
+      "explanation": "原片显示的参数调整阶段；不是动画关键帧。529秒完整帧确认该节点进入Composite #8 Layer 3。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course04_0523.png",
+      "sha256": "b0ec80aaecf888653a40ccc1a4315edefff88e17a5760b22c667514e9aadca12"
+    },
+    {
+      "seconds": 524,
+      "node": "Waves #9",
+      "visible_values": {
+        "Source": "Object XYZ",
+        "Wave Sets": 3,
+        "Amplitude": 1,
+        "Phase": 0,
+        "Distribution": "3D",
+        "Color 1": "White",
+        "Color 2": "Black",
+        "Wave Radius": 2,
+        "Wave Length Max": 30,
+        "Wave Length Min": 60,
+        "Random Seed": 30161
+      },
+      "explanation": "原片显示的参数调整阶段；不是动画关键帧。529秒完整帧确认该节点进入Composite #8 Layer 3。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course04_0524.png",
+      "sha256": "3d6ed3cd33d97fc070d20bd0f0869be292644f1e6602a158099cb84c32fec0bf"
+    },
+    {
+      "seconds": 529,
+      "node": "Waves #9",
+      "visible_values": {
+        "Source": "Object XYZ",
+        "Wave Sets": 3,
+        "Amplitude": 1,
+        "Phase": 0,
+        "Distribution": "3D",
+        "Color 1": "White",
+        "Color 2": "Black",
+        "Wave Radius": 2,
+        "Wave Length Max": 30,
+        "Wave Length Min": 60,
+        "Random Seed": 30161
+      },
+      "explanation": "原片显示的参数调整阶段；不是动画关键帧。529秒完整帧确认该节点进入Composite #8 Layer 3。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course04_0529.png",
+      "sha256": "9f52fa116b4731aeddac54716f2445337a385406817daa52f648b05758600229"
+    },
+    {
+      "seconds": 530,
+      "node": "Composite #8",
+      "visible_values": {
+        "Layer 1": "Normal / 100",
+        "Layer 2": "Multiply / 100",
+        "Layer 3": "Normal / 100"
+      },
+      "explanation": "Waves #9的Seed修改后，第三层从Normal改为Multiply；后续540秒的已知记录与之相符。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course04_0530.png",
+      "sha256": "a70a7b71c77667d92e5c52e5415059d79988f82cd8447bf6369603a77c7e1465"
+    },
+    {
+      "seconds": 533,
+      "node": "Composite #8",
+      "visible_values": {
+        "Layer 1": "Normal / 100",
+        "Layer 2": "Multiply / 100",
+        "Layer 3": "Multiply / 100"
+      },
+      "explanation": "Waves #9的Seed修改后，第三层从Normal改为Multiply；后续540秒的已知记录与之相符。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course04_0533.png",
+      "sha256": "685fba155b63c6c38bc7a99115afc2264cf3d3ea7fd26c4fc55ab39afda01f2d"
+    }
+  ],
+  "historical_record": {
+    "file": "/classroom/course-assets/rain-seed-followup/evidence/Course04_Native_Readback.json",
+    "sha256": "af7d847c93e8bea13b4975ce7f8b1231b379ed28bdb3b9215735ff0dffc8acf3"
+  },
+  "native_comparison": {
+    "Waves9_saved": {
+      "numWaveSets": "3",
+      "waveRadius": "2.0",
+      "waveLenMin": "60.0",
+      "waveLenMax": "30.0",
+      "Amplitude": "1.0",
+      "phase": "0.0",
+      "Distribution": "0",
+      "randomSeed": "30159",
+      "color1": "(color 255 255 255)",
+      "color2": "(color 0 0 0)",
+      "map1": "None",
+      "map2": "None",
+      "map1On": "True",
+      "map2On": "True",
+      "coords": "MtlBase:Placement"
+    },
+    "Waves9_later_source_seed": 30161,
+    "seed_timestamps": [
+      [
+        520,
+        30159
+      ],
+      [
+        523,
+        30160
+      ],
+      [
+        524,
+        30161
+      ],
+      [
+        529,
+        30161
+      ]
+    ],
+    "seed_conclusion": "Historical native seed matches an earlier source stage; subsequent seed edit not applied. Persistence through the end of the entire lesson remains unverified.",
+    "Gradient6_saved_black29": true,
+    "Gradient6_observed_black28_seconds": 184,
+    "flag_conclusion": "Stage-specific discrepancy candidate, not proof of the final complete ramp; no direct black29 readout found in reviewed samples."
+  },
+  "pending": [
+    "Apply Waves9 Seed30161 only after explicit MAX resume, keeping earlier-stage checkpoint history.",
+    "Verify final persistence and full Gradient6/14 flags; black29 remains unverified, with direct earlier black28 evidence.",
+    "Gradient16/17 and Composite12 still lack exposed numerical settings; do not repeat completed sampled search.",
+    "Source scene/camera/light/material/animation and all53lessons/7assignments remain incomplete."
+  ],
+  "MAX_app_input_performed": false,
+  "new_MAX_files": 0,
+  "continuous_playback_verified": false,
+  "published": false,
+  "full_assignment_acceptance": "0/7"
+}

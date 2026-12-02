@@ -1,0 +1,538 @@
+[
+  {
+    "node": "圆柱",
+    "parameter": "Radius / Height",
+    "value": "40 cm / 40 cm",
+    "source": "视频1 01:40",
+    "purpose": "决定原始圆柱半径和高度。",
+    "status": "视频读值"
+  },
+  {
+    "node": "圆柱",
+    "parameter": "Height Segments / Cap Segments / Sides",
+    "value": "1 / 1 / 18",
+    "source": "视频1 01:40",
+    "purpose": "侧壁18个四边形；转换 Editable Poly 后删除上下端盖。",
+    "status": "视频读值"
+  },
+  {
+    "node": "圆柱",
+    "parameter": "Generate Mapping Coords / Real-World",
+    "value": "开 / 关",
+    "source": "视频1 01:40",
+    "purpose": "保留圆柱自带UV，给显式贴图通道1使用。",
+    "status": "视频读值"
+  },
+  {
+    "node": "Luft",
+    "parameter": "材质类别",
+    "value": "Arnold → Surface → Standard Surface",
+    "source": "视频1 05:00",
+    "purpose": "Arnold的物理着色器；脚本类 ai_standard_surface。",
+    "status": "视频读值"
+  },
+  {
+    "node": "Luft",
+    "parameter": "Base",
+    "value": "0",
+    "source": "视频1 05:00 / 07:20",
+    "purpose": "关闭漫反射贡献。",
+    "status": "视频读值"
+  },
+  {
+    "node": "Luft",
+    "parameter": "Specular",
+    "value": "0",
+    "source": "视频1 05:00 / 07:20",
+    "purpose": "关闭镜面反射贡献。",
+    "status": "视频读值"
+  },
+  {
+    "node": "Luft",
+    "parameter": "Emission",
+    "value": "1",
+    "source": "视频1 05:00 / 07:20",
+    "purpose": "使用贴图颜色发光，强度保持1。",
+    "status": "视频读值"
+  },
+  {
+    "node": "#1 主形状 Cellular",
+    "parameter": "Coordinates",
+    "value": "Explicit Map Channel；Channel 1",
+    "source": "视频2 05:40 / 07:40",
+    "purpose": "使用模型UV，避免把0.1/0.2当世界空间厘米。",
+    "status": "视频读值"
+  },
+  {
+    "node": "#1 主形状 Cellular",
+    "parameter": "Tiling U / V / W",
+    "value": "4 / 1 / 1",
+    "source": "视频2 05:40 / 07:40",
+    "purpose": "U增大使图案沿圆周重复更多。",
+    "status": "视频读值"
+  },
+  {
+    "node": "#1 主形状 Cellular",
+    "parameter": "Cell Characteristics",
+    "value": "Chips；Fractal 开",
+    "source": "视频2 05:40 / 07:40",
+    "purpose": "碎片形态叠加分形细节。",
+    "status": "视频读值"
+  },
+  {
+    "node": "#1 主形状 Cellular",
+    "parameter": "Size",
+    "value": "0.2",
+    "source": "视频2 05:40 / 07:40",
+    "purpose": "越小，细胞越密、碎片越小。",
+    "status": "视频读值"
+  },
+  {
+    "node": "#1 主形状 Cellular",
+    "parameter": "Spread",
+    "value": "1.1",
+    "source": "视频2 05:40 / 07:40",
+    "purpose": "改变细胞区域与边界之间的分布。",
+    "status": "视频读值"
+  },
+  {
+    "node": "#1 主形状 Cellular",
+    "parameter": "Iterations / Adaptive",
+    "value": "3 / 开",
+    "source": "视频2 05:40 / 07:40",
+    "purpose": "分形层数与自适应计算。",
+    "status": "视频读值"
+  },
+  {
+    "node": "#1 主形状 Cellular",
+    "parameter": "Bump Smoothing / Roughness",
+    "value": "0.1 / 0",
+    "source": "视频2 05:40 / 07:40",
+    "purpose": "保留老师的细节设置；本材质没有连接Bump。",
+    "status": "视频读值"
+  },
+  {
+    "node": "#1 主形状 Cellular",
+    "parameter": "Threshold Low / Mid / High",
+    "value": "0 / 0.5 / 1",
+    "source": "视频2 05:40 / 07:40",
+    "purpose": "细胞颜色区间分界。",
+    "status": "视频读值"
+  },
+  {
+    "node": "#1 主形状 Cellular",
+    "parameter": "Cell Color / Division Color 2",
+    "value": "白255 / 黑0",
+    "source": "视频2 05:40 / 07:40",
+    "purpose": "亮区与边界对比。",
+    "status": "视频读值"
+  },
+  {
+    "node": "#1 主形状 Cellular",
+    "parameter": "Variation",
+    "value": "0",
+    "source": "视频2 05:40 / 07:40",
+    "purpose": "关闭细胞颜色随机变化。",
+    "status": "视频读值"
+  },
+  {
+    "node": "#7 调色 Cellular",
+    "parameter": "Coordinates",
+    "value": "Explicit Map Channel；Channel 1",
+    "source": "视频3 23:00",
+    "purpose": "使用模型UV，避免把0.1/0.2当世界空间厘米。",
+    "status": "视频读值"
+  },
+  {
+    "node": "#7 调色 Cellular",
+    "parameter": "Tiling U / V / W",
+    "value": "8 / 1 / 1",
+    "source": "视频3 23:00",
+    "purpose": "U增大使图案沿圆周重复更多。",
+    "status": "视频读值"
+  },
+  {
+    "node": "#7 调色 Cellular",
+    "parameter": "Cell Characteristics",
+    "value": "Chips；Fractal 开",
+    "source": "视频3 23:00",
+    "purpose": "碎片形态叠加分形细节。",
+    "status": "视频读值"
+  },
+  {
+    "node": "#7 调色 Cellular",
+    "parameter": "Size",
+    "value": "0.1",
+    "source": "视频3 23:00",
+    "purpose": "越小，细胞越密、碎片越小。",
+    "status": "视频读值"
+  },
+  {
+    "node": "#7 调色 Cellular",
+    "parameter": "Spread",
+    "value": "0.4",
+    "source": "视频3 23:00",
+    "purpose": "改变细胞区域与边界之间的分布。",
+    "status": "视频读值"
+  },
+  {
+    "node": "#7 调色 Cellular",
+    "parameter": "Iterations / Adaptive",
+    "value": "3 / 开",
+    "source": "视频3 23:00",
+    "purpose": "分形层数与自适应计算。",
+    "status": "视频读值"
+  },
+  {
+    "node": "#7 调色 Cellular",
+    "parameter": "Bump Smoothing / Roughness",
+    "value": "0.1 / 0",
+    "source": "视频3 23:00",
+    "purpose": "保留老师的细节设置；本材质没有连接Bump。",
+    "status": "视频读值"
+  },
+  {
+    "node": "#7 调色 Cellular",
+    "parameter": "Threshold Low / Mid / High",
+    "value": "0 / 0.5 / 1",
+    "source": "视频3 23:00",
+    "purpose": "细胞颜色区间分界。",
+    "status": "视频读值"
+  },
+  {
+    "node": "#7 调色 Cellular",
+    "parameter": "Cell Color / Division Color 2",
+    "value": "白255 / 黑0",
+    "source": "视频3 23:00",
+    "purpose": "亮区与边界对比。",
+    "status": "视频读值"
+  },
+  {
+    "node": "#7 调色 Cellular",
+    "parameter": "Variation",
+    "value": "0",
+    "source": "视频3 23:00",
+    "purpose": "关闭细胞颜色随机变化。",
+    "status": "视频读值"
+  },
+  {
+    "node": "#12 消散 Cellular",
+    "parameter": "Coordinates",
+    "value": "Explicit Map Channel；Channel 1",
+    "source": "视频3 39:00 / 40:00 / 41:40",
+    "purpose": "使用模型UV，避免把0.1/0.2当世界空间厘米。",
+    "status": "视频读值"
+  },
+  {
+    "node": "#12 消散 Cellular",
+    "parameter": "Tiling U / V / W",
+    "value": "1 / 1 / 1",
+    "source": "视频3 39:00 / 40:00 / 41:40",
+    "purpose": "U增大使图案沿圆周重复更多。",
+    "status": "视频读值"
+  },
+  {
+    "node": "#12 消散 Cellular",
+    "parameter": "Cell Characteristics",
+    "value": "Chips；Fractal 开",
+    "source": "视频3 39:00 / 40:00 / 41:40",
+    "purpose": "碎片形态叠加分形细节。",
+    "status": "视频读值"
+  },
+  {
+    "node": "#12 消散 Cellular",
+    "parameter": "Size",
+    "value": "0帧 0.2 → 100帧 0.02",
+    "source": "视频3 39:00 / 40:00 / 41:40",
+    "purpose": "越小，细胞越密、碎片越小。",
+    "status": "视频读值"
+  },
+  {
+    "node": "#12 消散 Cellular",
+    "parameter": "Spread",
+    "value": "0帧 0.1 → 100帧 8",
+    "source": "视频3 39:00 / 40:00 / 41:40",
+    "purpose": "改变细胞区域与边界之间的分布。",
+    "status": "视频读值"
+  },
+  {
+    "node": "#12 消散 Cellular",
+    "parameter": "Iterations / Adaptive",
+    "value": "3 / 开",
+    "source": "视频3 39:00 / 40:00 / 41:40",
+    "purpose": "分形层数与自适应计算。",
+    "status": "视频读值"
+  },
+  {
+    "node": "#12 消散 Cellular",
+    "parameter": "Bump Smoothing / Roughness",
+    "value": "0.1 / 0",
+    "source": "视频3 39:00 / 40:00 / 41:40",
+    "purpose": "保留老师的细节设置；本材质没有连接Bump。",
+    "status": "视频读值"
+  },
+  {
+    "node": "#12 消散 Cellular",
+    "parameter": "Threshold Low / Mid / High",
+    "value": "0 / 0.5 / 1",
+    "source": "视频3 39:00 / 40:00 / 41:40",
+    "purpose": "细胞颜色区间分界。",
+    "status": "视频读值"
+  },
+  {
+    "node": "#12 消散 Cellular",
+    "parameter": "Cell Color / Division Color 2",
+    "value": "白255 / 黑0",
+    "source": "视频3 39:00 / 40:00 / 41:40",
+    "purpose": "亮区与边界对比。",
+    "status": "视频读值"
+  },
+  {
+    "node": "#12 消散 Cellular",
+    "parameter": "Variation",
+    "value": "0",
+    "source": "视频3 39:00 / 40:00 / 41:40",
+    "purpose": "关闭细胞颜色随机变化。",
+    "status": "视频读值"
+  },
+  {
+    "node": "#1、#7",
+    "parameter": "Division Color 1",
+    "value": "RGB 127.5, 127.5, 127.5",
+    "source": "视频2 05:40；视频3 23:00",
+    "purpose": "中间灰度参与形状或颜色重映射。",
+    "status": "视频读值"
+  },
+  {
+    "node": "#1",
+    "parameter": "Offset U / V / W",
+    "value": "U=0；V=0；W从0帧0到100帧5",
+    "source": "视频2 07:40",
+    "purpose": "沿第三维移动程序纹理，使细胞形状变化。",
+    "status": "视频读值"
+  },
+  {
+    "node": "#7、#12",
+    "parameter": "Offset / Angles",
+    "value": "0,0,0 / 0,0,0",
+    "source": "视频3 23:00 / 39:00",
+    "purpose": "固定纹理位置和方向。",
+    "status": "视频读值"
+  },
+  {
+    "node": "#3 竖向渐变",
+    "parameter": "Gradient Type / Interpolation",
+    "value": "Linear / Linear",
+    "source": "视频2 11:40",
+    "purpose": "产生上下黑、中间白的连续遮罩。",
+    "status": "视频读值"
+  },
+  {
+    "node": "#3",
+    "parameter": "旗标：位置 → RGB",
+    "value": "0→0,0,0；50→255,255,255；100→0,0,0",
+    "source": "视频2 11:40",
+    "purpose": "压住圆柱上、下缘，使碎片集中在腰部。",
+    "status": "视频读值"
+  },
+  {
+    "node": "#3",
+    "parameter": "Coordinates W Angle",
+    "value": "90°",
+    "source": "视频2 10:40",
+    "purpose": "将默认沿U渐变转到模型高度方向。",
+    "status": "视频读值"
+  },
+  {
+    "node": "#4 Composite",
+    "parameter": "Layer 1 / Layer 2",
+    "value": "1=#1 Normal 100%；2=#3 Multiply 100%",
+    "source": "视频2 10:00–11:40；接线已核对",
+    "purpose": "相乘后同时满足细胞形状与高度遮罩。",
+    "status": "接线读值；第二层模式补齐"
+  },
+  {
+    "node": "#2 阈值渐变",
+    "parameter": "Gradient Type / Interpolation",
+    "value": "Mapped / Solid",
+    "source": "视频1 11:20–11:40",
+    "purpose": "按源图亮度查渐变；Solid直接切断灰度过渡。",
+    "status": "视频读值"
+  },
+  {
+    "node": "#2",
+    "parameter": "旗标：位置 → RGB",
+    "value": "0→0,0,0；50→255,255,255；100→255,255,255",
+    "source": "视频1 11:40",
+    "purpose": "在0.5处形成黑白阈值。",
+    "status": "视频读值"
+  },
+  {
+    "node": "#2",
+    "parameter": "Source Map",
+    "value": "#4 Composite",
+    "source": "视频2后段、视频3曲线树",
+    "purpose": "先把细胞与高度相乘，再做阈值。",
+    "status": "视频读值"
+  },
+  {
+    "node": "#6 Noise",
+    "parameter": "Coordinates",
+    "value": "Explicit Map Channel 1；Tiling 7,1.5,1",
+    "source": "视频3 26:00",
+    "purpose": "控制横纵密度。",
+    "status": "视频读值"
+  },
+  {
+    "node": "#6 Noise",
+    "parameter": "Noise Type / Size",
+    "value": "Fractal / 0.1",
+    "source": "视频3 26:00",
+    "purpose": "生成更细的噪声。",
+    "status": "视频读值"
+  },
+  {
+    "node": "#6 Noise",
+    "parameter": "Low / High",
+    "value": "0.3 / 0.8",
+    "source": "视频3 26:00",
+    "purpose": "拉伸有效灰度范围，增加局部对比。",
+    "status": "视频读值"
+  },
+  {
+    "node": "#6 Noise",
+    "parameter": "Levels / Phase",
+    "value": "3 / 0",
+    "source": "视频3 26:00",
+    "purpose": "分形层数3；没有额外加入Phase动画。",
+    "status": "视频读值"
+  },
+  {
+    "node": "#6 Noise",
+    "parameter": "Color 1 / Color 2",
+    "value": "黑0 / 白255",
+    "source": "视频3 26:00",
+    "purpose": "作为灰度明暗细节。",
+    "status": "视频读值"
+  },
+  {
+    "node": "#7→#8",
+    "parameter": "Source Map",
+    "value": "#7 Cellular → #8 Gradient Ramp",
+    "source": "视频3 23:00–25:00",
+    "purpose": "独立的细胞纹理决定颜色分布。",
+    "status": "视频读值"
+  },
+  {
+    "node": "#8",
+    "parameter": "Gradient Type / Interpolation",
+    "value": "Mapped / Linear",
+    "source": "视频3 24:20–25:00",
+    "purpose": "连续地把灰度映射为蓝、橙、金。",
+    "status": "视频读值"
+  },
+  {
+    "node": "#8",
+    "parameter": "位置0：场景RGB",
+    "value": "3, 3, 140",
+    "source": "视频3 24:20",
+    "purpose": "深蓝暗部；对应场景线性值约0.011765,0.011765,0.549020。",
+    "status": "视频显示整数（精度受限）"
+  },
+  {
+    "node": "#8",
+    "parameter": "位置50：场景RGB",
+    "value": "241, 85, 35",
+    "source": "视频3 24:40–25:00",
+    "purpose": "橙色中间调；约0.945098,0.333333,0.137255。",
+    "status": "视频显示整数（精度受限）"
+  },
+  {
+    "node": "#8",
+    "parameter": "位置100：场景RGB",
+    "value": "255, 139, 32",
+    "source": "视频3 23:42–23:43",
+    "purpose": "金黄亮部；窗口显示线性1.000,0.545,0.125，换算并取整。",
+    "status": "视频显示小数换算取整"
+  },
+  {
+    "node": "#5 发光 Composite",
+    "parameter": "Layers（底→顶）",
+    "value": "1=#6 Normal100%；2=#2 Multiply100%；3=#8 Multiply100%",
+    "source": "视频3 20:40–25:00",
+    "purpose": "细噪声×碎片遮罩×调色，输出接 Emission Color。",
+    "status": "视频读值"
+  },
+  {
+    "node": "#9 透明 Composite",
+    "parameter": "Layers（底→顶）",
+    "value": "1=#2 Normal100%；2=#6 Multiply20%；3=#12 Multiply100%；4=#13 Multiply100%",
+    "source": "视频3 29:20 / 35:00 / 42:00",
+    "purpose": "形状×弱噪声×消散×淡出，输出接 Opacity。",
+    "status": "视频读值"
+  },
+  {
+    "node": "#13 Color Correction",
+    "parameter": "Map / Hue / Saturation / Brightness / Contrast",
+    "value": "无贴图 / 0 / 0 / 0 / 0",
+    "source": "视频3 43:40",
+    "purpose": "作为可动画的常量灰度；不是在调整颜色贴图。",
+    "status": "视频读值"
+  },
+  {
+    "node": "#13",
+    "parameter": "Color",
+    "value": "0帧白→100帧黑，线性",
+    "source": "视频3 49:40",
+    "purpose": "整体淡出；白保留，黑透明。",
+    "status": "端点颜色及直线可见；末帧100补齐"
+  },
+  {
+    "node": "#12",
+    "parameter": "Division Color 1",
+    "value": "0帧255；48帧189.720；98帧0；100帧保持0",
+    "source": "视频3 48:00",
+    "purpose": "边界颜色变黑，与Size、Spread变化共同产生消散。",
+    "status": "中间键读值；末帧98由曲线刻度估读"
+  },
+  {
+    "node": "物体动画",
+    "parameter": "Uniform Scale",
+    "value": "0帧0%；100帧150%；s(t)=150%(2t−t²)",
+    "source": "视频3 12:30、28:40、29:20",
+    "purpose": "扩张先快后慢；60帧126%、68帧134.64%、86帧147.06%吻合。",
+    "status": "端点/抽样读值；曲线公式推定"
+  },
+  {
+    "node": "动画实现",
+    "parameter": "曲线与烘焙",
+    "value": "0–100每整数帧写键；见补齐说明",
+    "source": "视频未完整显示控制器句柄",
+    "purpose": "逐整数帧复现选用曲线，保留可编辑关键帧。",
+    "status": "自选补齐"
+  },
+  {
+    "node": "渲染",
+    "parameter": "Renderer / Resolution / AA",
+    "value": "Arnold / 640×480 / 3",
+    "source": "视频3 50:20及RenderView状态栏",
+    "purpose": "与视频渲染尺寸和AA一致。",
+    "status": "视频读值"
+  },
+  {
+    "node": "渲染",
+    "parameter": "相机",
+    "value": "位置125,-175,110；看向0,0,25；FOV48°",
+    "source": "老师未提供相机数值",
+    "purpose": "仅用于交付预览；与视频视角可能不同。",
+    "status": "自选补齐"
+  },
+  {
+    "node": "其余未展示参数",
+    "parameter": "默认值",
+    "value": "本机3ds Max 2024 / Arnold默认；工程读回核验.json列出实际值",
+    "source": "视频未逐项展开",
+    "purpose": "不将默认值冒充教师数值。",
+    "status": "自选补齐"
+  }
+]

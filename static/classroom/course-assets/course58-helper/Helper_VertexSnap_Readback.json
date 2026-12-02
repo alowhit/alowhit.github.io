@@ -1,0 +1,146 @@
+{
+  "created_at": "2026-11-11T03:13:35.306972+08:00",
+  "source": "Sward.max",
+  "source_sha256": "5004ca252ea4f9d62fc3a5898aaee4acfa043f39dffa1b7b80d76ef1cc95e49d",
+  "source_unchanged": true,
+  "file": "/classroom/course-assets/course58-helper/01_Helper_VertexSnap_VIDEO_MATCH.max",
+  "sha256": "15c2ac0b0e393eb5c4549822c6ff7d3d1370520957cc862dadbae6d8b36138bc",
+  "save_reopen_verified": true,
+  "source_mesh_vertices": 105,
+  "source_mesh_faces": 100,
+  "helpers": [
+    {
+      "name": "Point_Bottom",
+      "seconds": 296,
+      "visible_xyz_cm": [
+        -10,
+        0,
+        23.07
+      ],
+      "display_decimal_places": [
+        1,
+        1,
+        2
+      ],
+      "mesh_vertex_id_inferred": 6,
+      "actual_vertex_xyz": [
+        -10.0,
+        2.0450108877412276e-06,
+        23.069564819335938
+      ],
+      "distance_from_rounded_display": 0.000435185469017127,
+      "parent": "Sward_Mesh",
+      "size": 20,
+      "cross": true,
+      "same_position_vertex_ids": [
+        6
+      ]
+    },
+    {
+      "name": "Point_Middle",
+      "seconds": 304,
+      "visible_xyz_cm": [
+        -10,
+        0,
+        83.392
+      ],
+      "display_decimal_places": [
+        1,
+        1,
+        3
+      ],
+      "mesh_vertex_id_inferred": 42,
+      "actual_vertex_xyz": [
+        -10.0,
+        -2.557812877057586e-07,
+        83.39179229736328
+      ],
+      "distance_from_rounded_display": 0.00020770279420914884,
+      "parent": "Sward_Mesh",
+      "size": 20,
+      "cross": true,
+      "same_position_vertex_ids": [
+        42
+      ]
+    },
+    {
+      "name": "Point_Top",
+      "seconds": 314,
+      "visible_xyz_cm": [
+        10.008,
+        0,
+        115.942
+      ],
+      "display_decimal_places": [
+        3,
+        1,
+        3
+      ],
+      "mesh_vertex_id_inferred": 10,
+      "actual_vertex_xyz": [
+        10.008275985717773,
+        -1.7696863778837724e-06,
+        115.94189453125
+      ],
+      "distance_from_rounded_display": 0.0002954571126752266,
+      "parent": "Sward_Mesh",
+      "size": 20,
+      "cross": true,
+      "same_position_vertex_ids": [
+        10
+      ]
+    }
+  ],
+  "reopened_helpers": [
+    {
+      "name": "Point_Bottom",
+      "position": [
+        -10.0,
+        2.0450108877412276e-06,
+        23.069564819335938
+      ],
+      "parent": "Sward_Mesh",
+      "reopened_vertex_max_delta": 0.0,
+      "key_count": 0
+    },
+    {
+      "name": "Point_Middle",
+      "position": [
+        -10.0,
+        -2.557812877057586e-07,
+        83.39179229736328
+      ],
+      "parent": "Sward_Mesh",
+      "reopened_vertex_max_delta": 0.0,
+      "key_count": 0
+    },
+    {
+      "name": "Point_Top",
+      "position": [
+        10.008275985717773,
+        -1.7696863778837724e-06,
+        115.94189453125
+      ],
+      "parent": "Sward_Mesh",
+      "reopened_vertex_max_delta": 0.0,
+      "key_count": 0
+    }
+  ],
+  "scene_object_count": 5,
+  "sword_key_count": 0,
+  "classification": {
+    "model": "SUPPLIED_SOURCE Sward.max",
+    "helper_placement": "VIDEO_VISIBLE_COORDINATES_MATCH; mesh vertex index is INFERRED by rounded coordinate match",
+    "helper_settings": "Point003 settings visible at80s; all three also supported by final source readback",
+    "animation": "NOT_REPRODUCED",
+    "viewport": "SUPPLEMENT framing for inspection"
+  },
+  "operation_method": "Python executed from native Max Scripting Listener using Computer Use. Helper parenting precedes final vertex placement. Individual mouse snap gestures were not replayed.",
+  "remaining": [
+    "All animation keyframe and curve edits",
+    "Path/ribbon topology stages",
+    "UV and material animation",
+    "Render and complete assignment acceptance"
+  ],
+  "final_assignment_pass": false
+}

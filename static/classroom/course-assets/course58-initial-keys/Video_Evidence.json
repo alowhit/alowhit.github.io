@@ -1,0 +1,209 @@
+{
+  "date": "2026-11-11T03:33:28+08:00",
+  "course": "course58",
+  "source": "11月10课堂1.mp4",
+  "reviewed_seconds": [
+    365,
+    370,
+    375,
+    380,
+    385,
+    390,
+    395,
+    400,
+    405,
+    410,
+    415,
+    420,
+    425,
+    430,
+    435,
+    436,
+    437,
+    438,
+    439,
+    440,
+    441,
+    442,
+    443,
+    444,
+    445,
+    450,
+    455,
+    460,
+    465,
+    466,
+    467,
+    468,
+    469,
+    470,
+    471,
+    472,
+    473,
+    474,
+    475,
+    476,
+    477,
+    478,
+    479,
+    480,
+    481,
+    482,
+    483,
+    484,
+    485,
+    486,
+    487,
+    488,
+    489,
+    490,
+    495,
+    500,
+    505,
+    510,
+    515,
+    520,
+    525,
+    530,
+    531,
+    532,
+    533,
+    534,
+    535,
+    536,
+    537,
+    538,
+    539,
+    540,
+    545,
+    550,
+    555,
+    556,
+    557,
+    558,
+    559,
+    560,
+    561,
+    562,
+    563,
+    564,
+    565,
+    570,
+    600,
+    630,
+    660,
+    690,
+    720,
+    750,
+    780,
+    810,
+    840,
+    870,
+    900
+  ],
+  "review_scope": "Sampled full-frame contact sheets and/or cropped time, transform, tool UI; not continuous playback",
+  "recreated_through_seconds": 536,
+  "events": [
+    {
+      "seconds": 395,
+      "frame": 0,
+      "kind": "rotation_y",
+      "value": -180,
+      "evidence": "390s delta -175,395s released UI equivalent +180; signed -180 follows drag direction"
+    },
+    {
+      "seconds": 410,
+      "frame": 0,
+      "kind": "position",
+      "value": [
+        9.989,
+        0,
+        111.685
+      ]
+    },
+    {
+      "seconds": 425,
+      "frame": 5,
+      "kind": "position",
+      "value": [
+        9.989,
+        0,
+        186.365
+      ]
+    },
+    {
+      "seconds": 438,
+      "frame": 3,
+      "kind": "rotation_y",
+      "value": -185,
+      "evidence": "436–437s delta -5;438s released equivalent +175"
+    },
+    {
+      "seconds": 442,
+      "frame": 3,
+      "kind": "position",
+      "value": [
+        0.052,
+        0,
+        109.393
+      ]
+    },
+    {
+      "seconds": 472,
+      "frame": 4,
+      "kind": "rotation_y",
+      "value": -170,
+      "evidence": "released Transform Type-In; drag uses Front View coordinates"
+    },
+    {
+      "seconds": 476,
+      "frame": 4,
+      "kind": "position",
+      "value": [
+        27.274,
+        0,
+        147.879
+      ]
+    },
+    {
+      "seconds": 485,
+      "frame": 5,
+      "kind": "rotation_y",
+      "value": -180
+    },
+    {
+      "seconds": 500,
+      "frame": 4,
+      "kind": "position",
+      "value": [
+        27.274,
+        0,
+        109.705
+      ]
+    },
+    {
+      "seconds": 531,
+      "frame": 10,
+      "kind": "rotation_y",
+      "value": -90
+    },
+    {
+      "seconds": 536,
+      "frame": 10,
+      "kind": "position",
+      "value": [
+        -267.874,
+        0,
+        186.365
+      ]
+    }
+  ],
+  "notes": [
+    "During drags, Transform Type-In can display View-relative deltas. Use released fields for final poses.",
+    "Frame3 Y rotation175 is equivalent to unwrapped -185 following initial -180 then -5 drag.",
+    "Frame4 early Y rotation-170 differs from later saved source controller; this is an early checkpoint.",
+    "Frame5 early position9.989/0/186.365 is later revised.",
+    "Smooth initial tangents and explicit per-axis key topology are not fully demonstrated."
+  ],
+  "completion": false
+}

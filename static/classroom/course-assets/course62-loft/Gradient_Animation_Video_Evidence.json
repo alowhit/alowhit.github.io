@@ -1,0 +1,559 @@
+{
+  "source_video": "[本机资料路径]",
+  "source_video_sha256": "6abfbf8cd598001c322c5ea2169b3fb51c037d8562e78baec2483567e9ce3527",
+  "checked_at": "2026-11-11T12:36:03.506042+08:00",
+  "implemented_in_MAX": false,
+  "continuous_playback_verified": false,
+  "final_assignment_pass": false,
+  "review_groups": [
+    {
+      "files": [
+        "animation_2340_2380_1_1.png",
+        "animation_2340_2380_1_2.png",
+        "animation_2340_2380_1_3.png",
+        "animation_2340_2380_1_4.png",
+        "animation_2340_2380_1_5.png",
+        "animation_2340_2380_1_6.png",
+        "animation_2340_2380_1_7.png"
+      ],
+      "seconds": [
+        2340,
+        2341,
+        2342,
+        2343,
+        2344,
+        2345,
+        2346,
+        2347,
+        2348,
+        2349,
+        2350,
+        2351,
+        2352,
+        2353,
+        2354,
+        2355,
+        2356,
+        2357,
+        2358,
+        2359,
+        2360,
+        2361,
+        2362,
+        2363,
+        2364,
+        2365,
+        2366,
+        2367,
+        2368,
+        2369,
+        2370,
+        2371,
+        2372,
+        2373,
+        2374,
+        2375,
+        2376,
+        2377,
+        2378,
+        2379,
+        2380
+      ],
+      "scope": "Coordinates panel, current-frame/Auto Key, status line and timeline0–50 crops; one sample per second, not continuous playback"
+    },
+    {
+      "files": [
+        "animation_2520_2565_1_1.png",
+        "animation_2520_2565_1_2.png",
+        "animation_2520_2565_1_3.png",
+        "animation_2520_2565_1_4.png",
+        "animation_2520_2565_1_5.png",
+        "animation_2520_2565_1_6.png",
+        "animation_2520_2565_1_7.png",
+        "animation_2520_2565_1_8.png"
+      ],
+      "seconds": [
+        2520,
+        2521,
+        2522,
+        2523,
+        2524,
+        2525,
+        2526,
+        2527,
+        2528,
+        2529,
+        2530,
+        2531,
+        2532,
+        2533,
+        2534,
+        2535,
+        2536,
+        2537,
+        2538,
+        2539,
+        2540,
+        2541,
+        2542,
+        2543,
+        2544,
+        2545,
+        2546,
+        2547,
+        2548,
+        2549,
+        2550,
+        2551,
+        2552,
+        2553,
+        2554,
+        2555,
+        2556,
+        2557,
+        2558,
+        2559,
+        2560,
+        2561,
+        2562,
+        2563,
+        2564,
+        2565
+      ],
+      "scope": "Coordinates panel, current-frame/Auto Key, status line and timeline0–50 crops; one sample per second, not continuous playback"
+    },
+    {
+      "files": [
+        "animation_2566_2620_1_1.png",
+        "animation_2566_2620_1_2.png",
+        "animation_2566_2620_1_3.png",
+        "animation_2566_2620_1_4.png",
+        "animation_2566_2620_1_5.png",
+        "animation_2566_2620_1_6.png",
+        "animation_2566_2620_1_7.png",
+        "animation_2566_2620_1_8.png",
+        "animation_2566_2620_1_9.png",
+        "animation_2566_2620_1_10.png"
+      ],
+      "seconds": [
+        2566,
+        2567,
+        2568,
+        2569,
+        2570,
+        2571,
+        2572,
+        2573,
+        2574,
+        2575,
+        2576,
+        2577,
+        2578,
+        2579,
+        2580,
+        2581,
+        2582,
+        2583,
+        2584,
+        2585,
+        2586,
+        2587,
+        2588,
+        2589,
+        2590,
+        2591,
+        2592,
+        2593,
+        2594,
+        2595,
+        2596,
+        2597,
+        2598,
+        2599,
+        2600,
+        2601,
+        2602,
+        2603,
+        2604,
+        2605,
+        2606,
+        2607,
+        2608,
+        2609,
+        2610,
+        2611,
+        2612,
+        2613,
+        2614,
+        2615,
+        2616,
+        2617,
+        2618,
+        2619,
+        2620
+      ],
+      "scope": "Coordinates panel, current-frame/Auto Key, status line and timeline0–50 crops; one sample per second, not continuous playback"
+    }
+  ],
+  "parameter": "Gradient Ramp / Coordinates / V Offset",
+  "supported_frame_values": [
+    {
+      "frame": 0,
+      "V_Offset": -0.51,
+      "seconds": [
+        2350,
+        2357
+      ],
+      "basis": "Visible initial value with Auto Key OFF; start-key membership after Auto Key creation is INFERRED, no controller listing shown"
+    },
+    {
+      "frame": 12,
+      "V_Offset": -0.275,
+      "seconds": [
+        2555,
+        2557
+      ],
+      "basis": "Auto Key ON; spinner adjustment and key marker visible"
+    },
+    {
+      "frame": 20,
+      "V_Offset": -0.152,
+      "seconds": [
+        2533,
+        2535
+      ],
+      "basis": "Auto Key ON; spinner adjustment and key marker visible"
+    },
+    {
+      "frame": 30,
+      "V_Offset": 0.049,
+      "seconds": [
+        2577,
+        2579
+      ],
+      "basis": "Auto Key ON; spinner adjustment and key marker visible"
+    },
+    {
+      "frame": 40,
+      "V_Offset": 0.259,
+      "seconds": [
+        2594,
+        2595
+      ],
+      "basis": "Auto Key ON; spinner adjustment and key marker visible"
+    },
+    {
+      "frame": 50,
+      "V_Offset": 0.51,
+      "seconds": [
+        2373,
+        2375
+      ],
+      "basis": "Auto Key ON; entered value accepted and spinner red key brackets visible"
+    }
+  ],
+  "chronology": [
+    {
+      "seconds": [
+        2340,
+        2349
+      ],
+      "frame": 0,
+      "AutoKey": false,
+      "observed_values": [
+        -0.45,
+        -0.47,
+        -0.48,
+        -0.49,
+        -0.51,
+        -0.53
+      ],
+      "status": "initial trials; returns to-.51 at2350"
+    },
+    {
+      "seconds": 2366,
+      "frame": 50,
+      "action": "Auto Key enabled"
+    },
+    {
+      "seconds": [
+        2370,
+        2372
+      ],
+      "frame": 50,
+      "action": "editing+.51, not yet using text-in-progress as settled value"
+    },
+    {
+      "seconds": [
+        2373,
+        2375
+      ],
+      "frame": 50,
+      "V_Offset": 0.51,
+      "action": "settled value"
+    },
+    {
+      "seconds": [
+        2520,
+        2523
+      ],
+      "frame": 20,
+      "action": "Field shows stale+.51, switches to Composite then back to Gradient Ramp; refreshed value-.102"
+    },
+    {
+      "seconds": 2528,
+      "frame": 20,
+      "action": "Auto Key enabled again"
+    },
+    {
+      "seconds": [
+        2531,
+        2535
+      ],
+      "frame": 20,
+      "observed_values": [
+        -0.112,
+        -0.142,
+        -0.152
+      ],
+      "action": "spinner edits; new key marker appears at20"
+    },
+    {
+      "seconds": [
+        2536,
+        2547
+      ],
+      "frames": [
+        19,
+        7,
+        12,
+        16,
+        14,
+        12
+      ],
+      "action": "scrubbing; field retains-.152, not evaluated values and not new edits at these frames"
+    },
+    {
+      "seconds": [
+        2548,
+        2549
+      ],
+      "frame": 12,
+      "action": "switch Composite then Gradient Ramp refreshes-.295"
+    },
+    {
+      "seconds": [
+        2554,
+        2557
+      ],
+      "frame": 12,
+      "observed_values": [
+        -0.285,
+        -0.275
+      ],
+      "action": "spinner edits; new key marker at12"
+    },
+    {
+      "seconds": [
+        2558,
+        2572
+      ],
+      "action": "scrubbing then frame30; field retains-.275"
+    },
+    {
+      "seconds": [
+        2573,
+        2575
+      ],
+      "frame": 30,
+      "action": "switch Composite then Gradient Ramp refreshes+.069"
+    },
+    {
+      "seconds": [
+        2576,
+        2579
+      ],
+      "frame": 30,
+      "observed_values": [
+        0.059,
+        0.049
+      ],
+      "action": "spinner edits; new marker at30"
+    },
+    {
+      "seconds": [
+        2580,
+        2585
+      ],
+      "frame": 40,
+      "action": "field retains+.049 after scrub; stale"
+    },
+    {
+      "seconds": [
+        2586,
+        2589
+      ],
+      "frame": 40,
+      "action": "switch Composite then Gradient Ramp refreshes+.279"
+    },
+    {
+      "seconds": [
+        2590,
+        2595
+      ],
+      "frame": 40,
+      "observed_values": [
+        0.289,
+        0.299,
+        0.279,
+        0.269,
+        0.259
+      ],
+      "action": "spinner edits; settles+.259 with marker at40"
+    },
+    {
+      "seconds": [
+        2596,
+        2619
+      ],
+      "action": "scrubs0,11,20,31,38,39,32,6,14,15; field retains+.259; no additional V Offset change observed in these sampled crops"
+    },
+    {
+      "seconds": 2620,
+      "frame": 15,
+      "action": "Composite selected, Auto Key remains ON"
+    }
+  ],
+  "corrections": [
+    {
+      "prior": "Frame14 V Offset-.152 treated as a possible modification",
+      "corrected": "The edit occurs at frame20,2531–2535s;2540/frame14 displays the stale value."
+    },
+    {
+      "prior": "Frame12-.295 treated as a possible late key value",
+      "corrected": "This is a refreshed pre-edit value; spinner edits at2554–2555 settle-.275."
+    },
+    {
+      "prior": "2570/frame27 in refined stale-field note",
+      "corrected": "2570 current-frame spinner reads30; retained-.275 is stale."
+    },
+    {
+      "prior": "2580 frame30+.049 in refined observations",
+      "corrected": "2580 current-frame spinner reads40; retained+.049 is stale from frame30."
+    },
+    {
+      "prior": "2600/frame38+.259 interpreted as a sample",
+      "corrected": "Value is stale from frame40; no edit at38 observed."
+    }
+  ],
+  "limits": [
+    "Visible values are rounded; do not write these as exact internal float values.",
+    "A six-time evidence table is not a complete controller/key enumeration.",
+    "Controller class and tangent settings not shown; no claim of verified linear interpolation.",
+    "No key copy/move/delete operation observed in the inspected crops; this is not proof none occurs elsewhere.",
+    "The0 and50 endpoint values are from earlier observed stages, not a final simultaneous readback.",
+    "Sampled crops do not constitute continuous playback or live MAX validation."
+  ],
+  "evidence_files": [
+    {
+      "file": "animation_2340_2380_1_1.png",
+      "sha256": "914d58a38e006c778adb92039acc9e4a17afd5b3fa2c9d661900d68149a3dbf6"
+    },
+    {
+      "file": "animation_2340_2380_1_2.png",
+      "sha256": "9934326c8067a1334822259dec892b7746143d61b9279db202680716d5d4b74e"
+    },
+    {
+      "file": "animation_2340_2380_1_3.png",
+      "sha256": "51305db10d7503dd21884ce1b559728489fa19e53540c95c374c36e99b988a0a"
+    },
+    {
+      "file": "animation_2340_2380_1_4.png",
+      "sha256": "adc3b13d3926cd7d31beca11623145d26cb6e9530ff00840fad5287173812fc9"
+    },
+    {
+      "file": "animation_2340_2380_1_5.png",
+      "sha256": "df82481ba8279169d58b88eff0091083e1a2434444e856d171f3aa2411ccafdc"
+    },
+    {
+      "file": "animation_2340_2380_1_6.png",
+      "sha256": "bae753c7982a196ac92d395bbd51477a959b75bb7d6972e5c97a1415d2e816e6"
+    },
+    {
+      "file": "animation_2340_2380_1_7.png",
+      "sha256": "8dd1069ca1dd7c832abd3633b6b0ab8a7c2867c8211fec328e3418f53f6d3010"
+    },
+    {
+      "file": "animation_2520_2565_1_1.png",
+      "sha256": "afd318dc3c417b23f13692ff02e0f03ee990408e7b1b769b01a072145344b162"
+    },
+    {
+      "file": "animation_2520_2565_1_2.png",
+      "sha256": "2987e5575685f1fc06f912bec6210363f00778009115298369e6c885ceb5fe4f"
+    },
+    {
+      "file": "animation_2520_2565_1_3.png",
+      "sha256": "d97445dd100ce643e202deaa57cd8543e1a56a3490688c35e6992645a2172726"
+    },
+    {
+      "file": "animation_2520_2565_1_4.png",
+      "sha256": "9daf7cb71ebd368a62cfaeb29f2c50a2cf7a3125e9c588606e6dfde992bde4cd"
+    },
+    {
+      "file": "animation_2520_2565_1_5.png",
+      "sha256": "1413c5e44f671b9850f6cc6e559926fc97e1f7adf1cc1ffb653871922a85665b"
+    },
+    {
+      "file": "animation_2520_2565_1_6.png",
+      "sha256": "64837bdf16b3210545f7672220e5ec51a31077c58d2a4524d755b6c06d539889"
+    },
+    {
+      "file": "animation_2520_2565_1_7.png",
+      "sha256": "773a91174a2a3a470953202155fd0882ee6bc16a7c6170a44bcf3371331bba22"
+    },
+    {
+      "file": "animation_2520_2565_1_8.png",
+      "sha256": "1340c0c7eb4c77f6623d339d21315c8e8c0973e18f63f8fe25224becc23073a2"
+    },
+    {
+      "file": "animation_2566_2620_1_1.png",
+      "sha256": "2dee93a44d60558fb74699a86051c14287920e606455b81909f5cba9f88e783c"
+    },
+    {
+      "file": "animation_2566_2620_1_10.png",
+      "sha256": "3126fb9ed7bdf87eeeddb54ba35801646e0b251a40968a6c3ab9c2f628aa49eb"
+    },
+    {
+      "file": "animation_2566_2620_1_2.png",
+      "sha256": "ccb92c4f9864a3fe7c7afd8bfe9183cb7a8745c89a1fa3140cf44e3ed2917d6d"
+    },
+    {
+      "file": "animation_2566_2620_1_3.png",
+      "sha256": "630c87b0e1116e658d428ae3ed5b843c8aa68ff0e7e549b41211284227f08205"
+    },
+    {
+      "file": "animation_2566_2620_1_4.png",
+      "sha256": "03c36d295dcd341e08e6caa5aee9e526991c42c49b3b52980ddfd2259b76ea7d"
+    },
+    {
+      "file": "animation_2566_2620_1_5.png",
+      "sha256": "1603484769ea1ff55c9fe0ec40a2072f9e90db84037992819be81d63356444ad"
+    },
+    {
+      "file": "animation_2566_2620_1_6.png",
+      "sha256": "18fcc283adf4832fb6f4b64b978a3bc0b96b8160f66f1f4d105e62da26e8152d"
+    },
+    {
+      "file": "animation_2566_2620_1_7.png",
+      "sha256": "07a793b301913f0443c02d6186361da74b164295546d71ed530902c344c42a1e"
+    },
+    {
+      "file": "animation_2566_2620_1_8.png",
+      "sha256": "614c2423871d01728b50a0fcbbf04bac4778acf89542221673501bca690257a7"
+    },
+    {
+      "file": "animation_2566_2620_1_9.png",
+      "sha256": "2409e83c3e9701f7959a7b16a7d3fb5f795842009891e7f82af13fe7d3671998"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "PNG_frames": 51,
+  "static_loft_preview": true,
+  "media": [
+    {
+      "file": "/classroom/course-assets/course62-loft/GeometryPreview/Motion_30fps.mp4",
+      "decoded_frames": 51,
+      "fps": 30
+    },
+    {
+      "file": "/classroom/course-assets/course62-loft/GeometryPreview/Motion_6fps.mp4",
+      "decoded_frames": 51,
+      "fps": 6
+    }
+  ],
+  "contact_sheets_generated": 6,
+  "visually_reviewed": true,
+  "continuous_playback_verified": false,
+  "final_assignment_pass": false,
+  "reviewed_contacts": [
+    "/classroom/course-assets/course62-loft/GeometryPreview/contact_1.jpg.webp",
+    "/classroom/course-assets/course62-loft/GeometryPreview/contact_2.jpg.webp",
+    "/classroom/course-assets/course62-loft/GeometryPreview/contact_3.jpg.webp",
+    "/classroom/course-assets/course62-loft/GeometryPreview/contact_4.jpg.webp",
+    "/classroom/course-assets/course62-loft/GeometryPreview/contact_5.jpg.webp",
+    "/classroom/course-assets/course62-loft/GeometryPreview/contact_6.jpg.webp"
+  ],
+  "visual_findings": "All51 frames contact-sheet reviewed; blade follows cyan helper trajectory, no camera edge clipping or missing frames observed. Loft clay still inspected; current untapered band is geometry only, not final slash effect. Framing conservative and blade small. Continuous playback unverified."
+}

@@ -1,0 +1,36 @@
+{
+  "classification": "INFERRED relative-motion reconstruction on already-INFERRED UV; not teacher absolute native coordinates",
+  "source_video": "[本机资料路径]",
+  "checker_cells_across_unit": 20,
+  "checker_transition_X_2107": [
+    217.5,
+    281.5,
+    347.5,
+    411.5,
+    476.5,
+    540.5,
+    605.0
+  ],
+  "fitted_pitch_pixels": 64.625,
+  "unit_U_pixels": 1292.5,
+  "fit_max_residual_pixels": 0.6964285714286689,
+  "right_selected_boundary_X": {
+    "before2098": 466.5,
+    "after2101": 464.5,
+    "delta_pixels": -2
+  },
+  "left_selected_boundary_X": {
+    "before2106": 154.5,
+    "after2107": 156.5,
+    "delta_pixels": 2
+  },
+  "delta_U_left": 0.0015473887814313346,
+  "delta_U_right": -0.0015473887814313346,
+  "one_pixel_U": 0.0007736943907156673,
+  "teacher_relative_readout_left2107": ".002 (rounded)",
+  "teacher_relative_readout_right2101": "Negative sign and0.0 visible; lastdigit clipped, do not claim exact value",
+  "implementation": "Move existing reconstructed leftU0 inward by+delta and rightU1 by-delta; preserve all internalU and everyV. Do not identify these new reconstructed absoluteU values as exact teacher coordinates.",
+  "precision": "~1pixel selection/antialias uncertainty in displacement gives~0.00077U; hidden baseline offset remainsunverified",
+  "chronology": "Teacher edits boundary beforecoloredEmission. Supplemental grouped checkpoint applies it afterstage38 to preserve independentlyreviewable colored material branch.",
+  "fully_accepted": false
+}

@@ -1,0 +1,338 @@
+{
+  "updated_at": "2026-11-11T12:50:40.361135+08:00",
+  "source_video": "[本机资料路径]",
+  "source_video_sha256": "6abfbf8cd598001c322c5ea2169b3fb51c037d8562e78baec2483567e9ce3527",
+  "review_scope": {
+    "method": "Offline full-frame contact sheets plus individual full frames; no continuous playback",
+    "reviewed_seconds": [
+      60,
+      80,
+      82,
+      84,
+      86,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      96,
+      98,
+      100,
+      102,
+      104,
+      106,
+      108,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      126,
+      128,
+      130,
+      132,
+      134,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      150,
+      152,
+      154,
+      156,
+      158,
+      160,
+      162,
+      164,
+      170
+    ],
+    "contact_sheets": [
+      "dense_80_164_2_1.jpg",
+      "dense_80_164_2_2.jpg",
+      "dense_80_164_2_3.jpg",
+      "dense_80_164_2_4.jpg",
+      "dense_80_164_2_5.jpg",
+      "dense_80_164_2_6.jpg",
+      "dense_80_164_2_7.jpg",
+      "dense_80_164_2_8.jpg",
+      "dense_88_94_1_1.jpg",
+      "dense_88_94_1_2.jpg",
+      "dense_110_124_1_1.jpg",
+      "dense_110_124_1_2.jpg",
+      "dense_110_124_1_3.jpg",
+      "dense_136_148_1_1.jpg",
+      "dense_136_148_1_2.jpg",
+      "dense_136_148_1_3.jpg"
+    ],
+    "individual_full_frames": [
+      60,
+      90,
+      91,
+      100,
+      118,
+      122,
+      124,
+      139,
+      140,
+      142,
+      143,
+      170
+    ],
+    "inherited_review": "80–164 every2s and individual60/100/118/122/124/140/170 reviewed before context handoff; finer88–94,110–124,136–148 reviewed afterward"
+  },
+  "events": [
+    {
+      "seconds": [
+        60
+      ],
+      "operation": "Soft Selection",
+      "observed": "Vertex 21 selected; Use Soft Selection ON, Falloff 20 cm, Pinch 0, Bubble 0, Affect Backfacing ON. Upper blade silhouette already bent.",
+      "limit": "Bottom XYZ mode not established; no absolute vertex coordinates asserted."
+    },
+    {
+      "seconds": [
+        84,
+        86
+      ],
+      "operation": "Object Color",
+      "observed": "Object Color palette appears; blade viewport color changes from pale green to gray.",
+      "limit": "Exact RGB not visible."
+    },
+    {
+      "seconds": [
+        90,
+        91,
+        92,
+        94
+      ],
+      "operation": "Edge selection and central-column removal",
+      "observed": "At90 selection label identifies Edge ID33, not33 selected edges. At91 the label explicitly says4 selected edges and a central longitudinal chain is red. By92 that chain is absent; two interior longitudinal lines remain.",
+      "limit": "Removal command/shortcut and surviving vertex count not witnessed; no Ctrl+Backspace assertion."
+    },
+    {
+      "seconds": [
+        104,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117
+      ],
+      "operation": "First Cut",
+      "observed": "Cut is active. A diagonal cut is drawn from the right boundary across the two interior longitudinal lines toward the left side. By117 the inserted cross-row is visible.",
+      "limit": "Sampled frames do not enumerate every click; exact click positions in object coordinates are unknown."
+    },
+    {
+      "seconds": [
+        118,
+        119,
+        120,
+        121,
+        122,
+        124
+      ],
+      "operation": "Vertex adjustments after first Cut",
+      "observed": "Vertex mode and Move gizmo appear on the left boundary and left interior intersection. The inserted cross-row has a short left segment rising toward the boundary. At124 the left interior intersection is moved downward relative to122.",
+      "limit": "Transform mode and exact accepted coordinates unresolved; screen locations are not world coordinates."
+    },
+    {
+      "seconds": [
+        136,
+        137,
+        138,
+        139,
+        140
+      ],
+      "operation": "Second Cut",
+      "observed": "Cut active again. A line runs from an upper contour vertex through the newly inserted diagonal row to the lower-right vertex on the older cross-row. At139 the new crossing vertex and both cut segments are visible.",
+      "limit": "Exact coordinates and full click cadence unresolved."
+    },
+    {
+      "seconds": [
+        141,
+        142,
+        143
+      ],
+      "operation": "Remove redundant upper-left edge",
+      "observed": "At142 a single edge joining the upper contour vertex to the left intersection on the inserted cross-row is red. At143 that edge is absent; both adjacent cut rows remain.",
+      "limit": "Actual removal command/shortcut is not visible; do not infer a keyboard action."
+    },
+    {
+      "seconds": [
+        144,
+        145,
+        146,
+        147,
+        148
+      ],
+      "operation": "Vertex refinement",
+      "observed": "Vertex selection changes across the inserted cross-row. The new middle crossing is visibly repositioned between145 and147; the right intersection is selected at148.",
+      "limit": "Selection alone does not establish a move. Exact vertex IDs and coordinates remain unknown."
+    },
+    {
+      "seconds": [
+        150,
+        152,
+        154,
+        156,
+        158,
+        160,
+        162,
+        164,
+        170
+      ],
+      "operation": "Blade-body silhouette refinement",
+      "observed": "The viewport zooms out; lower left-side vertices are selected and the blade contour is adjusted.",
+      "limit": "No exact move sequence/absolute coordinates inferred from viewport pan or zoom."
+    }
+  ],
+  "evidence_files": [
+    {
+      "file": "dense_80_164_2_1.jpg",
+      "sha256": "3b1899d92d1be86c796a8a0492c79e9109820d9b04b7adf3bffb56bedb9f73e0"
+    },
+    {
+      "file": "dense_80_164_2_2.jpg",
+      "sha256": "4e3d1859db019c36aa54545bd531cecd40ec6c8e589317ca4c2351281eefd4ff"
+    },
+    {
+      "file": "dense_80_164_2_3.jpg",
+      "sha256": "35a6ef9f46e19690f2c617fe6946370cc04292dd21f7b86c08e37fbba075e5c8"
+    },
+    {
+      "file": "dense_80_164_2_4.jpg",
+      "sha256": "cac3580b9eba986c7e50d7ba130668fd59435ed421ca160423099b96aac9e1b4"
+    },
+    {
+      "file": "dense_80_164_2_5.jpg",
+      "sha256": "262afce5d86bc738c0b893b4747859c73379d5287331172cd4fb920eb1fb40a6"
+    },
+    {
+      "file": "dense_80_164_2_6.jpg",
+      "sha256": "db4f8b66b20098c4e88beb46de6ff33634a8d4f07116400e52c86c2afc636596"
+    },
+    {
+      "file": "dense_80_164_2_7.jpg",
+      "sha256": "346d191968f4400046b79bda015304ce91ee316b01971c5c5d75a42bd159e7b5"
+    },
+    {
+      "file": "dense_80_164_2_8.jpg",
+      "sha256": "0486ac11fa15e399a7dd504b2cc2fd9f304961cc729618f471278e6e975a7d0f"
+    },
+    {
+      "file": "dense_88_94_1_1.jpg",
+      "sha256": "ca95e75d9a202d95dac6865b1846ae75de1067b01f606b47ba18f6b154b35d72"
+    },
+    {
+      "file": "dense_88_94_1_2.jpg",
+      "sha256": "9876d10f764f34d76c38842b2d2d93b8651ba46afb1acb60e8fdeb12800cd63c"
+    },
+    {
+      "file": "dense_110_124_1_1.jpg",
+      "sha256": "235ce251c19574123744075866f12219280c04e861e839e60818ff8d2fbae443"
+    },
+    {
+      "file": "dense_110_124_1_2.jpg",
+      "sha256": "52c3864d0a327f197fad195512425e2703f2f80e6e2c80fd51b79e2ece87e5e0"
+    },
+    {
+      "file": "dense_110_124_1_3.jpg",
+      "sha256": "9a216cc3273274fd9554f74f1af365705e8d1eb8a0575548d6fd833e56281bb4"
+    },
+    {
+      "file": "dense_136_148_1_1.jpg",
+      "sha256": "9bb62a8e17fea89629ad5fc13fdc9ab7f477cc88f5bbaeb7620854ef5915123f"
+    },
+    {
+      "file": "dense_136_148_1_2.jpg",
+      "sha256": "20a829bb2063280f0be556902be3e8cf8716a75e340798367a629e902c08d0a4"
+    },
+    {
+      "file": "dense_136_148_1_3.jpg",
+      "sha256": "a3268177f6b6360d1ed8fc6dfb28a6780606c9280422f0cb3dd7022118b61060"
+    },
+    {
+      "file": "0060_00.jpg",
+      "sha256": "81ac7422619cc8c4186242e7eddc24b974e11211c6477d42759e03f22be47fea"
+    },
+    {
+      "file": "0090_00.jpg",
+      "sha256": "ab5486fa8b7873343a2456d31c6256e0bc27850bf1b5a2c493dfeeb505310f93"
+    },
+    {
+      "file": "0091_00.jpg",
+      "sha256": "ee248653123b777bc41093aea2480fa50969860a7341405808753ed8c0ff19ec"
+    },
+    {
+      "file": "0100_00.jpg",
+      "sha256": "550b029c056b757b5c8ccde23c87c04ff3cd3f0cb4ccfaea10cdeeb4d3079218"
+    },
+    {
+      "file": "0118_00.jpg",
+      "sha256": "c75e6b23382887e8cb0c80670822c2c29befba046c94b3eac58a646ef0b3a05a"
+    },
+    {
+      "file": "0122_00.jpg",
+      "sha256": "e27897b9b2a83a850788edbb41ab7a9b7eb0d281b3960fbf736911b6da908068"
+    },
+    {
+      "file": "0124_00.jpg",
+      "sha256": "ad01a1085f8ebbec0507e71eaa8fa602786f56fc73104f6fe6edf85596809f0f"
+    },
+    {
+      "file": "0139_00.jpg",
+      "sha256": "e25f56ee53746bf7fc2667e0c5807368749bba64b7fbc8bdda02402e8037118f"
+    },
+    {
+      "file": "0140_00.jpg",
+      "sha256": "67cbb955a11f40070d2447624d756d91dc3882d87444b8cdf187211bd0150fd6"
+    },
+    {
+      "file": "0142_00.jpg",
+      "sha256": "6cd0c2e3a371e43f918cd478f665cb0342ee20770069d2dcb0421f0396df47cf"
+    },
+    {
+      "file": "0143_00.jpg",
+      "sha256": "7b250a88fb85de5e231cbfed044fd869effb2af66abc1f1b76c0fc31c4b941f3"
+    },
+    {
+      "file": "0170_00.jpg",
+      "sha256": "f7c5ca0ade5de4954a1c8be2d9481c13f52be7d829977d866953d283fb7176fe"
+    }
+  ],
+  "MAX_app_input_performed": false,
+  "MAX_files_added": 0,
+  "existing_checkpoint_classification": "03–10 remain SOURCE_ASSISTED; source-final geometry does not establish teacher operation chronology",
+  "remaining": [
+    "Early shaping before60s",
+    "Exact edge-removal commands and full Cut click cadence",
+    "Exact accepted vertex coordinates and transform mode",
+    "Pivot and path-edit chronology",
+    "MAX reproduction, final effect and rubric acceptance"
+  ],
+  "full_assignment_acceptance": "0/7"
+}

@@ -1,0 +1,256 @@
+{
+  "updated_at": "2026-11-11T13:33:05.037996+08:00",
+  "source_video": "[本机资料路径]",
+  "source_video_sha256": "6abfbf8cd598001c322c5ea2169b3fb51c037d8562e78baec2483567e9ce3527",
+  "review_scope": {
+    "method": "Offline full-frame sampled contact sheets and selected individual full frames; no continuous playback",
+    "reviewed_seconds": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32,
+      34,
+      36,
+      38,
+      40,
+      42,
+      44,
+      46,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      80
+    ],
+    "contact_sheets": [
+      "dense_0_80_2_1.jpg",
+      "dense_0_80_2_2.jpg",
+      "dense_0_80_2_3.jpg",
+      "dense_0_80_2_4.jpg",
+      "dense_0_80_2_5.jpg",
+      "dense_0_80_2_6.jpg",
+      "dense_0_80_2_7.jpg",
+      "dense_48_78_1_1.jpg",
+      "dense_48_78_1_2.jpg",
+      "dense_48_78_1_3.jpg",
+      "dense_48_78_1_4.jpg",
+      "dense_48_78_1_5.jpg",
+      "dense_48_78_1_6.jpg"
+    ],
+    "individual_full_frames": [
+      28,
+      56,
+      67,
+      68,
+      71,
+      73,
+      74
+    ],
+    "focused_intervals_seconds": [
+      [
+        0,
+        80,
+        2
+      ],
+      [
+        48,
+        78,
+        1
+      ]
+    ]
+  },
+  "events": [
+    {
+      "seconds": [
+        0,
+        8,
+        10,
+        20,
+        24,
+        28,
+        34
+      ],
+      "operation": "Plane creation",
+      "observed": "Opening frames show a previous scene and recording UI; by10s the scene is empty. Plane creation is active at20s and the Plane exists by24s. At28s Length53.47cm,Width10.17cm,Length Segs4,Width Segs4,Generate Mapping Coords ON,Real-World Map Size OFF. View inspection follows."
+    },
+    {
+      "seconds": [
+        36,
+        38,
+        42,
+        49,
+        53,
+        54,
+        56,
+        59
+      ],
+      "operation": "Editable Poly and Soft Selection",
+      "observed": "Context menu at36s; Editable Poly appears in the stack by38s. Vertex mode by42s, upper-left corner selected during49–53s and Vertex21 identified at54s. At56s Use Soft Selection ON,Falloff20cm,Pinch0,Bubble0,Affect Backfacing ON; blade still rectangular.",
+      "limits": "Exact conversion menu item not individually verified."
+    },
+    {
+      "seconds": [
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68
+      ],
+      "operation": "Weighted corner deformation",
+      "observed": "During60–62s Vertex21 is dragged, moving nearby weighted vertices and curving the upper blade asymmetrically. Subsequent frames mix selection, pan and zoom. At67s Use Soft Selection is clearly OFF with Vertex21 selected;68s shows the same corner before contour refinement.",
+      "limits": "Do not equate view changes with vertex edits or infer accepted world coordinates from screen displacement."
+    },
+    {
+      "seconds": [
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        80
+      ],
+      "operation": "Direct contour refinement",
+      "observed": "69–70s refine the corner contour.71s clearly shows Vertex22 selected and being dragged.73s identifies Vertex24,74s Vertex23;75s returns to22. The contour is refined by76s, followed by zooming out at77–80s.",
+      "limits": "Selection IDs are not vertex counts.72s selection ID is not individually confirmed; displayed drag deltas are not absolute accepted coordinates."
+    }
+  ],
+  "limits": [
+    "Exact accepted coordinates remain SOURCE_ASSISTED in stage03; source geometry does not replay teacher chronology.",
+    "No MAX edits or continuous playback verification performed."
+  ],
+  "evidence_files": [
+    {
+      "file": "dense_0_80_2_1.jpg",
+      "sha256": "ae114377a29829aeee2a011037f3fd4e5fc6565d6b91c4043399c8dfe2d3417f"
+    },
+    {
+      "file": "dense_0_80_2_2.jpg",
+      "sha256": "68818b75c5949b7ab27806ff4b953a26f76a5c91b4cfa8ade906f85d5847a34d"
+    },
+    {
+      "file": "dense_0_80_2_3.jpg",
+      "sha256": "0fb9b9930978a88066bf989314327b48c274c923c883b5c8ecb58b1a261cbfee"
+    },
+    {
+      "file": "dense_0_80_2_4.jpg",
+      "sha256": "6b92e9f72513e6059fe8cc928352f0f9f94a50bc7a9a27c19653a71a79d8b972"
+    },
+    {
+      "file": "dense_0_80_2_5.jpg",
+      "sha256": "911e686dae00d949b11f288577a783693b6f5faca6287bfd19af5cfa083a443f"
+    },
+    {
+      "file": "dense_0_80_2_6.jpg",
+      "sha256": "7bd9f26cee7167c2816a6ca993c0211b5615a7e7fa5ad725bd7e8db6778617c5"
+    },
+    {
+      "file": "dense_0_80_2_7.jpg",
+      "sha256": "64c717e9a9e31c8c619a3f25bfa9614645f7046802f7f50c505f26de599e1ac2"
+    },
+    {
+      "file": "dense_48_78_1_1.jpg",
+      "sha256": "8d189a63d907da5e3e4999de05841f7621b61f444e28c393d3885bb1fa5c1fd9"
+    },
+    {
+      "file": "dense_48_78_1_2.jpg",
+      "sha256": "f9946de008b827e7869d39110ae7e952698bd24c15a7eaa6c78d173405aa350b"
+    },
+    {
+      "file": "dense_48_78_1_3.jpg",
+      "sha256": "fd2c1c624826fe71ca317e1b11462e88373067ce33a8f26baabaf155f468fe13"
+    },
+    {
+      "file": "dense_48_78_1_4.jpg",
+      "sha256": "6b4df43b0417ea15602e01cb7937f14c6ce84aa28c9e36f569853b23624941c0"
+    },
+    {
+      "file": "dense_48_78_1_5.jpg",
+      "sha256": "9c9e888f3707f15f4941fc8bcaf174ca70c9d96a8d5097202fc52e0b81da787d"
+    },
+    {
+      "file": "dense_48_78_1_6.jpg",
+      "sha256": "74e1afaad86d7739152e1549f60256a49964003c71119cf5ce58325fd1eb879d"
+    },
+    {
+      "file": "0028_00.jpg",
+      "sha256": "9ac17c6a649f2357bd5abd70d11d7fd212403062b495c4977b1589c31e011e20"
+    },
+    {
+      "file": "0056_00.jpg",
+      "sha256": "89e2552697b5ab02283de13bab6e714178038a0caa13f5da03fd314c1742cd73"
+    },
+    {
+      "file": "0067_00.jpg",
+      "sha256": "08310082f2e93815d2eb173436dde32fdbf326f8cc35b601ae4668cb7f56133c"
+    },
+    {
+      "file": "0068_00.jpg",
+      "sha256": "1ce51ee6094fd4675cca25e0e561d96515d7bb1094fc59f8d6ec3c38221bc57f"
+    },
+    {
+      "file": "0071_00.jpg",
+      "sha256": "56909fabbbc0de2660365554fa3cdf7a0d909f841320c8be563460064124fbe0"
+    },
+    {
+      "file": "0073_00.jpg",
+      "sha256": "bd48f2021171ac033286742fad738e1dc3e25a59138a975d717bd0710c871d34"
+    },
+    {
+      "file": "0074_00.jpg",
+      "sha256": "8380b60bb9d745357f1a637e6675cf3ec562fe2ca65af88d1180adb19c4a2c73"
+    }
+  ],
+  "MAX_app_input_performed": false,
+  "new_MAX_files": 0,
+  "checkpoint_status": "01–18 unchanged;03–10 retain SOURCE_ASSISTED",
+  "full_assignment_acceptance": "0/7"
+}

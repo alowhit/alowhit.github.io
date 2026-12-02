@@ -1,0 +1,428 @@
+{
+  "checked_at": "2026-11-11T14:56:44.651070+08:00",
+  "source": {
+    "course": "course07",
+    "name": "11月5日教学4.mp4",
+    "sha256": "9960a4f43c1157f81a0815addb3e068ef3e07e9466862e550eb85f0e67393411",
+    "duration_seconds": 1946.86
+  },
+  "method": "Full-frame survey sheets and parameter/timeline crops inspected. Key source frames retained. Sampled images, not continuous playback.",
+  "survey_groups": {
+    "phase_survey": [
+      420,
+      450,
+      480,
+      510,
+      540,
+      570,
+      600,
+      630,
+      660,
+      690,
+      720,
+      750,
+      780,
+      810,
+      840,
+      870,
+      900,
+      930,
+      960,
+      990,
+      1020
+    ],
+    "phase_later": [
+      1050,
+      1080,
+      1110,
+      1140,
+      1170,
+      1200,
+      1230,
+      1260,
+      1290,
+      1320,
+      1350,
+      1380,
+      1410,
+      1440,
+      1470,
+      1500,
+      1530
+    ],
+    "smoke_detail": [
+      430,
+      435,
+      440,
+      445,
+      450,
+      455,
+      460,
+      465,
+      470,
+      475,
+      480,
+      485,
+      490,
+      495,
+      500
+    ],
+    "noise_detail": [
+      590,
+      595,
+      600,
+      605,
+      610,
+      615,
+      620,
+      625,
+      630,
+      635,
+      640,
+      645,
+      650,
+      655,
+      660
+    ],
+    "smoke_keys": [
+      505,
+      510,
+      515,
+      520,
+      525,
+      530,
+      535,
+      540,
+      545,
+      550,
+      555,
+      560,
+      565,
+      570,
+      575,
+      580,
+      585
+    ],
+    "noise_keys": [
+      1025,
+      1030,
+      1035,
+      1040,
+      1045,
+      1050,
+      1055,
+      1060,
+      1065,
+      1070,
+      1075,
+      1080,
+      1085
+    ],
+    "phase_key_edges": [
+      552,
+      553,
+      554,
+      555,
+      556,
+      557,
+      558,
+      559,
+      560,
+      561,
+      562,
+      563,
+      1040,
+      1041,
+      1042,
+      1043,
+      1044,
+      1045,
+      1046,
+      1047,
+      1048
+    ]
+  },
+  "unique_survey_timestamps": 105,
+  "key_full_frames": 18,
+  "observations": [
+    {
+      "seconds": 430,
+      "node": "Smoke #39",
+      "scene_frame": 69,
+      "visible_values": {
+        "Size": 101.6,
+        "Phase": 0,
+        "Iterations": 5,
+        "Exponent": 1.5,
+        "Coordinates": "Object XYZ"
+      },
+      "explanation": "创建后的早期状态，尚未改成后续 Explicit Map Channel 和 Size0.2。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course07_0430.png",
+      "sha256": "b2e617456e981f87ed5d36de646739920e24852da6542052a2077e07b1bc4326"
+    },
+    {
+      "seconds": 460,
+      "node": "Smoke #39",
+      "scene_frame": 69,
+      "visible_values": {
+        "Size": 0.5,
+        "Phase": 0,
+        "Coordinates": "Explicit Map Channel"
+      },
+      "explanation": "Size0.5为试调值；后续继续修改。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course07_0460.png",
+      "sha256": "41e3e38d677999cb5aed8a242cfe6d2ae3a2c4b8578c8b22a0caa56a2c6efd91"
+    },
+    {
+      "seconds": 480,
+      "node": "Smoke #39",
+      "scene_frame": 69,
+      "visible_values": {
+        "Size": 0.2,
+        "Phase": 0,
+        "Iterations": 5,
+        "Exponent": 1.5
+      },
+      "explanation": "Size改为0.2；此时Phase仍为0，不等于保存轨道在第69帧的值。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course07_0480.png",
+      "sha256": "5ceced5fb1cc13ca0ae47b1344a9ff7f04c1a2de88c4c455970bf987894676c9"
+    },
+    {
+      "seconds": 515,
+      "node": "Composite #38",
+      "scene_frame": 69,
+      "visible_values": {
+        "Layer3": "Multiply",
+        "Layer3 Opacity": 70,
+        "Layer2": "Overlay",
+        "Layer1": "Normal"
+      },
+      "explanation": "Smoke所在第三层已显示Multiply、Opacity70；这是该时刻的源片设置。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course07_0515.png",
+      "sha256": "9c622b4f6916ab36072be1bd756302c4db603d6877afda5c3fffaf4c4781aadd"
+    },
+    {
+      "seconds": 552,
+      "node": "Smoke #39",
+      "scene_frame": 100,
+      "visible_values": {
+        "Phase": 0,
+        "Auto Key": true
+      },
+      "explanation": "已移到第100帧并打开Auto Key，尚未改Phase。不能将这个0当作保存终点。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course07_0552.png",
+      "sha256": "7887f06a1b715a692054a03f360f4cf5f9b645fdf61a7ddfde2b061eff3afd75"
+    },
+    {
+      "seconds": 559,
+      "node": "Smoke #39",
+      "scene_frame": 100,
+      "visible_values": {
+        "Phase": 0.5,
+        "Auto Key": true
+      },
+      "explanation": "Phase输入0.5，字段显示关键帧标记。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course07_0559.png",
+      "sha256": "bd250c3cd841c564d8d68011a38680ee8b45775f69332799821c3eb45ce73cb7"
+    },
+    {
+      "seconds": 562,
+      "node": "Smoke #39",
+      "scene_frame": 100,
+      "visible_values": {
+        "Phase": 0.5,
+        "Auto Key": false
+      },
+      "explanation": "关闭Auto Key后仍显示Phase0.5，与保存控制器终点一致。未直接抽到Smoke第0帧起点。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course07_0562.png",
+      "sha256": "b0a23614b01f87f42f08a5486ea0c67a28803eca6fe5be6f1841a7ee0e056cc3"
+    },
+    {
+      "seconds": 610,
+      "node": "Noise #40",
+      "scene_frame": 100,
+      "visible_values": {
+        "Size": 0.2,
+        "Phase": 0,
+        "Noise Type": "Fractal",
+        "Levels": 3,
+        "Coordinates": "Explicit Map Channel"
+      },
+      "explanation": "从Regular切到Fractal；此阶段Levels3，随后提高到4。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course07_0610.png",
+      "sha256": "2b168c58ca32196481b4dea39426b710dd0e64641f4b76f316544028c34719a4"
+    },
+    {
+      "seconds": 625,
+      "node": "Noise #40",
+      "scene_frame": 100,
+      "visible_values": {
+        "Size": 0.2,
+        "Phase": 0,
+        "Noise Type": "Fractal",
+        "Levels": 3
+      },
+      "explanation": "早期细节设置仍为Levels3；与保存态Levels4不同。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course07_0625.png",
+      "sha256": "a8c84bb06dfd15019e719f9c8d6634fb7cb9cd24697460586548ec8051f0a494"
+    },
+    {
+      "seconds": 1035,
+      "node": "Noise #40",
+      "scene_frame": 100,
+      "visible_values": {
+        "Size": 0.2,
+        "Phase": 0,
+        "Noise Type": "Fractal",
+        "Levels": 4
+      },
+      "explanation": "后续阶段已显示Levels4，Phase尚未打成1。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course07_1035.png",
+      "sha256": "141e9abc88549fed418878704f391e9468af65aa599cfca591d263da4c27d5de"
+    },
+    {
+      "seconds": 1045,
+      "node": "Noise #40",
+      "scene_frame": 100,
+      "visible_values": {
+        "Phase": 0,
+        "Auto Key": true
+      },
+      "explanation": "这是第100帧、Phase0的设置前画面，不是第0帧起点。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course07_1045.png",
+      "sha256": "09eb74e753d65eab6a2eee910cf55c2ae7a3bb4aae36fdf20731195c0804c074"
+    },
+    {
+      "seconds": 1047,
+      "node": "Noise #40",
+      "scene_frame": 100,
+      "visible_values": {
+        "Phase": 1,
+        "Auto Key": true
+      },
+      "explanation": "第100帧将Phase设为1。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course07_1047.png",
+      "sha256": "3386931c028def279a328c6737f3e4c5a204f172ec3f22ed87bce9ae6178af5a"
+    },
+    {
+      "seconds": 1048,
+      "node": "Noise #40",
+      "scene_frame": 100,
+      "visible_values": {
+        "Phase": 1,
+        "Auto Key": true
+      },
+      "explanation": "下一秒仍为Phase1；随后拖动时间轴查看变化。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course07_1048.png",
+      "sha256": "727ea0732a09ec23581d2a2ec42f1eefb6ac79833fe3a0a1025bc7134a7431af"
+    },
+    {
+      "seconds": 1050,
+      "node": "Noise #40",
+      "scene_frame": 16,
+      "visible_values": {
+        "Phase": 0.16,
+        "Auto Key": true
+      },
+      "explanation": "与保存0→1线性轨道在第16帧的0.16一致。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course07_1050.png",
+      "sha256": "afc21158d2703416948ca3f39cce5b84976bbabddf957205c014eb3dd645ac18"
+    },
+    {
+      "seconds": 1055,
+      "node": "Noise #40",
+      "scene_frame": 48,
+      "visible_values": {
+        "Phase": 0.47,
+        "Auto Key": true
+      },
+      "explanation": "拖动中时间控件显示48，Phase显示0.47；与保存线性轨道第48帧0.48不一致。差异原因未判定，不擅自归因于刷新延迟或错误关键帧。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course07_1055.png",
+      "sha256": "45f2e685838939584f335495ee89cfa75c729fac99f64984ba3283a9b4440fd7"
+    },
+    {
+      "seconds": 1060,
+      "node": "Noise #40",
+      "scene_frame": 85,
+      "visible_values": {
+        "Phase": 0.85,
+        "Auto Key": true
+      },
+      "explanation": "与保存线性轨道第85帧的0.85一致。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course07_1060.png",
+      "sha256": "41865ecc2a9d4bedf89d84a15dd1b6ea9e314c313581fe5236541bdcbddce900"
+    },
+    {
+      "seconds": 1065,
+      "node": "Noise #40",
+      "scene_frame": 100,
+      "visible_values": {
+        "Phase": 1,
+        "Auto Key": false
+      },
+      "explanation": "回到第100帧并关闭Auto Key，Phase仍为1。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course07_1065.png",
+      "sha256": "4eb29dc6e5eb1ab284455fc108920258d7e80b1aeaa425abd733c9046136e882"
+    },
+    {
+      "seconds": 1080,
+      "node": "Noise #40",
+      "scene_frame": 100,
+      "visible_values": {
+        "Phase": 1,
+        "Size": 0.2,
+        "Noise Type": "Fractal",
+        "Levels": 4,
+        "Auto Key": false
+      },
+      "explanation": "后续再次显示终点1、Size0.2、Levels4；不代表完整成片验收。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course07_1080.png",
+      "sha256": "b87272c2288471a4002587664da1ac72060de25117fb856fbf60d81aa5bfda57"
+    }
+  ],
+  "controller_record": {
+    "file": "/classroom/course-assets/water-phase-followup/Source_Phase_Readback.json",
+    "sha256": "4e47eed9b4517b5b2b1acc13ce79404835ad5516d25cffa6e20635ffbad15538"
+  },
+  "saved_keys": {
+    "Smoke39": {
+      "0f": 0,
+      "100f": 0.5,
+      "tangents": "linear/linear"
+    },
+    "Noise40": {
+      "0f": 0,
+      "100f": 1,
+      "tangents": "linear/linear"
+    }
+  },
+  "scope_limits": [
+    "Both saved frame0 values and tangent types are SOURCE_ASSISTED; this sample set does not directly show their frame0 source UI.",
+    "Pre-edit frame100 Phase0 is not a saved endpoint. Noise1055s/frame48 Phase0.47 differs from saved linear0.48; cause unknown.",
+    "Current Rain04 binding/controller readback and full final visual acceptance remain pending.",
+    "No MAX application observation/input, new MAX files, continuous playback or publication."
+  ],
+  "MAX_app_input_performed": false,
+  "new_MAX_files": 0,
+  "continuous_playback_verified": false,
+  "published": false,
+  "full_assignment_acceptance": "0/7"
+}

@@ -1,0 +1,1113 @@
+{
+  "checked_at": "2026-11-11T14:23:46.098129+08:00",
+  "source": {
+    "course": "course04",
+    "name": "11月5日教学1.mp4",
+    "sha256": "0448d3a0ea40ef581ca453ca29ccbe8741215ea24b8e6ef93ad1e01e8e6ce767",
+    "duration_seconds": 1454.1
+  },
+  "method": "Offline timestamped source-video panels and selected full frames; no continuous playback or live MAX inspection. Duplicate timestamps deduplicated across sampling groups.",
+  "survey_groups": {
+    "cellgray_times": [
+      850,
+      853,
+      856,
+      859,
+      862,
+      865,
+      868,
+      871,
+      874,
+      877,
+      880,
+      883,
+      886,
+      889,
+      892,
+      895,
+      898,
+      901,
+      904,
+      907,
+      910,
+      913
+    ],
+    "flagsclose_times": [
+      202,
+      203,
+      205,
+      206,
+      208,
+      209,
+      211,
+      212,
+      214,
+      215,
+      217,
+      218,
+      220,
+      221,
+      223,
+      224,
+      226,
+      227,
+      229,
+      230,
+      232,
+      233,
+      235,
+      236,
+      238,
+      239
+    ],
+    "grayclose_times": [
+      1262,
+      1263,
+      1264,
+      1265,
+      1266,
+      1267,
+      1268,
+      1269,
+      1270,
+      1271,
+      1272,
+      1273,
+      1274,
+      1275,
+      1276,
+      1277,
+      1278,
+      1279,
+      1280,
+      1281,
+      1282,
+      1283,
+      1284,
+      1285,
+      1286,
+      1287,
+      1288
+    ],
+    "grayend_times": [
+      1289,
+      1290,
+      1291,
+      1292,
+      1293,
+      1294,
+      1295,
+      1296,
+      1297,
+      1298,
+      1299,
+      1300
+    ],
+    "late_times": [
+      1265,
+      1275,
+      1285,
+      1295,
+      1305,
+      1315,
+      1325,
+      1335,
+      1345,
+      1355,
+      1365,
+      1375,
+      1385,
+      1395,
+      1405,
+      1415,
+      1425,
+      1435,
+      1445
+    ],
+    "ramp14_times": [
+      1060,
+      1063,
+      1066,
+      1069,
+      1072,
+      1075,
+      1078,
+      1081,
+      1084,
+      1087,
+      1090,
+      1093,
+      1096,
+      1099,
+      1102,
+      1105,
+      1108,
+      1111,
+      1114,
+      1117,
+      1120,
+      1123,
+      1126,
+      1129,
+      1132,
+      1135,
+      1138
+    ],
+    "ramp6_times": [
+      150,
+      153,
+      156,
+      159,
+      162,
+      165,
+      168,
+      171,
+      174,
+      177,
+      180,
+      183,
+      186,
+      189,
+      192,
+      195,
+      198,
+      201,
+      204,
+      207,
+      210,
+      213,
+      216,
+      219,
+      222,
+      225,
+      228,
+      231,
+      234,
+      237,
+      240,
+      243,
+      246,
+      249,
+      252,
+      255,
+      258,
+      261,
+      264,
+      267,
+      270,
+      273,
+      276
+    ],
+    "waveclose_times": [
+      1380,
+      1382,
+      1384,
+      1386,
+      1388,
+      1390,
+      1392,
+      1394,
+      1396,
+      1398,
+      1400,
+      1402,
+      1404,
+      1406,
+      1408,
+      1410,
+      1412,
+      1414,
+      1416,
+      1418,
+      1420
+    ]
+  },
+  "survey_times": [
+    150,
+    153,
+    156,
+    159,
+    162,
+    165,
+    168,
+    171,
+    174,
+    177,
+    180,
+    183,
+    186,
+    189,
+    192,
+    195,
+    198,
+    201,
+    202,
+    203,
+    204,
+    205,
+    206,
+    207,
+    208,
+    209,
+    210,
+    211,
+    212,
+    213,
+    214,
+    215,
+    216,
+    217,
+    218,
+    219,
+    220,
+    221,
+    222,
+    223,
+    224,
+    225,
+    226,
+    227,
+    228,
+    229,
+    230,
+    231,
+    232,
+    233,
+    234,
+    235,
+    236,
+    237,
+    238,
+    239,
+    240,
+    243,
+    246,
+    249,
+    252,
+    255,
+    258,
+    261,
+    264,
+    267,
+    270,
+    273,
+    276,
+    850,
+    853,
+    856,
+    859,
+    862,
+    865,
+    868,
+    871,
+    874,
+    877,
+    880,
+    883,
+    886,
+    889,
+    892,
+    895,
+    898,
+    901,
+    904,
+    907,
+    910,
+    913,
+    1060,
+    1063,
+    1066,
+    1069,
+    1072,
+    1075,
+    1078,
+    1081,
+    1084,
+    1087,
+    1090,
+    1093,
+    1096,
+    1099,
+    1102,
+    1105,
+    1108,
+    1111,
+    1114,
+    1117,
+    1120,
+    1123,
+    1126,
+    1129,
+    1132,
+    1135,
+    1138,
+    1262,
+    1263,
+    1264,
+    1265,
+    1266,
+    1267,
+    1268,
+    1269,
+    1270,
+    1271,
+    1272,
+    1273,
+    1274,
+    1275,
+    1276,
+    1277,
+    1278,
+    1279,
+    1280,
+    1281,
+    1282,
+    1283,
+    1284,
+    1285,
+    1286,
+    1287,
+    1288,
+    1289,
+    1290,
+    1291,
+    1292,
+    1293,
+    1294,
+    1295,
+    1296,
+    1297,
+    1298,
+    1299,
+    1300,
+    1305,
+    1315,
+    1325,
+    1335,
+    1345,
+    1355,
+    1365,
+    1375,
+    1380,
+    1382,
+    1384,
+    1385,
+    1386,
+    1388,
+    1390,
+    1392,
+    1394,
+    1395,
+    1396,
+    1398,
+    1400,
+    1402,
+    1404,
+    1405,
+    1406,
+    1408,
+    1410,
+    1412,
+    1414,
+    1415,
+    1416,
+    1418,
+    1420,
+    1425,
+    1435,
+    1445
+  ],
+  "unique_survey_timestamps": 193,
+  "key_full_frames": 34,
+  "observations": [
+    {
+      "seconds": 208,
+      "node": "Gradient Ramp #6",
+      "visible_values": {
+        "Selected Position": 6,
+        "RGB": [
+          0,
+          0,
+          0
+        ]
+      },
+      "explanation": "仅证明此刻选中的色标；不能把不同时刻的读数拼成已核实的最终整条渐变。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course04_0208.png",
+      "sha256": "f61fe8d8a0eecb0ea6c89bda467a19c7e0beecf8dbc52969f654fae483cd4a95"
+    },
+    {
+      "seconds": 209,
+      "node": "Gradient Ramp #6",
+      "visible_values": {
+        "Selected Position": 11,
+        "RGB": [
+          255,
+          255,
+          255
+        ]
+      },
+      "explanation": "仅证明此刻选中的色标；不能把不同时刻的读数拼成已核实的最终整条渐变。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course04_0209.png",
+      "sha256": "3353b75079ee3ac6704247694ae693472b38173657c1ae8959299752cf6829ac"
+    },
+    {
+      "seconds": 212,
+      "node": "Gradient Ramp #6",
+      "visible_values": {
+        "Selected Position": 17,
+        "RGB": [
+          0,
+          0,
+          0
+        ]
+      },
+      "explanation": "仅证明此刻选中的色标；不能把不同时刻的读数拼成已核实的最终整条渐变。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course04_0212.png",
+      "sha256": "5054a9f93b796dcc57b5be93a242fa2c4699512011421b3d73510b0af1302aaf"
+    },
+    {
+      "seconds": 214,
+      "node": "Gradient Ramp #6",
+      "visible_values": {
+        "Selected Position": 23,
+        "RGB": [
+          255,
+          255,
+          255
+        ]
+      },
+      "explanation": "仅证明此刻选中的色标；不能把不同时刻的读数拼成已核实的最终整条渐变。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course04_0214.png",
+      "sha256": "e044e28b0c6a31db3af39a7327f1439e78af8639218eee3cb8325f1a7c12bd8f"
+    },
+    {
+      "seconds": 215,
+      "node": "Gradient Ramp #6",
+      "visible_values": {
+        "Selected Position": 34,
+        "RGB": [
+          255,
+          255,
+          255
+        ]
+      },
+      "explanation": "仅证明此刻选中的色标；不能把不同时刻的读数拼成已核实的最终整条渐变。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course04_0215.png",
+      "sha256": "85a72baa7bd963cead7937b25728a422fd85730f8820368580b5f2f171efb7d6"
+    },
+    {
+      "seconds": 218,
+      "node": "Gradient Ramp #6",
+      "visible_values": {
+        "Selected Position": 41,
+        "RGB": [
+          0,
+          0,
+          0
+        ]
+      },
+      "explanation": "仅证明此刻选中的色标；不能把不同时刻的读数拼成已核实的最终整条渐变。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course04_0218.png",
+      "sha256": "28d0b06bbb752ac931d2f5d262fae029cf35053672875fa4274c0bae42ee9c17"
+    },
+    {
+      "seconds": 220,
+      "node": "Gradient Ramp #6",
+      "visible_values": {
+        "Selected Position": 48,
+        "RGB": [
+          255,
+          255,
+          255
+        ]
+      },
+      "explanation": "仅证明此刻选中的色标；不能把不同时刻的读数拼成已核实的最终整条渐变。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course04_0220.png",
+      "sha256": "b492c32cdc0cf31deb9be32f761ae0fe63fbe70d0971b430a1f28a44bb23b7a0"
+    },
+    {
+      "seconds": 223,
+      "node": "Gradient Ramp #6",
+      "visible_values": {
+        "Selected Position": 55,
+        "RGB": [
+          0,
+          0,
+          0
+        ]
+      },
+      "explanation": "仅证明此刻选中的色标；不能把不同时刻的读数拼成已核实的最终整条渐变。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course04_0223.png",
+      "sha256": "293a83ae0801819a299671b8e4862f871c6a5ee40bafb7315633bda60b6095a2"
+    },
+    {
+      "seconds": 226,
+      "node": "Gradient Ramp #6",
+      "visible_values": {
+        "Selected Position": 62,
+        "RGB": [
+          255,
+          255,
+          255
+        ]
+      },
+      "explanation": "仅证明此刻选中的色标；不能把不同时刻的读数拼成已核实的最终整条渐变。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course04_0226.png",
+      "sha256": "99ebf0390bf9386ee9ea90ba77341f82c958092834fcb1ddb59ed3090cd78ffe"
+    },
+    {
+      "seconds": 231,
+      "node": "Gradient Ramp #6",
+      "visible_values": {
+        "Selected Position": 75,
+        "RGB": [
+          255,
+          255,
+          255
+        ]
+      },
+      "explanation": "仅证明此刻选中的色标；不能把不同时刻的读数拼成已核实的最终整条渐变。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course04_0231.png",
+      "sha256": "a57d887a59bc615761756eacab9bbd4cabf164b140247fe1de61396d82148cc5"
+    },
+    {
+      "seconds": 234,
+      "node": "Gradient Ramp #6",
+      "visible_values": {
+        "Selected Position": 69,
+        "RGB": [
+          0,
+          0,
+          0
+        ]
+      },
+      "explanation": "仅证明此刻选中的色标；不能把不同时刻的读数拼成已核实的最终整条渐变。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course04_0234.png",
+      "sha256": "8361025fb50449afaf24992c5c84a6e728aa44a1a19d409f67a538f3bb209838"
+    },
+    {
+      "seconds": 239,
+      "node": "Gradient Ramp #6",
+      "visible_values": {
+        "Selected Position": 81,
+        "RGB": [
+          0,
+          0,
+          0
+        ]
+      },
+      "explanation": "仅证明此刻选中的色标；不能把不同时刻的读数拼成已核实的最终整条渐变。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course04_0239.png",
+      "sha256": "8fe6395c76ad99f49a1b3e7fbe932b536d334afacaafbe54d922c84dc0d62d2a"
+    },
+    {
+      "seconds": 240,
+      "node": "Gradient Ramp #6",
+      "visible_values": {
+        "Selected Position": 94,
+        "RGB": [
+          0,
+          0,
+          0
+        ]
+      },
+      "explanation": "仅证明此刻选中的色标；不能把不同时刻的读数拼成已核实的最终整条渐变。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course04_0240.png",
+      "sha256": "397edeeb6899bba66982cf407440bb2f7bfa51ff9106c22462f50437b97e8645"
+    },
+    {
+      "seconds": 246,
+      "node": "Gradient Ramp #6",
+      "visible_values": {
+        "Selected Position": 88,
+        "RGB": [
+          255,
+          255,
+          255
+        ]
+      },
+      "explanation": "仅证明此刻选中的色标；不能把不同时刻的读数拼成已核实的最终整条渐变。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course04_0246.png",
+      "sha256": "9e9a0099a74af0e1f577d356d726bd0c727355f75167a9775e162099f51c9957"
+    },
+    {
+      "seconds": 264,
+      "node": "Gradient Ramp #6",
+      "visible_values": {
+        "Noise Amount": 0.1,
+        "Noise Size": 1,
+        "Noise Type": "Regular"
+      },
+      "explanation": "构建过程中的中间设置，后段还有修改。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course04_0264.png",
+      "sha256": "42eec17556b4daab8971b1fd1686dc94e080f0f0217fb618109169417867747c"
+    },
+    {
+      "seconds": 1102,
+      "node": "Gradient Ramp #14",
+      "visible_values": {
+        "Gradient Type": "Radial",
+        "Interpolation": "Linear",
+        "Selected Position": 0,
+        "RGB": [
+          0,
+          0,
+          0
+        ],
+        "Noise Amount": 0.02,
+        "Noise Size": 5,
+        "Noise Type": "Fractal",
+        "Levels": 4
+      },
+      "explanation": "此时是#14，尚为Linear；未枚举全部色标。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course04_1102.png",
+      "sha256": "e0c3f450d207418f7789a72d63ffd68b6b8e98c149dda672cc2d0b1e04cd9673"
+    },
+    {
+      "seconds": 1335,
+      "node": "Gradient Ramp #14",
+      "visible_values": {
+        "Interpolation": "Ease In/Out",
+        "Noise Amount": 0.02,
+        "Noise Size": 5,
+        "Noise Type": "Fractal",
+        "Levels": 4
+      },
+      "explanation": "后段#14已经改为Ease In/Out。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course04_1335.png",
+      "sha256": "cf9de2da2b729210c6208275bfc4d627e5ca5b1c4c025ad3989c2a19f5c7e5d1"
+    },
+    {
+      "seconds": 1380,
+      "node": "Gradient Ramp #6",
+      "visible_values": {
+        "Interpolation": "Linear",
+        "Noise Amount": 0.02,
+        "Noise Size": 5,
+        "Noise Type": "Fractal",
+        "Levels": 4
+      },
+      "explanation": "此刻节点标题是#6，原有23:00记录正确；不能与更早的#14面板混用。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course04_1380.png",
+      "sha256": "b020cca26b03dbf1a0f267529733aaf849a17972187055414d6c3bdf74dad1f6"
+    },
+    {
+      "seconds": 1069,
+      "node": "Composite #12 / Layer 3",
+      "visible_values": {
+        "Blend Mode": "Darken",
+        "Opacity": 100
+      },
+      "explanation": "调试时序中的数值；不代表Opacity动画。后续已有90的独立证据。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course04_1069.png",
+      "sha256": "d32149429fb8ce792b50080722b0d0a2d9ba8a81c983b11286961f844439cdd7"
+    },
+    {
+      "seconds": 1081,
+      "node": "Composite #12 / Layer 3",
+      "visible_values": {
+        "Blend Mode": "Darken",
+        "Opacity": 50
+      },
+      "explanation": "调试时序中的数值；不代表Opacity动画。后续已有90的独立证据。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course04_1081.png",
+      "sha256": "db0e176652581664bbff40d8244ec8f4408bcddcd0d2b72b9acc8cca6034ef64"
+    },
+    {
+      "seconds": 1084,
+      "node": "Composite #12 / Layer 3",
+      "visible_values": {
+        "Blend Mode": "Darken",
+        "Opacity": 80
+      },
+      "explanation": "调试时序中的数值；不代表Opacity动画。后续已有90的独立证据。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course04_1084.png",
+      "sha256": "99a079b5c1d18fed0991206734f59cc49a818bd5682d123a6e40914f133e5ba9"
+    },
+    {
+      "seconds": 1138,
+      "node": "Composite #12 / Layer 3",
+      "visible_values": {
+        "Blend Mode": "Darken",
+        "Opacity": 30
+      },
+      "explanation": "调试时序中的数值；不代表Opacity动画。后续已有90的独立证据。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course04_1138.png",
+      "sha256": "63694662d40b39cc9de1386f6ad609372f5cadd0f3633e2518f4495c5373b3e4"
+    },
+    {
+      "seconds": 1264,
+      "node": "Cellular #11 / Division Color 1",
+      "visible_values": {
+        "Scene RGB": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "Display RGB": [
+          186,
+          186,
+          186
+        ],
+        "Hex": "BABABA"
+      },
+      "explanation": "两个颜色列使用不同表示，不能直接交换。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course04_1264.png",
+      "sha256": "3ed91d737672c0fd66cadd246262c6f488d29a58c72f19dd2cae42455bb1fba0"
+    },
+    {
+      "seconds": 1284,
+      "node": "Cellular #11 / Division Color 1",
+      "visible_values": {
+        "Scene RGB": [
+          0.235,
+          0.235,
+          0.235
+        ],
+        "Display RGB": [
+          132,
+          132,
+          132
+        ],
+        "Hex": "848484",
+        "Pointer": "Cancel"
+      },
+      "explanation": "第一次试调。后续恢复旧值并重新打开，不能采用132作为已接受值。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course04_1284.png",
+      "sha256": "2a8c232d234f09830adc93bc2940a1bf43c921b4879ff30f49ab023db1407968"
+    },
+    {
+      "seconds": 1286,
+      "node": "Cellular #11 / Division Color 1",
+      "visible_values": {
+        "Scene RGB": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "Display RGB": [
+          186,
+          186,
+          186
+        ],
+        "Hex": "BABABA"
+      },
+      "explanation": "重新打开后恢复旧值，支持上一轮试调已取消的时序判断。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course04_1286.png",
+      "sha256": "afd142746157bb2ffc132806a19c9dd892d933da9ab5273ee475a98e4d849ad7"
+    },
+    {
+      "seconds": 1290,
+      "node": "Cellular #11 / Division Color 1",
+      "visible_values": {
+        "Scene RGB": [
+          0.399,
+          0.399,
+          0.399
+        ],
+        "Display RGB": [
+          168,
+          168,
+          168
+        ],
+        "Hex": "A8A8A8"
+      },
+      "explanation": "本轮最后一个清楚可读的颜色窗口。Scene读数有显示精度限制；不是Display168直接写入MAX颜色值的指令。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course04_1290.png",
+      "sha256": "426a8aa0df233eec8925d724d5eed55d4f29cbde2020a7c71f8660e4b1556426"
+    },
+    {
+      "seconds": 1291,
+      "node": "Cellular #11",
+      "visible_values": {
+        "Color Dialog": "Closed"
+      },
+      "explanation": "窗口已关闭；沿用上一帧数值属于INFERRED，尚未独立读回确认。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course04_1291.png",
+      "sha256": "eefe723f2df23d4c02b6b47e0e43a5e32b09748d95c0d584a17a0a90424cad72"
+    },
+    {
+      "seconds": 1386,
+      "node": "Waves #4",
+      "visible_values": {
+        "Source": "Object XYZ",
+        "Wave Sets": 3,
+        "Wave Radius": 0.5,
+        "Wave Length Max": 20,
+        "Wave Length Min": 20,
+        "Amplitude": 1,
+        "Distribution": "3D",
+        "Random Seed": 30159,
+        "Color 1": "White",
+        "Color 2": "Black",
+        "Phase": 0
+      },
+      "explanation": "基础分支#4，与先前#9不同。可见Phase被编辑，但尚无关键帧动画证据。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course04_1386.png",
+      "sha256": "6544ece002d902e0224e05d1a7e4605e0c156331bfa2afe855aba6ba4c0c176b"
+    },
+    {
+      "seconds": 1400,
+      "node": "Waves #4",
+      "visible_values": {
+        "Source": "Object XYZ",
+        "Wave Sets": 3,
+        "Wave Radius": 0.5,
+        "Wave Length Max": 20,
+        "Wave Length Min": 20,
+        "Amplitude": 1,
+        "Distribution": "3D",
+        "Random Seed": 30159,
+        "Color 1": "White",
+        "Color 2": "Black",
+        "Phase": 0.4
+      },
+      "explanation": "基础分支#4，与先前#9不同。可见Phase被编辑，但尚无关键帧动画证据。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course04_1400.png",
+      "sha256": "fc4e371a96ab3292313d8f821afbbf4cce96a60bf93e28c5774f42bd07bca171"
+    },
+    {
+      "seconds": 1408,
+      "node": "Waves #4",
+      "visible_values": {
+        "Source": "Object XYZ",
+        "Wave Sets": 3,
+        "Wave Radius": 0.5,
+        "Wave Length Max": 20,
+        "Wave Length Min": 20,
+        "Amplitude": 1,
+        "Distribution": "3D",
+        "Random Seed": 30159,
+        "Color 1": "White",
+        "Color 2": "Black",
+        "Phase": 0.5
+      },
+      "explanation": "基础分支#4，与先前#9不同。可见Phase被编辑，但尚无关键帧动画证据。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course04_1408.png",
+      "sha256": "2438f4a02a68f5cac00c2dba207598e2662217edcc179fc0b2ee049c5e9dea32"
+    },
+    {
+      "seconds": 1410,
+      "node": "Swirl #2",
+      "visible_values": {
+        "Color Contrast": 1,
+        "Swirl Intensity": 1.2,
+        "Swirl Amount": 1,
+        "Twist": 20,
+        "Constant Detail": 5,
+        "Center X": -0.5,
+        "Center Y": -0.5,
+        "Base": "White",
+        "Swirl": "Black",
+        "Seed": 76.001
+      },
+      "explanation": "基础分支#2的编辑时序；随后切换到#7的读数不能继续归给#2。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course04_1410.png",
+      "sha256": "348ce0d2c61724556e728017731ae2425a7f18d68d958d130584f50355f3d732"
+    },
+    {
+      "seconds": 1414,
+      "node": "Swirl #2",
+      "visible_values": {
+        "Color Contrast": 1,
+        "Swirl Intensity": 1.2,
+        "Swirl Amount": 1,
+        "Twist": 20,
+        "Constant Detail": 5,
+        "Center X": -0.5,
+        "Center Y": -0.5,
+        "Base": "White",
+        "Swirl": "Black",
+        "Seed": 76.101
+      },
+      "explanation": "基础分支#2的编辑时序；随后切换到#7的读数不能继续归给#2。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course04_1414.png",
+      "sha256": "fdb2614b04f2d11121038e6f17b73589c1c0c0ad1ef70e4af6313801459df78d"
+    },
+    {
+      "seconds": 1415,
+      "node": "Swirl #2",
+      "visible_values": {
+        "Color Contrast": 1,
+        "Swirl Intensity": 1.2,
+        "Swirl Amount": 1,
+        "Twist": 20,
+        "Constant Detail": 5,
+        "Center X": -0.5,
+        "Center Y": -0.5,
+        "Base": "White",
+        "Swirl": "Black",
+        "Seed": 76.601
+      },
+      "explanation": "基础分支#2的编辑时序；随后切换到#7的读数不能继续归给#2。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course04_1415.png",
+      "sha256": "e780fd588a76de78580f8f1ff03de5439d32cd663ce6036e522f721f005ff225"
+    },
+    {
+      "seconds": 1416,
+      "node": "Swirl #2",
+      "visible_values": {
+        "Color Contrast": 1,
+        "Swirl Intensity": 1.2,
+        "Swirl Amount": 1,
+        "Twist": 20,
+        "Constant Detail": 5,
+        "Center X": -0.5,
+        "Center Y": -0.5,
+        "Base": "White",
+        "Swirl": "Black",
+        "Seed": 76.901
+      },
+      "explanation": "基础分支#2的编辑时序；随后切换到#7的读数不能继续归给#2。",
+      "classification": "SOURCE_FRAME_OBSERVATION",
+      "file": "evidence/course04_1416.png",
+      "sha256": "bed7e82de9174fc4a5644d0db118976c19e4493e680f7bbbc37bccd7a57f2b6d"
+    }
+  ],
+  "historical_records": [
+    {
+      "file": "/classroom/course-assets/rain-detail-followup/evidence/Course04_Ripple_Native_Readback.json",
+      "sha256": "af7d847c93e8bea13b4975ce7f8b1231b379ed28bdb3b9215735ff0dffc8acf3",
+      "kind": "Historical native readback; not a new MAX inspection"
+    },
+    {
+      "file": "/classroom/course-assets/rain-detail-followup/evidence/Course05_Ripple_BaseBranch_Native_Readback.json",
+      "sha256": "be88822c52821478269879443587ea95da22f6a3a49fc1b1c346bcb1c667f51d",
+      "kind": "Historical native readback; not a new MAX inspection"
+    }
+  ],
+  "native_comparison": [
+    {
+      "node": "Waves #4",
+      "historical_native": {
+        "numWaveSets": "2",
+        "waveRadius": "2.0",
+        "waveLenMax": "20.0",
+        "waveLenMin": "30.0",
+        "Amplitude": "2.0",
+        "phase": "0.0",
+        "Distribution": "0",
+        "randomSeed": "30161"
+      },
+      "later_source": {
+        "Source": "Object XYZ",
+        "Wave Sets": 3,
+        "Wave Radius": 0.5,
+        "Wave Length Max": 20,
+        "Wave Length Min": 20,
+        "Amplitude": 1,
+        "Distribution": "3D",
+        "Random Seed": 30159,
+        "Color 1": "White",
+        "Color 2": "Black",
+        "Phase": 0.5
+      },
+      "conclusion": "多个参数不同；现有工程仍是SUPPLEMENT，后段原片值尚未应用。"
+    },
+    {
+      "node": "Swirl #2",
+      "historical_native": {
+        "Color_Contrast": "0.5",
+        "Swirl_Intensity": "1.0",
+        "Swirl_Amount": "1.0",
+        "Twist": "2.0",
+        "Constant_Detail": "4",
+        "Center_Position_X": "-0.5",
+        "Center_Position_Y": "-0.5",
+        "Random_Seed": "76.0009994506836"
+      },
+      "later_source": {
+        "Color Contrast": 1,
+        "Swirl Intensity": 1.2,
+        "Swirl Amount": 1,
+        "Twist": 20,
+        "Constant Detail": 5,
+        "Center X": -0.5,
+        "Center Y": -0.5,
+        "Base": "White",
+        "Swirl": "Black",
+        "Seed": 76.901
+      },
+      "conclusion": "Contrast、Intensity、Twist、Detail及后段Seed存在差异；尚未应用。"
+    },
+    {
+      "node": "Cellular #11 / Division Color 1",
+      "historical_native": "(color 128 128 128) [SUPPLEMENT]",
+      "later_source": {
+        "Scene RGB": [
+          0.399,
+          0.399,
+          0.399
+        ],
+        "Display RGB": [
+          168,
+          168,
+          168
+        ]
+      },
+      "conclusion": "原片读数已补充，颜色表示与提交后持续性仍需验证。"
+    },
+    {
+      "node": "Gradient Ramp #6",
+      "historical_native_black_positions": [
+        54.000003814697266,
+        68.0
+      ],
+      "selected_source_black_positions": [
+        [
+          223,
+          55
+        ],
+        [
+          234,
+          69
+        ]
+      ],
+      "conclusion": "存在阶段性数值差异；这些抽样读数不能证明片尾完整渐变。"
+    }
+  ],
+  "pending": [
+    "Gradient6/14 complete final flags, including black29 and endpoint persistence",
+    "Cellular gray committed value and correct native color-space representation",
+    "Waves9 late settings; Gradient16/17 and Composite12 remaining settings",
+    "Native application of observed values after explicit MAX resume; camera/light/geometry/animation matching",
+    "All53lessons and7assignments remain in scope; acceptance0/7"
+  ],
+  "MAX_app_input_performed": false,
+  "new_MAX_files": 0,
+  "continuous_playback_verified": false,
+  "published": false
+}

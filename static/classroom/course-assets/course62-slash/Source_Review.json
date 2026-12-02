@@ -1,0 +1,41 @@
+{
+  "course": "course62",
+  "source": "11月10课堂5.mp4",
+  "source_sha256": "6abfbf8cd598001c322c5ea2169b3fb51c037d8562e78baec2483567e9ce3527",
+  "duration_seconds": 3160.13,
+  "observations": [
+    {
+      "seconds": 63.2,
+      "observation": "检查狭长带状模型及顶点。",
+      "image": "/classroom/course-assets/course62-slash/source_0.jpg.webp"
+    },
+    {
+      "seconds": 632.03,
+      "observation": "编辑空间样条的曲线。",
+      "image": "/classroom/course-assets/course62-slash/source_1.jpg.webp"
+    },
+    {
+      "seconds": 1264.05,
+      "observation": "场景中出现Loft001和环形带状模型。",
+      "image": "/classroom/course-assets/course62-slash/source_2.jpg.webp"
+    },
+    {
+      "seconds": 1896.08,
+      "observation": "Arnold RenderView显示带状程序纹理。",
+      "image": "/classroom/course-assets/course62-slash/source_3.jpg.webp"
+    },
+    {
+      "seconds": 2528.1,
+      "observation": "Gradient Ramp、Falloff、Composite节点可见。",
+      "image": "/classroom/course-assets/course62-slash/source_4.jpg.webp"
+    },
+    {
+      "seconds": 3065.33,
+      "observation": "后段继续调整材质接线与效果；尚未完成独立工程复刻。",
+      "image": "/classroom/course-assets/course62-slash/source_5.jpg.webp"
+    }
+  ],
+  "review_scope": "Six source snapshots; no claim of complete step-by-step parameter verification.",
+  "editable_reproduction": "pending",
+  "final_assignment_pass": false
+}

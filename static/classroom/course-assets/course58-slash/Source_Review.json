@@ -1,0 +1,41 @@
+{
+  "course": "course58",
+  "source": "11月10课堂1.mp4",
+  "source_sha256": "e58f99a7ee471e85369c805424600faaa6238606932f159c7f858f911eaf7877",
+  "duration_seconds": 2441.43,
+  "observations": [
+    {
+      "seconds": 48.83,
+      "observation": "刀模型在四视图中显示，文件标题为Sward.max。",
+      "image": "/classroom/course-assets/course58-slash/source_0.jpg.webp"
+    },
+    {
+      "seconds": 488.29,
+      "observation": "刀的方向与位置发生改变；精确Transform数值待逐段读取。",
+      "image": "/classroom/course-assets/course58-slash/source_1.jpg.webp"
+    },
+    {
+      "seconds": 976.57,
+      "observation": "视口可见Rotate操纵器和时间轴关键帧。",
+      "image": "/classroom/course-assets/course58-slash/source_2.jpg.webp"
+    },
+    {
+      "seconds": 1464.86,
+      "observation": "Perspective中查看刀的运动。",
+      "image": "/classroom/course-assets/course58-slash/source_3.jpg.webp"
+    },
+    {
+      "seconds": 1953.14,
+      "observation": "Curve Editor显示多条Transform曲线及控制点。",
+      "image": "/classroom/course-assets/course58-slash/source_4.jpg.webp"
+    },
+    {
+      "seconds": 2368.19,
+      "observation": "后段继续调整曲线；不能由概览图推断完整关键帧数值。",
+      "image": "/classroom/course-assets/course58-slash/source_5.jpg.webp"
+    }
+  ],
+  "review_scope": "Six source snapshots; no claim of complete step-by-step parameter verification.",
+  "editable_reproduction": "pending",
+  "final_assignment_pass": false
+}

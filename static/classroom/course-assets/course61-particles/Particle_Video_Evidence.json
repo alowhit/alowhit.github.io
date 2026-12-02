@@ -1,0 +1,131 @@
+{
+  "parameters": {
+    "Birth": {
+      "Emit_Start": 26,
+      "Emit_Stop": 48,
+      "Amount_stages42_46": 200,
+      "Amount_stages47_49": 50,
+      "SubframeSampling": true
+    },
+    "PositionObject": {
+      "Emitter": "Sward_Mesh",
+      "Location": "Selected Faces",
+      "InheritEmitterMovement": true,
+      "Multiplier": 10,
+      "Variation": 10,
+      "LockOnEmitter": false,
+      "inferred_face_ids": [
+        8,
+        9,
+        14,
+        17,
+        39,
+        40,
+        42,
+        45
+      ]
+    },
+    "Scale": {
+      "Type": "Relative Successive",
+      "XYZ_percent": 90
+    },
+    "ScaleTest": {
+      "Type": "Scale",
+      "Axis": "Average",
+      "Condition": "Is Less Than",
+      "Value_percent": 10,
+      "destination": "Delete All"
+    },
+    "Star": {
+      "Radius1_cm": 12,
+      "Radius2_cm": 5,
+      "Points": 8,
+      "alternating_outer_tips_scale_XY_percent": 71,
+      "Inset_cm": 1,
+      "center_Z_cm": 1.025,
+      "clone_rotation_Y_degrees": -180,
+      "clone_to": "Element",
+      "final_vertices": 18,
+      "final_faces": 32,
+      "inferred": [
+        "Z22.5 orientation",
+        "equatorial seam selection; WeldThreshold0.01cm"
+      ],
+      "chronology_note": "45 omits four-tip scaling.46 corrects it after collapse; teacher did it before Inset. Grouped commands do not reproduce exact mouse chronology."
+    },
+    "ShapeInstance": {
+      "Scale_percent": 100,
+      "SetScale": true,
+      "AcquireMapping": true,
+      "AcquireMaterial": true
+    },
+    "Rotation": {
+      "Type": "Random3D",
+      "enabled": false
+    },
+    "Spin": {
+      "Rate_degrees_per_second": 720,
+      "Space": "Particle Space",
+      "Axis": [
+        0,
+        0,
+        1
+      ],
+      "Variation": 0,
+      "Divergence": 0
+    },
+    "Material": {
+      "Type": "Arnold Standard Surface",
+      "Emission": 1,
+      "SceneRGB": [
+        1,
+        0.72,
+        0
+      ],
+      "DisplayHex": "FFDC00",
+      "operator": "Material Static",
+      "defaults_supplement": [
+        "Base1",
+        "Specular1",
+        "ShowInViewportFalse"
+      ]
+    }
+  },
+  "source_video": "[本机资料路径]",
+  "video_seconds": [
+    2480,
+    2532,
+    2704,
+    2724,
+    2744,
+    2880,
+    2940,
+    2980,
+    3062,
+    3122,
+    3148,
+    3194,
+    3222,
+    3224,
+    3264,
+    3268,
+    3298,
+    3380,
+    3404,
+    3540,
+    3620,
+    3660,
+    3665,
+    3700
+  ],
+  "review_method": "Dense still-frame/contact-sheet review, not continuous playback",
+  "limitations": [
+    "Exact emitter face IDs inferred",
+    "Exact vertex rotation/weld sequence not fully verified",
+    "Shader base/specular retained defaults because hidden",
+    "Motion/tangents SOURCE_ASSISTED; UV INFERRED",
+    "Intermediate rotation/spin trials not each saved",
+    "No full rubric acceptance"
+  ],
+  "final_assignment_pass": false
+}

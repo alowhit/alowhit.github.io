@@ -1,0 +1,73 @@
+{
+  "video": "[本机资料路径]",
+  "review": "10-second early sampling,20-second UV edit sampling,4-second last-column sampling; final UV line/column measurements; no continuous mouse replay claimed",
+  "events": [
+    {
+      "seconds": [
+        110,
+        160
+      ],
+      "observed": "Open UV editor; right boundary point edits with render preview"
+    },
+    {
+      "seconds": [
+        200,
+        350
+      ],
+      "observed": "Earlier animation frames revisited; left/right UV boundary edits"
+    },
+    {
+      "seconds": [
+        370,
+        890
+      ],
+      "observed": "Successive left/right and interior row-point selections and V moves with repeated renders"
+    },
+    {
+      "seconds": [
+        910,
+        1530
+      ],
+      "observed": "Several interior-row multi-point selections plus boundary edits, repeatedly comparing with blade"
+    },
+    {
+      "seconds": [
+        1540,
+        1660
+      ],
+      "observed": "Late-motion UV refinement and render checks"
+    },
+    {
+      "seconds": [
+        1680
+      ],
+      "observed": "Whole deselected grid with39 rows/5columns; V positions measured for27"
+    },
+    {
+      "seconds": [
+        1692,
+        1704,
+        1712,
+        1716
+      ],
+      "observed": "Internal U columns selected and moved horizontally"
+    },
+    {
+      "seconds": [
+        1728
+      ],
+      "observed": "Final deselected grid; U columns measured for29"
+    }
+  ],
+  "measurement_files": [
+    "/classroom/course-assets/course61-uv/course61_uv_measured.json",
+    "/classroom/course-assets/course61-uv/course61_uv_final_measured.json"
+  ],
+  "classification": "UV INFERRED from raster; script checkpoints and preview SUPPLEMENT; inherited motion and key tangents SOURCE_ASSISTED",
+  "not_claimed": [
+    "Hidden native UV precision",
+    "Exact per-drag chronology",
+    "Complete Course61 material/particle work",
+    "Full assignment acceptance"
+  ]
+}

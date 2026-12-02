@@ -1,0 +1,662 @@
+{
+  "checked_at": "2026-11-11T14:12:07.034491+08:00",
+  "sources": [
+    {
+      "course": "course04",
+      "name": "11月5日教学1.mp4",
+      "sha256": "0448d3a0ea40ef581ca453ca29ccbe8741215ea24b8e6ef93ad1e01e8e6ce767",
+      "duration_seconds": 1454.1
+    },
+    {
+      "course": "course05",
+      "name": "11月5日教学2.mp4",
+      "sha256": "b0de3f9d8e817bb9f4bc494250616ebfc7da69b8a62d104bca4db7ae631f3d38",
+      "duration_seconds": 488.27
+    }
+  ],
+  "method": "78 sampled timestamped panels visually inspected; course04 1254s full frame also inspected. Not continuous video playback, exhaustive frame review, or current MAX observation.",
+  "survey_times": {
+    "course04": [
+      1146,
+      1149,
+      1152,
+      1155,
+      1158,
+      1161,
+      1164,
+      1167,
+      1170,
+      1173,
+      1176,
+      1179,
+      1182,
+      1185,
+      1188,
+      1191,
+      1194,
+      1197,
+      1200,
+      1203,
+      1206,
+      1209,
+      1212,
+      1215,
+      1218,
+      1221,
+      1224,
+      1227,
+      1230,
+      1233,
+      1236,
+      1239,
+      1242,
+      1245,
+      1248,
+      1251,
+      1254,
+      1257,
+      1260
+    ],
+    "course05": [
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      22,
+      24,
+      26,
+      28,
+      32,
+      40,
+      48,
+      56,
+      64,
+      72,
+      80,
+      88,
+      96,
+      104,
+      112,
+      120,
+      128,
+      136,
+      144,
+      152,
+      160,
+      168,
+      176,
+      428,
+      436,
+      444,
+      452,
+      460,
+      468,
+      476,
+      484
+    ]
+  },
+  "survey_count": 78,
+  "observations": [
+    {
+      "course": "course04",
+      "seconds": 1170,
+      "node": "SpFL / Gradient Ramp",
+      "visible_values": {
+        "selected_position": 0,
+        "RGB": [
+          0,
+          0,
+          0
+        ],
+        "Interpolation": "Solid"
+      },
+      "explanation": "此时起点黑色0被选中；尚是Solid插值。",
+      "scope": "Timestamped source-video panel observation; not native reconstruction or final acceptance",
+      "image": "evidence/course04_1170.png",
+      "sha256": "d878cce88f6ac2c9845a1f1abf130d57951bec28e0966365c99ca71cdbdd01d3",
+      "file": "evidence/course04_1170.png"
+    },
+    {
+      "course": "course04",
+      "seconds": 1176,
+      "node": "SpFL / Gradient Ramp",
+      "visible_values": {
+        "selected_position": 19,
+        "RGB": [
+          0,
+          0,
+          0
+        ],
+        "Interpolation": "Solid"
+      },
+      "explanation": "新增或移动的内部黑色色标停在19；不能把这次调节直接认作关键帧动画。",
+      "scope": "Timestamped source-video panel observation; not native reconstruction or final acceptance",
+      "image": "evidence/course04_1176.png",
+      "sha256": "070d1169e82a8c465f2c154ce3b155275e4a12d2a7429a873849eec17e62de1b",
+      "file": "evidence/course04_1176.png"
+    },
+    {
+      "course": "course04",
+      "seconds": 1179,
+      "node": "SpFL / Gradient Ramp",
+      "visible_values": {
+        "selected_position": 21,
+        "RGB": [
+          0,
+          0,
+          0
+        ],
+        "Interpolation": "Solid; dropdown open"
+      },
+      "explanation": "黑色色标已到21；正在打开插值菜单，不能只凭菜单高亮认定已提交。",
+      "scope": "Timestamped source-video panel observation; not native reconstruction or final acceptance",
+      "image": "evidence/course04_1179.png",
+      "sha256": "167f295ea14581f8c7f3ce7a8b96f76c59cc2898f85a27835b870cd92eb499a2",
+      "file": "evidence/course04_1179.png"
+    },
+    {
+      "course": "course04",
+      "seconds": 1182,
+      "node": "SpFL / Gradient Ramp",
+      "visible_values": {
+        "selected_position": 21,
+        "RGB": [
+          0,
+          0,
+          0
+        ],
+        "Interpolation": "Ease In"
+      },
+      "explanation": "菜单已关闭，Ease In可见；这证明黑21确曾出现，但不是后段保持值。",
+      "scope": "Timestamped source-video panel observation; not native reconstruction or final acceptance",
+      "image": "evidence/course04_1182.png",
+      "sha256": "7a1754bbc45c1384e73155a4d64f3d831741433ecbaa861362b33338beeb3d72",
+      "file": "evidence/course04_1182.png"
+    },
+    {
+      "course": "course04",
+      "seconds": 1197,
+      "node": "SpFL / Gradient Ramp",
+      "visible_values": {
+        "selected_position": 24,
+        "RGB": [
+          255,
+          255,
+          255
+        ],
+        "Interpolation": "Ease In"
+      },
+      "explanation": "白色色标24，与现有20:00证据一致。",
+      "scope": "Timestamped source-video panel observation; not native reconstruction or final acceptance",
+      "image": "evidence/course04_1197.png",
+      "sha256": "e9fe0e125af0c4f943f32a00b5b66f46b294ecc639b49f8d3848bf40993708c8",
+      "file": "evidence/course04_1197.png"
+    },
+    {
+      "course": "course04",
+      "seconds": 1200,
+      "node": "SpFL / Gradient Ramp",
+      "visible_values": {
+        "selected_position": 24,
+        "RGB": [
+          255,
+          255,
+          255
+        ],
+        "Interpolation": "Ease In"
+      },
+      "explanation": "现有工程采用的白24属于这一阶段。",
+      "scope": "Timestamped source-video panel observation; not native reconstruction or final acceptance",
+      "image": "evidence/course04_1200.png",
+      "sha256": "7eb2a311257318c93cc3b5b0bb91b38b81b9a5ff9386711e85140969e581a02e",
+      "file": "evidence/course04_1200.png"
+    },
+    {
+      "course": "course04",
+      "seconds": 1203,
+      "node": "SpFL / Gradient Ramp",
+      "visible_values": {
+        "selected_position": 27,
+        "RGB": [
+          255,
+          255,
+          255
+        ],
+        "Interpolation": "Ease In"
+      },
+      "explanation": "白色色标后移到27；不能继续把白24称为后段最终值。",
+      "scope": "Timestamped source-video panel observation; not native reconstruction or final acceptance",
+      "image": "evidence/course04_1203.png",
+      "sha256": "d4c4f289510d650ca66013e2e2d21fba792fc13342fafc16843e34e314e95725",
+      "file": "evidence/course04_1203.png"
+    },
+    {
+      "course": "course04",
+      "seconds": 1206,
+      "node": "SpFL / Gradient Ramp",
+      "visible_values": {
+        "selected_position": 17,
+        "RGB": [
+          0,
+          0,
+          0
+        ],
+        "Interpolation": "Ease In"
+      },
+      "explanation": "黑色色标从21向左调到17。",
+      "scope": "Timestamped source-video panel observation; not native reconstruction or final acceptance",
+      "image": "evidence/course04_1206.png",
+      "sha256": "30289290a1c07211387dc14ecf023a04d08752fe2d9f7d4fe50c7d098b6d7c56",
+      "file": "evidence/course04_1206.png"
+    },
+    {
+      "course": "course04",
+      "seconds": 1209,
+      "node": "SpFL / Gradient Ramp",
+      "visible_values": {
+        "selected_position": 16,
+        "RGB": [
+          0,
+          0,
+          0
+        ],
+        "Interpolation": "Ease In"
+      },
+      "explanation": "黑色色标进一步到16。",
+      "scope": "Timestamped source-video panel observation; not native reconstruction or final acceptance",
+      "image": "evidence/course04_1209.png",
+      "sha256": "821dca73849a30af44b2c8bd8d81d4b3e56150e28f366a01151cb9836b1a4ee2",
+      "file": "evidence/course04_1209.png"
+    },
+    {
+      "course": "course04",
+      "seconds": 1218,
+      "node": "SpFL / Gradient Ramp",
+      "visible_values": {
+        "selected_position": 16,
+        "RGB": [
+          0,
+          0,
+          0
+        ],
+        "Interpolation": "Ease In"
+      },
+      "explanation": "16在后续抽帧再次可见。",
+      "scope": "Timestamped source-video panel observation; not native reconstruction or final acceptance",
+      "image": "evidence/course04_1218.png",
+      "sha256": "1f953af5dcd19911285cab9b4b9b8c5849d03b2086acb363b5f3b4ea84dd0b66",
+      "file": "evidence/course04_1218.png"
+    },
+    {
+      "course": "course04",
+      "seconds": 1221,
+      "node": "SpFL / Gradient Ramp",
+      "visible_values": {
+        "selected_position": 31,
+        "RGB": [
+          255,
+          255,
+          255
+        ],
+        "Interpolation": "Ease In"
+      },
+      "explanation": "白色色标改到31。",
+      "scope": "Timestamped source-video panel observation; not native reconstruction or final acceptance",
+      "image": "evidence/course04_1221.png",
+      "sha256": "d64ac6f07bcd483b21252c13a781207080e1258fbf697faf0f8fde1865ff8ea5",
+      "file": "evidence/course04_1221.png"
+    },
+    {
+      "course": "course04",
+      "seconds": 1233,
+      "node": "SpFL / Gradient Ramp",
+      "visible_values": {
+        "selected_position": 31,
+        "RGB": [
+          255,
+          255,
+          255
+        ],
+        "Interpolation": "Ease In"
+      },
+      "explanation": "31再次可读。",
+      "scope": "Timestamped source-video panel observation; not native reconstruction or final acceptance",
+      "image": "evidence/course04_1233.png",
+      "sha256": "4c0b952586d7e8f954e41fb381cc3dc4befd24b8800ca64030c06fbb9ae26aed",
+      "file": "evidence/course04_1233.png"
+    },
+    {
+      "course": "course04",
+      "seconds": 1236,
+      "node": "SpFL / Gradient Ramp",
+      "visible_values": {
+        "selected_position": 14,
+        "RGB": [
+          0,
+          0,
+          0
+        ],
+        "Interpolation": "Ease In"
+      },
+      "explanation": "黑色色标改到14；把未选中的白色仍视为31属于跨帧延续推断。",
+      "scope": "Timestamped source-video panel observation; not native reconstruction or final acceptance",
+      "image": "evidence/course04_1236.png",
+      "sha256": "2f547d4e73e6409de90d7355f29ef3e79f65704d5d715237b078085b3b1af25d",
+      "file": "evidence/course04_1236.png"
+    },
+    {
+      "course": "course04",
+      "seconds": 1254,
+      "node": "SpFL / Gradient Ramp",
+      "visible_values": {
+        "selected_position": 14,
+        "RGB": [
+          0,
+          0,
+          0
+        ],
+        "Interpolation": "Ease In",
+        "Gradient Type": "Mapped",
+        "Source Map": "Composite #8",
+        "Noise Amount": 0.3,
+        "Noise Size": 2,
+        "Noise Phase": 0,
+        "Noise Type": "Regular"
+      },
+      "explanation": "后段黑14再次确认，画面同时可见Composite #8 → SpFL → Composite #12 Layer 1接线。",
+      "scope": "Timestamped source-video panel observation; not native reconstruction or final acceptance",
+      "image": "evidence/course04_1254.png",
+      "sha256": "469289ef5734361e10b3c0f7fe9763dcb6464eda8dbb8acf21840e6ef7a3ff14",
+      "file": "evidence/course04_1254.png"
+    },
+    {
+      "course": "course05",
+      "seconds": 28,
+      "node": "Gradient Ramp #18",
+      "visible_values": {
+        "selected_position": 0,
+        "RGB": [
+          0,
+          0,
+          0
+        ],
+        "Gradient Type": "Linear",
+        "Interpolation": "Linear"
+      },
+      "explanation": "建立#18的早期状态；Source Map名称可见但此刻Gradient Type还不是Mapped。",
+      "scope": "Timestamped source-video panel observation; not native reconstruction or final acceptance",
+      "image": "evidence/course05_0028.png",
+      "sha256": "841d3e1bf316ee2f5fb4b8f7373962c65fa1baa4548de097a1820cf92876c276",
+      "file": "evidence/course05_0028.png"
+    },
+    {
+      "course": "course05",
+      "seconds": 32,
+      "node": "Gradient Ramp #18",
+      "visible_values": {
+        "selected_position": 0,
+        "RGB": [
+          0,
+          0,
+          0
+        ],
+        "Gradient Type": "Mapped",
+        "Interpolation": "Linear",
+        "Source Map": "Composite #12"
+      },
+      "explanation": "32秒已经切为Mapped，并启用Composite #12作为Source Map。",
+      "scope": "Timestamped source-video panel observation; not native reconstruction or final acceptance",
+      "image": "evidence/course05_0032.png",
+      "sha256": "5e57d75457bfaedc0ccd6bc371b28066957659d1c8dfff3504c04d9010ecbd22",
+      "file": "evidence/course05_0032.png"
+    },
+    {
+      "course": "course05",
+      "seconds": 56,
+      "node": "Gradient Ramp #18",
+      "visible_values": {
+        "selected_position": 50,
+        "RGB": [
+          128,
+          128,
+          128
+        ],
+        "Interpolation": "Linear"
+      },
+      "explanation": "中间色标仍是灰色。",
+      "scope": "Timestamped source-video panel observation; not native reconstruction or final acceptance",
+      "image": "evidence/course05_0056.png",
+      "sha256": "9a7265990ab367a77983d8e5eea6a490f4f729d7c84b6919da32b3613c088cb2",
+      "file": "evidence/course05_0056.png"
+    },
+    {
+      "course": "course05",
+      "seconds": 72,
+      "node": "Gradient Ramp #18",
+      "visible_values": {
+        "selected_position": 50,
+        "RGB": [
+          88,
+          117,
+          165
+        ],
+        "Interpolation": "Linear"
+      },
+      "explanation": "中间色标的早期蓝色为88/117/165，数值来自Gradient Ramp面板。",
+      "scope": "Timestamped source-video panel observation; not native reconstruction or final acceptance",
+      "image": "evidence/course05_0072.png",
+      "sha256": "dbf1d075c8cd3317db66fe4beb28cb8b38ef1b4e4ec3f09721e33a7cb60f4345",
+      "file": "evidence/course05_0072.png"
+    },
+    {
+      "course": "course05",
+      "seconds": 80,
+      "node": "Gradient Ramp #18",
+      "visible_values": {
+        "selected_position": 100,
+        "RGB": [
+          255,
+          255,
+          255
+        ],
+        "Interpolation": "Linear"
+      },
+      "explanation": "白色100端点得到直接读数；其后一直保留到片尾尚不能仅凭本帧证明。",
+      "scope": "Timestamped source-video panel observation; not native reconstruction or final acceptance",
+      "image": "evidence/course05_0080.png",
+      "sha256": "851e4e7b2cc4f3245578547c7e416bd3df832a7e622259dae749a78fc000f1f0",
+      "file": "evidence/course05_0080.png"
+    },
+    {
+      "course": "course05",
+      "seconds": 88,
+      "node": "Gradient Ramp #18",
+      "visible_values": {
+        "selected_position": 31,
+        "RGB": [
+          88,
+          117,
+          165
+        ],
+        "Interpolation": "Linear"
+      },
+      "explanation": "中间蓝色色标先从50移动到31。",
+      "scope": "Timestamped source-video panel observation; not native reconstruction or final acceptance",
+      "image": "evidence/course05_0088.png",
+      "sha256": "1b35b6ce204d77f0b2db3e713061e17d90c30b366c268e9be650be956775e81e",
+      "file": "evidence/course05_0088.png"
+    },
+    {
+      "course": "course05",
+      "seconds": 96,
+      "node": "Gradient Ramp #18",
+      "visible_values": {
+        "selected_position": 33,
+        "RGB": [
+          88,
+          117,
+          165
+        ],
+        "Interpolation": "Linear"
+      },
+      "explanation": "随后到33，此时Interpolation仍为Linear。",
+      "scope": "Timestamped source-video panel observation; not native reconstruction or final acceptance",
+      "image": "evidence/course05_0096.png",
+      "sha256": "2ddb1698138f8f40481a0d6e60bf4edf5c6be270f3bab4322e05c4be8332e510",
+      "file": "evidence/course05_0096.png"
+    },
+    {
+      "course": "course05",
+      "seconds": 104,
+      "node": "Gradient Ramp #18",
+      "visible_values": {
+        "selected_position": 33,
+        "RGB": [
+          88,
+          117,
+          165
+        ],
+        "Interpolation": "Ease In"
+      },
+      "explanation": "104秒已为Ease In。",
+      "scope": "Timestamped source-video panel observation; not native reconstruction or final acceptance",
+      "image": "evidence/course05_0104.png",
+      "sha256": "5a55f2237ef7b72f98e01a3c93721b0c828627c6e43ce51327402fd898198ef2",
+      "file": "evidence/course05_0104.png"
+    },
+    {
+      "course": "course05",
+      "seconds": 452,
+      "node": "Gradient Ramp #18",
+      "visible_values": {
+        "selected_position": 33,
+        "RGB": [
+          88,
+          117,
+          165
+        ],
+        "Interpolation": "Ease In",
+        "Color selector": "Open"
+      },
+      "explanation": "正在重新编辑颜色；这里记录渐变面板旧读数，不能把颜色窗口两列数值混用。",
+      "scope": "Timestamped source-video panel observation; not native reconstruction or final acceptance",
+      "image": "evidence/course05_0452.png",
+      "sha256": "32c1a6ec6ceaf1126cb56a804aa42bce419cc91ee443b972fe83409c2d7a5c3b",
+      "file": "evidence/course05_0452.png"
+    },
+    {
+      "course": "course05",
+      "seconds": 460,
+      "node": "Gradient Ramp #18",
+      "visible_values": {
+        "selected_position": 33,
+        "RGB": [
+          30,
+          73,
+          165
+        ],
+        "Interpolation": "Ease In"
+      },
+      "explanation": "颜色窗口关闭后读数已变为30/73/165。",
+      "scope": "Timestamped source-video panel observation; not native reconstruction or final acceptance",
+      "image": "evidence/course05_0460.png",
+      "sha256": "d69f9a4732813202b58129562fed0a9922bc2fe20c9c1bc3f9d3133bf60b6e58",
+      "file": "evidence/course05_0460.png"
+    },
+    {
+      "course": "course05",
+      "seconds": 476,
+      "node": "Gradient Ramp #18",
+      "visible_values": {
+        "selected_position": 33,
+        "RGB": [
+          30,
+          73,
+          165
+        ],
+        "Interpolation": "Ease In"
+      },
+      "explanation": "片尾前再次一致；仍未枚举整个渐变所有色标。",
+      "scope": "Timestamped source-video panel observation; not native reconstruction or final acceptance",
+      "image": "evidence/course05_0476.png",
+      "sha256": "2bbb187a3b2f76b3fb486b9d849d234f1190cee715c320c2aa795cf8195da9e2",
+      "file": "evidence/course05_0476.png"
+    },
+    {
+      "course": "course05",
+      "seconds": 136,
+      "node": "Wave / Arnold Standard Surface",
+      "visible_values": {
+        "Base Weight": 1,
+        "Specular Weight": 0,
+        "Specular Roughness": 0.2,
+        "IOR": 1.5,
+        "Emission Weight": 0.5
+      },
+      "explanation": "这些是此时面板值，不能把诊断工程的Base 0冒充教师值；本次未证明片尾Base保持不变。",
+      "scope": "Timestamped source-video panel observation; not native reconstruction or final acceptance",
+      "image": "evidence/course05_0136.png",
+      "sha256": "3d8d2bbee5912d0d8d6492e34d5c5aa86987caa19cc2b790cde62eecb1490b34",
+      "file": "evidence/course05_0136.png"
+    }
+  ],
+  "native_comparison": {
+    "historical_readback": "/classroom/course-assets/rain-followup/evidence/Course04_Native_Readback.json",
+    "sha256": "af7d847c93e8bea13b4975ce7f8b1231b379ed28bdb3b9215735ff0dffc8acf3",
+    "saved_internal_flags": [
+      [
+        21,
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        24,
+        [
+          255,
+          255,
+          255
+        ]
+      ]
+    ],
+    "later_observed_flags_separate_times": [
+      [
+        14,
+        [
+          0,
+          0,
+          0
+        ],
+        1254
+      ],
+      [
+        31,
+        [
+          255,
+          255,
+          255
+        ],
+        1233
+      ]
+    ],
+    "combined_14_31_state": "INFERRED across separate selected-flag observations; exact final ramp not fully audited",
+    "conclusion": "Existing checkpoint is earlier-stage partial reconstruction; later source flag changes are not applied"
+  },
+  "pending": [
+    "Full Gradient6 and14 flags; late Waves9 values and exact Cellular gray",
+    "Course05 Gradient16/17 flags and Composite12 modes; sampled opening shows them already present without exposing all settings",
+    "Gradient18 white100 final persistence and Gradient21 remaining endpoints",
+    "Exact native reconstruction of later SpFL changes, scene/camera/light match and animation",
+    "All53 lessons and7assignments retained; final acceptance0/7"
+  ],
+  "MAX_app_input_performed": false,
+  "new_MAX_files": 0,
+  "continuous_playback_verified": false,
+  "published": false
+}

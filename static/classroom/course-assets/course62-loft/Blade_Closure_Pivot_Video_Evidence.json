@@ -1,0 +1,561 @@
+{
+  "updated_at": "2026-11-11T12:57:14.449144+08:00",
+  "source_video": "[本机资料路径]",
+  "source_video_sha256": "6abfbf8cd598001c322c5ea2169b3fb51c037d8562e78baec2483567e9ce3527",
+  "review_scope": {
+    "method": "Offline sampled full-frame contact sheets plus individual full frames; no continuous playback",
+    "reviewed_seconds": [
+      175,
+      177,
+      180,
+      185,
+      186,
+      190,
+      194,
+      195,
+      200,
+      205,
+      210,
+      211,
+      212,
+      213,
+      214,
+      215,
+      216,
+      217,
+      218,
+      219,
+      220,
+      221,
+      222,
+      223,
+      224,
+      225,
+      226,
+      227,
+      228,
+      229,
+      230,
+      231,
+      232,
+      233,
+      234,
+      235,
+      236,
+      237,
+      238,
+      239,
+      240,
+      241,
+      242,
+      243,
+      244,
+      245,
+      246,
+      247,
+      248,
+      249,
+      250,
+      251,
+      252,
+      253,
+      254,
+      255,
+      256,
+      257,
+      258,
+      259,
+      260,
+      261,
+      262,
+      263,
+      264,
+      265,
+      266,
+      267,
+      268,
+      270,
+      275,
+      280,
+      285,
+      290,
+      295,
+      300,
+      305,
+      310,
+      315,
+      320,
+      325,
+      330,
+      331,
+      332,
+      333,
+      334,
+      335,
+      336,
+      337,
+      338,
+      339,
+      340,
+      341,
+      342,
+      343,
+      344,
+      345,
+      346,
+      347,
+      348,
+      349,
+      350,
+      351,
+      352,
+      353,
+      354,
+      355,
+      356,
+      357,
+      358,
+      359,
+      360,
+      365,
+      370,
+      375,
+      380,
+      385,
+      390,
+      395,
+      400
+    ],
+    "contact_sheets": [
+      "dense_175_300_5_1.jpg",
+      "dense_175_300_5_2.jpg",
+      "dense_175_300_5_3.jpg",
+      "dense_175_300_5_4.jpg",
+      "dense_175_300_5_5.jpg",
+      "dense_305_400_5_1.jpg",
+      "dense_305_400_5_2.jpg",
+      "dense_305_400_5_3.jpg",
+      "dense_305_400_5_4.jpg",
+      "dense_211_238_1_1.jpg",
+      "dense_211_238_1_2.jpg",
+      "dense_211_238_1_3.jpg",
+      "dense_211_238_1_4.jpg",
+      "dense_211_238_1_5.jpg",
+      "dense_238_253_1_1.jpg",
+      "dense_238_253_1_2.jpg",
+      "dense_238_253_1_3.jpg",
+      "dense_253_268_1_1.jpg",
+      "dense_253_268_1_2.jpg",
+      "dense_253_268_1_3.jpg",
+      "dense_330_360_1_1.jpg",
+      "dense_330_360_1_2.jpg",
+      "dense_330_360_1_3.jpg",
+      "dense_330_360_1_4.jpg",
+      "dense_330_360_1_5.jpg",
+      "dense_330_360_1_6.jpg"
+    ],
+    "individual_full_frames": [
+      177,
+      186,
+      194,
+      205,
+      210,
+      215,
+      232,
+      240,
+      245,
+      250,
+      252,
+      255,
+      256,
+      285,
+      330,
+      340,
+      345,
+      354,
+      355,
+      356
+    ]
+  },
+  "events": [
+    {
+      "seconds": [
+        175,
+        177,
+        180,
+        185,
+        186,
+        190,
+        194
+      ],
+      "operation": "Raise blade profile",
+      "observed": "At177 right-side selected vertices show Z0.326cm. At186 selected inner longitudinal edges show Z0.074cm during a move;194 retains Z0.074cm.",
+      "limits": "Rounded video readouts only; exact selection IDs, all drag deltas and hidden precision not enumerated. Source-derived exact coordinates remain SOURCE_ASSISTED."
+    },
+    {
+      "seconds": [
+        200,
+        205,
+        210,
+        211
+      ],
+      "operation": "Symmetry then Convert to Editable Poly",
+      "observed": "205: Symmetry Z axis; Flip OFF; Slice Along Mirror ON with0.01cm threshold; Weld Seam ON with0.01cm threshold; proximity welding OFF.210: context menu Convert to Editable Poly highlighted.211: stack contains Editable Poly only.",
+      "limits": "Saved stage05 intentionally preserves a Symmetry checkpoint; the teacher collapses it before boundary editing."
+    },
+    {
+      "seconds": [
+        214,
+        215,
+        218,
+        228,
+        229,
+        230,
+        231,
+        232,
+        233,
+        234
+      ],
+      "operation": "Select edges and Bridge",
+      "observed": "215 shows14 selected edges. Later selection changes;232 explicitly shows8 selected edges and Bridge highlighted;233–234 reveal a side strip across the earlier dark gap.",
+      "limits": "Exact edge IDs and Bridge settings not exposed. Do not describe all14 initially selected edges as the final Bridge input."
+    },
+    {
+      "seconds": [
+        240,
+        241,
+        242,
+        243,
+        244,
+        245,
+        246
+      ],
+      "operation": "Tip-side Border and Cap",
+      "observed": "240 is Edge mode with8 selected edges.241 switches to Border;242–245 show a three-edge selection at the tip.245 shows Cap with focus; surrounding views show the tip-side closure.",
+      "limits": "Cap action is supported by UI focus and the following geometry; exact polygon IDs and complete topology are not read back from the video."
+    },
+    {
+      "seconds": [
+        249,
+        250,
+        251,
+        252
+      ],
+      "operation": "Base Border and Cap",
+      "observed": "250 shows seven selected boundary edges around the blade base.251 cursor is in the Cap control area.252 shows a filled base face where250 was dark/open.",
+      "limits": "Specific click timing falls between sampled frames; geometry change and UI context support Cap."
+    },
+    {
+      "seconds": [
+        253,
+        254,
+        255,
+        256,
+        257,
+        258,
+        259,
+        260
+      ],
+      "operation": "Base vertices and Connect",
+      "observed": "255 has two base vertices selected.256 explicitly highlights Connect.258 selects a different pair on the base;260 deselects all vertices.",
+      "limits": "First Connect is visible; do not call this Weld. The second pair selection alone does not prove a second Connect command."
+    },
+    {
+      "seconds": [
+        280,
+        285,
+        290
+      ],
+      "operation": "Auto Smooth",
+      "observed": "Element selection is active and the blade is red at280/285.285 displays Auto Smooth45.0 with cursor on its button.290 shows the deselected shaded blade.",
+      "limits": "Exact resulting smoothing groups not readable from video; source-derived grouping and saved-model audits are separate evidence."
+    },
+    {
+      "seconds": [
+        305,
+        310,
+        315,
+        320,
+        325,
+        330
+      ],
+      "operation": "Rename and open Hierarchy",
+      "observed": "By330 the object name reads Kneif. Hierarchy Pivot tab is open and Affect Object Only is ON.",
+      "limits": "Rename keystrokes not enumerated; retain the teacher spelling Kneif."
+    },
+    {
+      "seconds": [
+        330,
+        331,
+        332,
+        333,
+        334,
+        335,
+        336,
+        337,
+        338,
+        339,
+        340,
+        341
+      ],
+      "operation": "Affect Object Only: longitudinal shift",
+      "observed": "330–338 blade straddles the pivot;339–340 blade moves along its length while the pivot/grid stay fixed.340 bottom readout is X−0.161,Y26.812,Z0cm.",
+      "limits": "Readout is recorded in its drag context, not asserted as a final objectOffsetPos or world position."
+    },
+    {
+      "seconds": [
+        342,
+        343,
+        344,
+        345,
+        346,
+        347,
+        348,
+        349,
+        350,
+        351,
+        352,
+        353,
+        354,
+        355,
+        356,
+        357
+      ],
+      "operation": "Affect Object Only: lateral alignment and small correction",
+      "observed": "342–345 move the blade laterally relative to the pivot, leaving the pivot near a base corner.345 displays X−5.226,Y0,Z0cm during the move.354 shows the ordinary X0.12,Y−0.045,Z0cm readout.355 shows a small X0.115,Y0,Z0cm move;356 returns to X0.12,Y−0.045,Z0cm.",
+      "limits": "These changing fields must not be combined into a single absolute coordinate triple. Exact accepted offset remains source-assisted; screen movement is not world-space measurement."
+    },
+    {
+      "seconds": [
+        357,
+        358,
+        359,
+        360,
+        365
+      ],
+      "operation": "Exit Affect Object Only",
+      "observed": "357 remains in the pivot adjustment UI; by358 the large pivot-edit gizmo is gone and the button is no longer highlighted.358–365 show orbit/zoom inspection of the adjusted blade.",
+      "limits": "No native MAX input was performed during this offline review."
+    },
+    {
+      "seconds": [
+        370,
+        375,
+        380,
+        385,
+        390,
+        395,
+        400
+      ],
+      "operation": "Start Line path (survey)",
+      "observed": "370 opens Line creation;375 shows an angular multi-node line around the blade.380–400 show spline vertex editing and viewpoint changes.",
+      "limits": "Survey only. Node placement, closure, Bezier conversion and exact path-edit chronology remain for focused review."
+    }
+  ],
+  "source_assisted_comparison": {
+    "report": "/classroom/course-assets/course62-loft/Sward2_Detailed_Source_Readback.json",
+    "source_sha256": "8891db13d6b2bd21ec83705c670b628a86b889173f5c1af45fc8c5b66b804d94",
+    "objectOffsetPos": [
+      -5.100496292114258,
+      26.812297821044922,
+      0.0
+    ],
+    "classification": "SOURCE_ASSISTED final source data; not a video readout and not proof of exact mouse chronology"
+  },
+  "evidence_files": [
+    {
+      "file": "dense_175_300_5_1.jpg",
+      "sha256": "c6c834f058da9412ec9c9a33a6b3b34762290ac55f3502e7b26096203c5dc4f6"
+    },
+    {
+      "file": "dense_175_300_5_2.jpg",
+      "sha256": "44763dd5ae6b835996f641b411c3d0a3af737f284599e116070a65cff29cc939"
+    },
+    {
+      "file": "dense_175_300_5_3.jpg",
+      "sha256": "7410b3cc5c8771518a1d8d8dc5dfeb30fa013ccbd58a282e655ca33934b495f7"
+    },
+    {
+      "file": "dense_175_300_5_4.jpg",
+      "sha256": "5ea32ec3685a8d2e97f7ea43eb5e35cce87ec7158add0a3bd9d1ffbbd286c429"
+    },
+    {
+      "file": "dense_175_300_5_5.jpg",
+      "sha256": "7417e811f151e2194105a663c3a957f6f3f29a71299924eff11b813dac66d144"
+    },
+    {
+      "file": "dense_305_400_5_1.jpg",
+      "sha256": "329a4e4ff840ca62ef139de5e99820c239ff6126fc326ec0fe3aa09c79e43503"
+    },
+    {
+      "file": "dense_305_400_5_2.jpg",
+      "sha256": "d48428be0952af638e3657a8cafd0c41f6e0fe1453e2f70f33235d24aa823728"
+    },
+    {
+      "file": "dense_305_400_5_3.jpg",
+      "sha256": "1c610c579225a2310bf41a32426e993c36125601f1f4337aa421f51f87549dca"
+    },
+    {
+      "file": "dense_305_400_5_4.jpg",
+      "sha256": "18baa69fe058950f985c17a47c8beb13c1f067db6d74cc8e00dca5c531336c06"
+    },
+    {
+      "file": "dense_211_238_1_1.jpg",
+      "sha256": "bafbc392b47a883f05c10dd910f7ea12f6084fee77ebe8b548f868f372db82da"
+    },
+    {
+      "file": "dense_211_238_1_2.jpg",
+      "sha256": "61ac97b49e4c5fee740b2c264b6df055b28f1c4a61d9a0e3cb3bf5aebafa96b8"
+    },
+    {
+      "file": "dense_211_238_1_3.jpg",
+      "sha256": "e2f44cb265d258fb652641ae87a8bbe2382093f9fbcfc0af1f466381b8d323a9"
+    },
+    {
+      "file": "dense_211_238_1_4.jpg",
+      "sha256": "f049ed9c15ad82ed84bd98be15a01dc7f2addf02d33d59cc17984852de695a35"
+    },
+    {
+      "file": "dense_211_238_1_5.jpg",
+      "sha256": "df2613971a941d13d5f1d0ba2d9b1e05e7fccdfe6812ee03e6012f24d27a79fd"
+    },
+    {
+      "file": "dense_238_253_1_1.jpg",
+      "sha256": "cb5c45108d1463f2bda2ec3d4ce2c47d04aee9b8d8adb5f4642cbf6ba53e6430"
+    },
+    {
+      "file": "dense_238_253_1_2.jpg",
+      "sha256": "4870a021d721f0ff3034559c76cb3a06b584df989092ed5a41af8f246fb6f91f"
+    },
+    {
+      "file": "dense_238_253_1_3.jpg",
+      "sha256": "aa3ad97b10f09318d0cf8cc38af8a68c1190eb868c302a14d781db4417c01482"
+    },
+    {
+      "file": "dense_253_268_1_1.jpg",
+      "sha256": "d9d5a4b0e9b73912d5e28a0aa826d86a36b7cfaa5e5198ab4802112d1fa752ea"
+    },
+    {
+      "file": "dense_253_268_1_2.jpg",
+      "sha256": "76975163d29be24baa1b96cb0e324c0e727e384e41a17c299a6a86a6b60c6af5"
+    },
+    {
+      "file": "dense_253_268_1_3.jpg",
+      "sha256": "a22fc1da851672917ea383a95195c98524d516126b21e392b02dc17dcc1fcfcb"
+    },
+    {
+      "file": "dense_330_360_1_1.jpg",
+      "sha256": "c86c7655a0314cb0c1ae20eb2c5a20adb4b1f034c43ef84abf732be4cec1d8f6"
+    },
+    {
+      "file": "dense_330_360_1_2.jpg",
+      "sha256": "fceb026d4a2cb34e3b98a89ef7b43dfc00f66dacba1d62f785cc22ca0cef44e9"
+    },
+    {
+      "file": "dense_330_360_1_3.jpg",
+      "sha256": "2a07caa37d99e2a9058526a3598dda1d38aae11428c10f497e0a5d579f6137a9"
+    },
+    {
+      "file": "dense_330_360_1_4.jpg",
+      "sha256": "9bac37cea772e67a15772e9c6fc7fe1c366a019cbe603e1bfefc963f522331fb"
+    },
+    {
+      "file": "dense_330_360_1_5.jpg",
+      "sha256": "18f4a16eb1d6b28075fb1c5ef53438379fda4a6cf24bcfd11108cbc031d81775"
+    },
+    {
+      "file": "dense_330_360_1_6.jpg",
+      "sha256": "c17427a50e4165705bced8163a2a55987c6544217ef66faf8d3dfb7f93d3e537"
+    },
+    {
+      "file": "0177_00.jpg",
+      "sha256": "6690e5d8e6ce5e13e7c3d2ed146605002ee3f70f7268dae79b64a038b219b6cf"
+    },
+    {
+      "file": "0186_00.jpg",
+      "sha256": "2798a055c11b7fa5a4b4c57f9744c85c5a48bb187915d4c007418ef5593cda11"
+    },
+    {
+      "file": "0194_00.jpg",
+      "sha256": "ab193f4e40f20f8cba8353b877cdaa08de84b8d0a2d11dce065ea6d6aabaf3ba"
+    },
+    {
+      "file": "0205_00.jpg",
+      "sha256": "451118b3bb01e48c88b88cee4bcef301561b0c6962010b4ac94febd1223b96bf"
+    },
+    {
+      "file": "0210_00.jpg",
+      "sha256": "dbc1974016034b14b430ab5f97d5bb713e4d0cd2ba4f2b577d43e0b45a5f2db6"
+    },
+    {
+      "file": "0215_00.jpg",
+      "sha256": "983b9b47e819a90082063452830174e148459eb4f26856e3af36bd130fbfdff3"
+    },
+    {
+      "file": "0232_00.jpg",
+      "sha256": "309064fb8519c5e779b4db05d9dcbee22bbede022ff24111a3330e922a6b2e2c"
+    },
+    {
+      "file": "0240_00.jpg",
+      "sha256": "73c6633ce653b28cc9bd5ec9f733541de18f52aae8f5fafb6ee38c478724183a"
+    },
+    {
+      "file": "0245_00.jpg",
+      "sha256": "d7a3ff95d4ef393267c430c9bc1e9c34d648c8dabc56b1658963119ed0ba2991"
+    },
+    {
+      "file": "0250_00.jpg",
+      "sha256": "5561acd43d98d8a1cd5b35e368e21208296935e2e62f0bfe0cba79ca6e9d7eef"
+    },
+    {
+      "file": "0252_00.jpg",
+      "sha256": "d515596f1f9e57a588bbc7ccd4fee253ecf3ada0e4d0f2e50a4ebffe8d6ed1f2"
+    },
+    {
+      "file": "0255_00.jpg",
+      "sha256": "739a040059cec01ab92495b73a642bd2b5054bb94d61a2af4bb2afc09dbc4b23"
+    },
+    {
+      "file": "0256_00.jpg",
+      "sha256": "eeea1abc634e357867b02cdf494fb11987dc3d0a3ad14d293b7444bfb8a002d5"
+    },
+    {
+      "file": "0285_00.jpg",
+      "sha256": "80ea0c9907d132243c103c51a94195f1d04317f891c0ec1d09640793e348fdd6"
+    },
+    {
+      "file": "0330_00.jpg",
+      "sha256": "6b6f2c6eb53077db3dd55c986958291b8fbd5807b11756b054fdc5d76d171ed4"
+    },
+    {
+      "file": "0340_00.jpg",
+      "sha256": "46fad2eb45f3dad6e44c44a6dae64820d080fc3069d3aff2c592550168943a3e"
+    },
+    {
+      "file": "0345_00.jpg",
+      "sha256": "44ce3f4510e8224e39396cc4a8e9c403580bcdf1fe5173e5d81360d0f33f028c"
+    },
+    {
+      "file": "0354_00.jpg",
+      "sha256": "14379308d000fa88b444e7152b8d1a0cdeffadd02b5843f2c2c99034af0730e3"
+    },
+    {
+      "file": "0355_00.jpg",
+      "sha256": "7ee3e25b9bfaf2f058861188e36ea46b1ebcfe5430089dbd88fa270ffd69ae6a"
+    },
+    {
+      "file": "0356_00.jpg",
+      "sha256": "feeac9b60cb259ca900704a96421c90a321b68941a7a4f1a0869474114a8b491"
+    }
+  ],
+  "MAX_app_input_performed": false,
+  "new_MAX_files": 0,
+  "checkpoint_status": "01–18 unchanged; existing03–10 SOURCE_ASSISTED classification retained",
+  "remaining": [
+    "Exact blade selection IDs, hidden coordinate precision and every click",
+    "Exact accepted pivot drag offsets; source final offsets remain SOURCE_ASSISTED",
+    "Focused path creation, closure and handle editing",
+    "MAX implementation, final effect and full rubric acceptance"
+  ],
+  "full_assignment_acceptance": "0/7"
+}

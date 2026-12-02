@@ -1,0 +1,304 @@
+{
+  "checked_at": "2026-11-11T15:05:11.967717+08:00",
+  "classification": "SOURCE_ASSISTED / historical native readback excerpt",
+  "source_identity": "Test4.max",
+  "source_sha256": "c71a18aa39ab69d59e921c63bf946515dd78bbe698eb6ef7f310c84c51089987",
+  "source_rehashed_this_review": true,
+  "historical_readback_identity": "Test4_Source / Deep_Readback",
+  "historical_readback_sha256": "bb0e1cfdcc729a7d413cad77cd28ba8789699b874b997b19bc4c961f019e66a0",
+  "maps": [
+    {
+      "name": "贴图 #43",
+      "class": "Gradient_Ramp",
+      "properties": {
+        "size": "2.0",
+        "phase": "0.0",
+        "amount": "0.10000000149011612",
+        "Levels": "4.0",
+        "Low_Threshold": "0.0",
+        "High_Threshold": "1.0",
+        "Threshold_Smoothing": "0.0",
+        "Gradient_Type": "5",
+        "Noise_Type": "0",
+        "Source_Map_On": "1",
+        "Coordinates": "MtlBase:Placement",
+        "output": "MtlBase:Output",
+        "Gradient_Ramp": "ReferenceTarget:JData",
+        "Source_Map": "贴图 #42:Composite"
+      },
+      "Coordinates": {
+        "blur": "1.0",
+        "mapping": "0",
+        "mapChannel": "1",
+        "mappingType": "0",
+        "UVW_Type": "0",
+        "U_Mirror": "False",
+        "V_Mirror": "False",
+        "U_Tile": "True",
+        "V_Tile": "True",
+        "showMapOnBack": "True",
+        "Noise_On": "False",
+        "Noise_Animate": "False",
+        "UVTransform": "(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])",
+        "realWorldScale": "False",
+        "realWorldHeight": "1.0",
+        "realWorldWidth": "1.0",
+        "phase": "0.0",
+        "U_Offset": "0.0",
+        "V_Offset": "0.0",
+        "U_Tiling": "1.0",
+        "V_Tiling": "1.0",
+        "U_Angle": "0.0",
+        "V_Angle": "0.0",
+        "W_Angle": "0.0",
+        "Noise_Amount": "1.0",
+        "Noise_Size": "1.0",
+        "Noise_Levels": "1",
+        "Blur_Offset": "0.0"
+      },
+      "flags": [
+        {
+          "name": "标志__1",
+          "properties": {
+            "color": "[3.22925,38.5198,161.171]"
+          }
+        },
+        {
+          "name": "标志__2",
+          "properties": {
+            "color": "[162.889,241.986,255]"
+          }
+        },
+        {
+          "name": "标志__3",
+          "properties": {
+            "color": "[32.5201,91.4568,227.272]",
+            "position": "8.08080768585205"
+          }
+        },
+        {
+          "name": "标志__4",
+          "properties": {
+            "color": "[86.502,161.171,255]",
+            "position": "55.21885681152344"
+          }
+        },
+        {
+          "name": "标志__5",
+          "properties": {
+            "color": "[11.768,54.0713,223.16]",
+            "position": "3.7037036418914795"
+          }
+        },
+        {
+          "name": "标志__6",
+          "properties": {
+            "color": "[88.9605,144.537,255]",
+            "position": "24.91582489013672"
+          }
+        },
+        {
+          "name": "标志__7",
+          "properties": {
+            "color": "[0.253055,51.2794,180.616]",
+            "position": "43.43434143066406"
+          }
+        },
+        {
+          "name": "标志__8",
+          "properties": {
+            "color": "[4.09726,80.5195,255]",
+            "position": "46.12794494628906"
+          }
+        },
+        {
+          "name": "标志__9",
+          "properties": {
+            "color": "[71.7632,122.938,232.307]",
+            "position": "37.03703689575195"
+          }
+        },
+        {
+          "name": "标志__10",
+          "properties": {
+            "color": "[48.568,107.23,241.986]",
+            "position": "30.639732360839844"
+          }
+        },
+        {
+          "name": "标志__11",
+          "properties": {
+            "color": "[25.1657,173.405,255]",
+            "position": "72.7272720336914"
+          }
+        }
+      ]
+    },
+    {
+      "name": "贴图 #41",
+      "class": "Gradient_Ramp",
+      "properties": {
+        "size": "0.800000011920929",
+        "phase": "0.0",
+        "amount": "0.11999999731779099",
+        "Levels": "4.0",
+        "Low_Threshold": "0.0",
+        "High_Threshold": "1.0",
+        "Threshold_Smoothing": "0.0",
+        "Gradient_Type": "5",
+        "Noise_Type": "1",
+        "Source_Map_On": "1",
+        "Coordinates": "MtlBase:Placement",
+        "output": "MtlBase:Output",
+        "Gradient_Ramp": "ReferenceTarget:JData",
+        "Source_Map": "贴图 #40:Noise"
+      },
+      "Coordinates": {
+        "blur": "1.0",
+        "mapping": "0",
+        "mapChannel": "1",
+        "mappingType": "0",
+        "UVW_Type": "0",
+        "U_Mirror": "False",
+        "V_Mirror": "False",
+        "U_Tile": "True",
+        "V_Tile": "True",
+        "showMapOnBack": "True",
+        "Noise_On": "False",
+        "Noise_Animate": "False",
+        "UVTransform": "(matrix3 [1,0,0] [0,1,0] [0,0,1] [0,0,0])",
+        "realWorldScale": "False",
+        "realWorldHeight": "1.0",
+        "realWorldWidth": "1.0",
+        "phase": "0.0",
+        "U_Offset": "0.0",
+        "V_Offset": "0.0",
+        "U_Tiling": "1.0",
+        "V_Tiling": "1.0",
+        "U_Angle": "0.0",
+        "V_Angle": "0.0",
+        "W_Angle": "0.0",
+        "Noise_Amount": "1.0",
+        "Noise_Size": "1.0",
+        "Noise_Levels": "1",
+        "Blur_Offset": "0.0"
+      },
+      "flags": [
+        {
+          "name": "标志__1",
+          "properties": {
+            "color": "[13.0361,13.0361,13.0361]"
+          }
+        },
+        {
+          "name": "标志__2",
+          "properties": {
+            "color": "[15.3081,15.3081,15.3081]"
+          }
+        },
+        {
+          "name": "标志__3",
+          "properties": {
+            "color": "[31.875,31.875,31.875]",
+            "position": "50.0"
+          }
+        },
+        {
+          "name": "标志__4",
+          "properties": {
+            "color": "[255,255,255]",
+            "position": "8.7542085647583"
+          }
+        },
+        {
+          "name": "标志__5",
+          "properties": {
+            "color": "[21.0156,21.0156,21.0156]",
+            "position": "21.212121963500977"
+          }
+        },
+        {
+          "name": "标志__6",
+          "properties": {
+            "color": "[255,255,255]",
+            "position": "36.70033645629883"
+          }
+        },
+        {
+          "name": "标志__7",
+          "properties": {
+            "color": "[255,255,255]",
+            "position": "72.05387115478516"
+          }
+        },
+        {
+          "name": "标志__8",
+          "properties": {
+            "color": "[6.17685,6.17685,6.17685]",
+            "position": "80.8080825805664"
+          }
+        },
+        {
+          "name": "标志__9",
+          "properties": {
+            "color": "[255,255,255]",
+            "position": "91.919189453125"
+          }
+        },
+        {
+          "name": "标志__10",
+          "properties": {
+            "color": "[0.942796,0.942796,0.942796]",
+            "position": "26.93602752685547"
+          }
+        },
+        {
+          "name": "标志__11",
+          "properties": {
+            "color": "[31.8089,31.8089,31.8089]",
+            "position": "45.11784744262695"
+          }
+        },
+        {
+          "name": "标志__12",
+          "properties": {
+            "color": "[122.898,122.898,122.898]",
+            "position": "60.26936340332031"
+          }
+        },
+        {
+          "name": "标志__13",
+          "properties": {
+            "color": "[0,0,0]",
+            "position": "3.0303030014038086"
+          }
+        },
+        {
+          "name": "标志__14",
+          "properties": {
+            "color": "[0,0,0]",
+            "position": "96.63299560546875"
+          }
+        },
+        {
+          "name": "标志__15",
+          "properties": {
+            "color": "[11.3609,11.3609,11.3609]",
+            "position": "55.21885681152344"
+          }
+        },
+        {
+          "name": "标志__16",
+          "properties": {
+            "color": "[255,255,255]",
+            "position": "65.31986236572266"
+          }
+        }
+      ]
+    }
+  ],
+  "extraction": "Names, classes, properties, Coordinates and flags copied unchanged for Gradient41/43; no live MAX inspection. Missing endpoint positions and interpolation are not invented.",
+  "scope": "Saved source values. This does not verify every video stage, exact endpoint positions, complete final binding or current deliverable acceptance.",
+  "MAX_app_input_performed": false,
+  "accepted": false
+}

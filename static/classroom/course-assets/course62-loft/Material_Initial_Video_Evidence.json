@@ -1,0 +1,615 @@
+{
+  "source_video": "[本机资料路径]",
+  "source_video_sha256": "6abfbf8cd598001c322c5ea2169b3fb51c037d8562e78baec2483567e9ce3527",
+  "checked_at": "2026-11-11T12:13:19.859052+08:00",
+  "method": "Local sampled stills and crops visually reviewed; not continuous playback. Teacher render images are source references, not our rendered output.",
+  "review_groups": [
+    {
+      "files": [
+        "dense_1450_1.jpg",
+        "dense_1450_2.jpg",
+        "dense_1450_3.jpg",
+        "dense_1450_4.jpg"
+      ],
+      "seconds": [
+        1450,
+        1460,
+        1470,
+        1480,
+        1490,
+        1500,
+        1510,
+        1520,
+        1530,
+        1540,
+        1550,
+        1560,
+        1570,
+        1580,
+        1590,
+        1600,
+        1610,
+        1620,
+        1630,
+        1640,
+        1650,
+        1660,
+        1670,
+        1680
+      ],
+      "scope": "full-frame contact sheets"
+    },
+    {
+      "files": [
+        "material_fields_1510_1.jpg",
+        "material_fields_1510_2.jpg",
+        "material_fields_1510_3.jpg",
+        "material_fields_1510_4.jpg",
+        "material_fields_1510_5.jpg"
+      ],
+      "seconds": [
+        1510,
+        1512,
+        1514,
+        1516,
+        1518,
+        1520,
+        1522,
+        1524,
+        1526,
+        1528,
+        1530,
+        1532,
+        1534,
+        1536,
+        1538,
+        1540,
+        1542,
+        1544,
+        1546,
+        1548,
+        1550,
+        1552,
+        1554,
+        1556,
+        1558,
+        1560,
+        1562,
+        1564,
+        1566
+      ],
+      "scope": "material parameter crops only"
+    },
+    {
+      "files": [
+        "material_later_fields_1.jpg",
+        "material_later_fields_2.jpg",
+        "material_later_fields_3.jpg",
+        "material_later_fields_4.jpg"
+      ],
+      "seconds": [
+        1534,
+        1540,
+        1566,
+        1567,
+        1568,
+        1616,
+        1618,
+        1620,
+        1622,
+        1624,
+        1648,
+        1650,
+        1651,
+        1652,
+        1654,
+        1656
+      ],
+      "scope": "parameter crops only"
+    },
+    {
+      "files": [
+        "material_network_1685_1.jpg",
+        "material_network_1685_2.jpg",
+        "material_network_1685_3.jpg",
+        "material_network_1685_4.jpg",
+        "material_network_1685_5.jpg"
+      ],
+      "seconds": [
+        1685,
+        1690,
+        1695,
+        1700,
+        1705,
+        1710,
+        1715,
+        1720,
+        1725,
+        1730,
+        1735,
+        1740,
+        1745,
+        1750,
+        1755,
+        1760,
+        1765,
+        1770,
+        1775,
+        1780,
+        1785,
+        1790,
+        1795,
+        1800,
+        1805,
+        1810,
+        1815
+      ],
+      "scope": "Slate and render-region crops"
+    },
+    {
+      "files": [
+        "falloff_curve_1.png",
+        "falloff_curve_2.png",
+        "falloff_curve_3.png"
+      ],
+      "seconds": [
+        1720,
+        1722,
+        1724,
+        1726,
+        1728,
+        1730,
+        1732,
+        1734,
+        1736,
+        1738,
+        1740,
+        1742,
+        1744,
+        1746,
+        1748,
+        1750,
+        1752,
+        1754,
+        1756,
+        1758,
+        1760,
+        1762
+      ],
+      "scope": "curve-region crops; 1730–1740 editor absent from crop, no curve observation at those times"
+    },
+    {
+      "files": [
+        "turbo_stack_1.png"
+      ],
+      "seconds": [
+        1800,
+        1801,
+        1802,
+        1803,
+        1804,
+        1805
+      ],
+      "scope": "modifier stack and parameter crops"
+    },
+    {
+      "files": [
+        "gradient_lineage_1.png",
+        "gradient_lineage_2.png"
+      ],
+      "seconds": [
+        1538,
+        1540,
+        1542,
+        1544,
+        1546,
+        1548,
+        1550,
+        1552,
+        1554,
+        1556,
+        1558,
+        1560,
+        1562,
+        1564,
+        1566,
+        1568
+      ],
+      "scope": "gradient flag crops, numeric fields outside this crop"
+    },
+    {
+      "files": [
+        "1710_00.jpg",
+        "1715_00.jpg",
+        "1754_00.jpg",
+        "1805_00.jpg"
+      ],
+      "seconds": [
+        1710,
+        1715,
+        1754,
+        1805
+      ],
+      "scope": "individual full frames"
+    },
+    {
+      "files": [
+        "opacity_wire1534.png"
+      ],
+      "seconds": [
+        1534
+      ],
+      "scope": "node wiring crop"
+    }
+  ],
+  "implemented_in_MAX": false,
+  "MAX_checkpoint_count": 18,
+  "final_assignment_pass": false,
+  "Standard Surface": {
+    "Base": {
+      "value": 0,
+      "seconds": 1512
+    },
+    "Specular": {
+      "value": 0,
+      "seconds": 1516
+    },
+    "Emission": {
+      "value": 1,
+      "seconds": [
+        1520,
+        1522,
+        1524,
+        1526,
+        1528
+      ]
+    },
+    "Emission Color": "white swatch visible; exact numeric RGB not opened; default exact white would be INFERRED",
+    "untouched_visible": {
+      "Specular Roughness": 0.2,
+      "Specular IOR": 1.5
+    }
+  },
+  "Gradient Ramp": {
+    "creation_seconds": 1530,
+    "initial_coordinates": {
+      "Map Channel": 1,
+      "U Offset": 0,
+      "V Offset": 0,
+      "U Tiling": 1,
+      "V Tiling": 1,
+      "U Mirror": false,
+      "V Mirror": false,
+      "U Tile": true,
+      "V Tile": true,
+      "U Angle": 0,
+      "V Angle": 0,
+      "W Angle": 0,
+      "Blur": 1,
+      "Blur Offset": 0,
+      "Real-World Scale": false
+    },
+    "Gradient Type": "Linear",
+    "Interpolation": {
+      "initial": "Linear",
+      "later": "Ease In",
+      "later_seconds": [
+        1651,
+        1652,
+        1685
+      ]
+    },
+    "W Angle": {
+      "initial": 0,
+      "later": 90,
+      "later_seconds": [
+        1620,
+        1651,
+        1685
+      ]
+    },
+    "wire": {
+      "1534": "Gradient Ramp -> Standard Surface.opacity",
+      "1710": "Gradient Ramp -> Composite.Layer1 -> Standard Surface.opacity"
+    },
+    "flag_chronology": [
+      {
+        "seconds": [
+          1536,
+          1538
+        ],
+        "action": "insert left flag at14 then move to20; initial RGB header23/23/23"
+      },
+      {
+        "seconds": [
+          1540,
+          1544
+        ],
+        "action": "insert right flag75 with RGB header191/191/191; left20 changed to black"
+      },
+      {
+        "seconds": [
+          1546,
+          1548
+        ],
+        "action": "additional flag79 beside75;79 changed to black"
+      },
+      {
+        "seconds": [
+          1550,
+          1552
+        ],
+        "action": "endpoint100 changed from white to black"
+      },
+      {
+        "seconds": [
+          1554,
+          1556,
+          1558
+        ],
+        "action": "gray flag now58; Scene RGB .747/display223 shown then changed to Scene RGB1/display255"
+      },
+      {
+        "seconds": [
+          1560,
+          1562
+        ],
+        "action": "right black flag shown at65 then62"
+      },
+      {
+        "seconds": 1564,
+        "action": "white flag shown at59"
+      },
+      {
+        "seconds": [
+          1566,
+          1568
+        ],
+        "action": "left black flag shown at40"
+      },
+      {
+        "seconds": 1648,
+        "action": "position50 gray: Scene RGB .064/.064/.064, Display RGB73/73/73, hex494949; gradient header RGB16/16/16; hidden precision unresolved"
+      }
+    ],
+    "visible_flags_after_edits": [
+      {
+        "Position": 0,
+        "color": "black"
+      },
+      {
+        "Position": 40,
+        "color": "black"
+      },
+      {
+        "Position": 50,
+        "color": "gray",
+        "Scene_RGB_rounded": [
+          0.064,
+          0.064,
+          0.064
+        ],
+        "Display_RGB": [
+          73,
+          73,
+          73
+        ],
+        "Display_hex": "494949"
+      },
+      {
+        "Position": 59,
+        "color": "white",
+        "Scene_RGB": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "Position": 62,
+        "color": "black"
+      },
+      {
+        "Position": 100,
+        "color": "black"
+      }
+    ],
+    "flag_lineage": "Six flags visible at1566–1568.75->58->59 and79->65->62 are INFERRED identities from sampled continuity; no deletion claimed. Final displayed positions are independently recorded.",
+    "precision": "Do not use header16/255 as exact scene gray; .064 is a rounded Scene readout. Exact hidden float remains unknown."
+  },
+  "Composite": {
+    "seconds": 1710,
+    "Layer1": {
+      "map": "Gradient Ramp",
+      "mode": "Normal",
+      "Opacity": 100
+    },
+    "Layer2": {
+      "map": "Falloff",
+      "mode": "Multiply",
+      "Opacity": 100
+    },
+    "output": "Standard Surface.opacity"
+  },
+  "Falloff": {
+    "created_seconds": 1690,
+    "Falloff Type": "Perpendicular/Parallel",
+    "Falloff Direction": "Viewing Direction (Camera Z-Axis)",
+    "initial_colors": [
+      "black",
+      "white"
+    ],
+    "colors_at1715": [
+      "white",
+      "black"
+    ],
+    "amounts": [
+      100,
+      100
+    ],
+    "Mix Curve": {
+      "1720": "initial straight curve",
+      "1726": "bowed curve with endpoint tangent visible",
+      "1746": "internal point added; left segment becomes straight",
+      "1750": "point type context menu visible",
+      "1754": "internal point moved left near upper middle; handles visible",
+      "1756": "Bezier Smooth menu label visible",
+      "1760_1762": "internal smooth point and near-horizontal handles visible; curve approaches upper endpoint",
+      "exact_point_coordinates": null,
+      "exact_tangents": null,
+      "precision": "No numeric point or tangent coordinates shown; no exact values inferred from pixels in this record"
+    }
+  },
+  "TurboSmooth": {
+    "absent_seconds": 1800,
+    "present_seconds": [
+      1801,
+      1802,
+      1803,
+      1804,
+      1805
+    ],
+    "stack_top_to_bottom": [
+      "TurboSmooth",
+      "Unwrap UVW",
+      "Edit Poly",
+      "Loft"
+    ],
+    "Iterations": 1,
+    "Render Iterations": {
+      "enabled": false,
+      "disabled_readout": 0
+    },
+    "Isoline Display": false,
+    "Explicit Normals": false,
+    "Smooth Result": true,
+    "Separate by Materials": false,
+    "Separate by Smoothing Groups": false,
+    "Update": "Always",
+    "later_retention": "Later preliminary review independently confirms the modifier retained at3150s with Iterations2; see Material_Later_Preliminary_Review.json. Initial1 is not the final value."
+  },
+  "limits": [
+    "Materials, curves and TurboSmooth in this record have not been applied to our MAX checkpoints.",
+    "This is the initial material stage, not the final shader or animation.",
+    "Exact Falloff curve coordinates/tangents and hidden gray precision remain unknown.",
+    "Final scale handles, Twist Deformation, later materials and animation, final render and all-course rubric acceptance remain pending."
+  ],
+  "evidence_files": [
+    {
+      "file": "1710_00.jpg",
+      "sha256": "e63039523bf4427e64176aefa661e3b9e4d6df65a03613c73834dd1ab1c31868"
+    },
+    {
+      "file": "1715_00.jpg",
+      "sha256": "afd4d5b00cd3f1c4a09481c77d5814a688e16161c78785062acd99b24cfa4360"
+    },
+    {
+      "file": "1754_00.jpg",
+      "sha256": "be74e962f5535e2ddd5318b48254d513491bd2a213c2e2c4a26e066627554a69"
+    },
+    {
+      "file": "1805_00.jpg",
+      "sha256": "d0a93c5d50e05befb142173e6e7826ed061eba7423473c59f46a390f444943f7"
+    },
+    {
+      "file": "dense_1450_1.jpg",
+      "sha256": "b98a397b7580066b832c0a5818ee12e40e7c48ba383310d69def6e8dbe5ebf3e"
+    },
+    {
+      "file": "dense_1450_2.jpg",
+      "sha256": "246fcc81882e19101288dcd59fb834fbd1deb88e57fc498372a1064201199f49"
+    },
+    {
+      "file": "dense_1450_3.jpg",
+      "sha256": "212fb0c2d6ace57332d5d57e2a1a82b32d2ec8e1b3d690420ac21028cd77d33e"
+    },
+    {
+      "file": "dense_1450_4.jpg",
+      "sha256": "3ffe3ea82ba09fd20b1fd8b65b323ae2caa7b72e62cd051010b6182cefc8c55f"
+    },
+    {
+      "file": "falloff_curve_1.png",
+      "sha256": "cad6cd0a5cd494d4e0e5ece50cbb57fa903c53ff6fa93a550d1598d31acc6fe5"
+    },
+    {
+      "file": "falloff_curve_2.png",
+      "sha256": "01814862c4b4cceb7331b0dc0372cfb783efcb38cab819323c53accf28a36caf"
+    },
+    {
+      "file": "falloff_curve_3.png",
+      "sha256": "90e265575c49d3e75e24037933ad941d4270c122a210a72853445c17369bfb88"
+    },
+    {
+      "file": "gradient_lineage_1.png",
+      "sha256": "68885903b5271dceed2410a0ad7af5006a4735e4213e0bc1fec66cb288bf16df"
+    },
+    {
+      "file": "gradient_lineage_2.png",
+      "sha256": "be52bc4e03010f8fc20cb0681a61305093d380f0d24cd7d9090750477f96f93d"
+    },
+    {
+      "file": "material_fields_1510_1.jpg",
+      "sha256": "6b8c6902e19006ccc34e4bf4d3def599a2adc98c07b1d4ac75b6151d550e325f"
+    },
+    {
+      "file": "material_fields_1510_2.jpg",
+      "sha256": "581e7b2b0c77a0c2ed3ecf7a02d9ec9c5a3a360a37abb60533f3d3a5edb16e1e"
+    },
+    {
+      "file": "material_fields_1510_3.jpg",
+      "sha256": "eb0c2e7baa98f8b4736725d316b0cc4d0cc71bf7f96ddef6464d439833a942d4"
+    },
+    {
+      "file": "material_fields_1510_4.jpg",
+      "sha256": "fb779e497e49eaaebeba51d67734e800b68d98dc012564f6afe55e87074f685d"
+    },
+    {
+      "file": "material_fields_1510_5.jpg",
+      "sha256": "dc19345a6b140fd9f7d2cd7fd587260140d2b88809f45c62c2de5d42b77b66cb"
+    },
+    {
+      "file": "material_later_fields_1.jpg",
+      "sha256": "10d4989321db2b724560e8111477608cfaddcc59139a66e376bca7219ebfb4f6"
+    },
+    {
+      "file": "material_later_fields_2.jpg",
+      "sha256": "58e9d414506f6f9dc4b6a7c4f0290870ec8c9b15b62529869bd343f0079911dc"
+    },
+    {
+      "file": "material_later_fields_3.jpg",
+      "sha256": "bca43fdd7d2c7d5fb747e34b2ac49b89b68d76a9b08f975dee682e039c5bc5d8"
+    },
+    {
+      "file": "material_later_fields_4.jpg",
+      "sha256": "dc46e977b0689894c25426840215f782d819e6e9b259e7cc8d5927a2372b21f3"
+    },
+    {
+      "file": "material_network_1685_1.jpg",
+      "sha256": "a1f8cfbcb04ca952901155f43dbbf7febf4960f0a6ed276d49c819d3a79c1683"
+    },
+    {
+      "file": "material_network_1685_2.jpg",
+      "sha256": "177131b086d7875dce551d1be32fb3b5842d1e47106f2ef476d0bae8d3583862"
+    },
+    {
+      "file": "material_network_1685_3.jpg",
+      "sha256": "d2844b6a3cb14e9cc0038ecd64d6ec0b133391fd1233f1936d935cc3a53e525a"
+    },
+    {
+      "file": "material_network_1685_4.jpg",
+      "sha256": "ab01b6f0f57a3a28d0a1bc409e952767054befde4779384dcbd29b7c5d010f68"
+    },
+    {
+      "file": "material_network_1685_5.jpg",
+      "sha256": "8e24d90490bc0aa10d569ce28aca52ffc5ed3b93ee1022f5ce69a41234a4cc2f"
+    },
+    {
+      "file": "opacity_wire1534.png",
+      "sha256": "526b4045f60f29e70427e7177ecb1149d878529aafcd8dbf1724b14bd2f2b0dc"
+    },
+    {
+      "file": "turbo_stack_1.png",
+      "sha256": "9f37432fbc4c32b0bdde8379fce2c5e77d8f35838bf35a9b170ba9834321f0f2"
+    }
+  ]
+}

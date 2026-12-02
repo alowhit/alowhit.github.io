@@ -1,0 +1,17 @@
+{
+  "file": "[本机资料路径]",
+  "sha256": "a18d8a59cdd9634f7b387fcc77b6f305e745348fd3c3441a41a5440f44f7ef8b",
+  "save_reopen_equal": true,
+  "data": {
+    "Length": 9.75,
+    "Width": 55.042999267578125,
+    "position": [
+      150.0,
+      -100.0,
+      0.0
+    ],
+    "class": "Ellipse"
+  },
+  "classification": "VIDEO_VISIBLE rounded dimensions; placement SUPPLEMENT",
+  "final_assignment_pass": false
+}

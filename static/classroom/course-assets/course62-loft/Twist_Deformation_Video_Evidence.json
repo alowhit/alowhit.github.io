@@ -1,0 +1,501 @@
+{
+  "source_video": "11月10课堂5.mp4",
+  "source_video_sha256": "6abfbf8cd598001c322c5ea2169b3fb51c037d8562e78baec2483567e9ce3527",
+  "checked_at": "2026-11-11T12:29:30.570495+08:00",
+  "implemented_in_MAX": false,
+  "continuous_playback_verified": false,
+  "final_assignment_pass": false,
+  "precision": "Visible rounded readouts only; hidden precision not established",
+  "render_scope": "All renders in video evidence belong to the teacher, not our reconstruction",
+  "status": "Five late visible point readouts recorded; exact final handles unresolved",
+  "review_groups": [
+    {
+      "files": [
+        "dense_2690_3010_10_1.jpg",
+        "dense_2690_3010_10_2.jpg",
+        "dense_2690_3010_10_3.jpg",
+        "dense_2690_3010_10_4.jpg",
+        "dense_2690_3010_10_5.jpg",
+        "dense_2690_3010_10_6.jpg"
+      ],
+      "seconds": [
+        2690,
+        2700,
+        2710,
+        2720,
+        2730,
+        2740,
+        2750,
+        2760,
+        2770,
+        2780,
+        2790,
+        2800,
+        2810,
+        2820,
+        2830,
+        2840,
+        2850,
+        2860,
+        2870,
+        2880,
+        2890,
+        2900,
+        2910,
+        2920,
+        2930,
+        2940,
+        2950,
+        2960,
+        2970,
+        2980,
+        2990,
+        3000,
+        3010
+      ],
+      "scope": "full-frame contact sheets"
+    },
+    {
+      "files": [
+        "twist_2820_3005_5_1.png",
+        "twist_2820_3005_5_2.png",
+        "twist_2820_3005_5_3.png",
+        "twist_2820_3005_5_4.png",
+        "twist_2820_3005_5_5.png",
+        "twist_2820_3005_5_6.png",
+        "twist_2820_3005_5_7.png"
+      ],
+      "seconds": [
+        2820,
+        2825,
+        2830,
+        2835,
+        2840,
+        2845,
+        2850,
+        2855,
+        2860,
+        2865,
+        2870,
+        2875,
+        2880,
+        2885,
+        2890,
+        2895,
+        2900,
+        2905,
+        2910,
+        2915,
+        2920,
+        2925,
+        2930,
+        2935,
+        2940,
+        2945,
+        2950,
+        2955,
+        2960,
+        2965,
+        2970,
+        2975,
+        2980,
+        2985,
+        2990,
+        2995,
+        3000,
+        3005
+      ],
+      "scope": "Twist curve and enlarged numerical readout crops"
+    },
+    {
+      "files": [
+        "twist_2840_2845_1_1.png"
+      ],
+      "seconds": [
+        2840,
+        2841,
+        2842,
+        2843,
+        2844,
+        2845
+      ],
+      "scope": "point type menu and curve crops"
+    },
+    {
+      "files": [
+        "twist_2930_2935_1_1.png"
+      ],
+      "seconds": [
+        2930,
+        2931,
+        2932,
+        2933,
+        2934,
+        2935
+      ],
+      "scope": "point type menu and curve crops"
+    },
+    {
+      "files": [
+        "turbo_2690_2810_10_1.png",
+        "turbo_2690_2810_10_2.png",
+        "turbo_2690_2810_10_3.png"
+      ],
+      "seconds": [
+        2690,
+        2700,
+        2710,
+        2720,
+        2730,
+        2740,
+        2750,
+        2760,
+        2770,
+        2780,
+        2790,
+        2800,
+        2810
+      ],
+      "scope": "modifier panel crops"
+    },
+    {
+      "files": [
+        "turbo_2740_2750_1_1.png",
+        "turbo_2740_2750_1_2.png"
+      ],
+      "seconds": [
+        2740,
+        2741,
+        2742,
+        2743,
+        2744,
+        2745,
+        2746,
+        2747,
+        2748,
+        2749,
+        2750
+      ],
+      "scope": "modifier panel crops"
+    },
+    {
+      "files": [
+        "2830_00.jpg",
+        "2870_00.jpg",
+        "2970_00.jpg",
+        "2990_00.jpg"
+      ],
+      "seconds": [
+        2830,
+        2870,
+        2970,
+        2990
+      ],
+      "scope": "individual full frames"
+    }
+  ],
+  "curve_title": "Twist Deformation",
+  "points": [
+    {
+      "Position": 0,
+      "Angle": 2.621,
+      "seconds": 2995,
+      "type": "Corner",
+      "type_basis": "INFERRED; endpoint menu not observed"
+    },
+    {
+      "Position": 5.159,
+      "Angle": 11.317,
+      "seconds": [
+        2900,
+        2925
+      ],
+      "type": "Bezier Smooth",
+      "type_seconds": 2870
+    },
+    {
+      "Position": 26.829,
+      "Angle": 25.926,
+      "seconds": [
+        2830,
+        2860
+      ],
+      "type": "Bezier Smooth",
+      "type_seconds": 2842
+    },
+    {
+      "Position": 87.904,
+      "Angle": -12.553,
+      "seconds": [
+        2970,
+        3000,
+        3005
+      ],
+      "type": "Bezier Smooth",
+      "type_seconds": 2934
+    },
+    {
+      "Position": 100,
+      "Angle": -7.689,
+      "seconds": 2980,
+      "type": "Corner",
+      "type_basis": "INFERRED; endpoint menu not observed"
+    }
+  ],
+  "transient_readouts": [
+    {
+      "seconds": 2820,
+      "point": [
+        25.797,
+        -7.407
+      ]
+    },
+    {
+      "seconds": 2825,
+      "point": [
+        27.448,
+        64.815
+      ]
+    },
+    {
+      "seconds": 2865,
+      "point": [
+        13.621,
+        11.11
+      ]
+    },
+    {
+      "seconds": 2895,
+      "point": [
+        9.287,
+        13.658
+      ]
+    },
+    {
+      "seconds": 2930,
+      "point": [
+        61.501,
+        15.487
+      ]
+    },
+    {
+      "seconds": 2934,
+      "point": [
+        60.675,
+        6.395
+      ]
+    },
+    {
+      "seconds": 2940,
+      "point": [
+        60.056,
+        1.161
+      ]
+    },
+    {
+      "seconds": 2945,
+      "point": [
+        59.644,
+        -0.492
+      ]
+    },
+    {
+      "seconds": 2950,
+      "point": [
+        58.818,
+        -3.801
+      ]
+    },
+    {
+      "seconds": 2955,
+      "point": [
+        73.265,
+        -5.141
+      ]
+    },
+    {
+      "seconds": 2960,
+      "point": [
+        79.662,
+        -6.638
+      ]
+    },
+    {
+      "seconds": 2965,
+      "point": [
+        79.869,
+        -6.874
+      ]
+    },
+    {
+      "seconds": 2975,
+      "point": [
+        100,
+        -3.495
+      ]
+    },
+    {
+      "seconds": 2990,
+      "point": [
+        0,
+        1.485
+      ]
+    }
+  ],
+  "point_lineage_interpretation": {
+    "final_point": [
+      87.904,
+      -12.553
+    ],
+    "final_readout_seconds": [
+      2970,
+      3000,
+      3005
+    ],
+    "visible_edit_sequence_seconds": [
+      2930,
+      2934,
+      2940,
+      2945,
+      2950,
+      2955,
+      2960,
+      2965,
+      3000,
+      3005
+    ],
+    "basis": "The sampled curve crops show the selected point and its neighboring curve moving from the approximately 61,15 region through the listed transient readouts to the final 87.904,-12.553 readout. Point identity across samples is inferred from visual continuity; no native teacher-scene point ID or continuous playback was available.",
+    "confidence": "INFERRED_FROM_SAMPLED_VIDEO",
+    "not_a_claim": "Do not treat transient mouse/readout samples as exact authored control-point values or infer exact handle coordinates."
+  },
+  "handles": "Teacher manually adjusts handles; numeric handle coordinates not displayed. Default automatic tangents must not be described as an exact match.",
+  "TurboSmooth": {
+    "Iterations_1_seconds": [
+      2740,
+      2746
+    ],
+    "Iterations_2_first_observed_second": 2747,
+    "retained_2_seconds": [
+      2748,
+      2749,
+      2750,
+      2780,
+      2790,
+      3150
+    ],
+    "stack": [
+      "TurboSmooth",
+      "Unwrap UVW",
+      "Edit Poly",
+      "Loft"
+    ],
+    "Render_Iterations_enabled": false,
+    "Render_Iterations": 0,
+    "Smooth_Result": true,
+    "Update": "Always",
+    "chronology": "Iterations changes from1 to2 before the Twist edit interval."
+  },
+  "limits": [
+    "Final point table combines the latest observed readout for each point; not a single simultaneous numeric table.",
+    "No continuous playback and no MAX implementation.",
+    "Point identities between sampled frames are inferred from visible editing continuity."
+  ],
+  "evidence_files": [
+    {
+      "file": "2830_00.jpg",
+      "sha256": "e3a6535d86664b3f883083a653b7250196b8ed65e06072431aa9536059541c0b"
+    },
+    {
+      "file": "2870_00.jpg",
+      "sha256": "5212b691591bc7bc17a0275085932b987be9fa5e65adbd0d3264003832bb4094"
+    },
+    {
+      "file": "2970_00.jpg",
+      "sha256": "f352fd4f678724fdbf12181d189e9906962fdb3bea78617d1a7bd3bcdb320387"
+    },
+    {
+      "file": "2990_00.jpg",
+      "sha256": "86dd19b270636c3656b8b76d52bd7362e1a691cd3776a83dfd1353d9e40e346f"
+    },
+    {
+      "file": "dense_2690_3010_10_1.jpg",
+      "sha256": "e78f94ae3df2727aaf57a03707d0fc94baa0580b2ab55407e6189e28a17cc609"
+    },
+    {
+      "file": "dense_2690_3010_10_2.jpg",
+      "sha256": "648d6aa66f86e35b8e7cea3365e8ca2bc46293e985c16386fb3ec9d218fc2ff5"
+    },
+    {
+      "file": "dense_2690_3010_10_3.jpg",
+      "sha256": "5c7eba7f942dcd8f45078a7a8e68d94beb1fda6fa22ce8f0622b16a6df3b360a"
+    },
+    {
+      "file": "dense_2690_3010_10_4.jpg",
+      "sha256": "43df2922cdf9cc642a38a325c81c9e9979025e8ee79069443f4709e110cfd98e"
+    },
+    {
+      "file": "dense_2690_3010_10_5.jpg",
+      "sha256": "12e73f406fd7ad2176f3e739d4bc20a35197da900457f0990282907053f12bac"
+    },
+    {
+      "file": "dense_2690_3010_10_6.jpg",
+      "sha256": "dd503fedd716ef200fe73a330831b4e22e16d1ef8330c250337f8505221bfdd2"
+    },
+    {
+      "file": "turbo_2690_2810_10_1.png",
+      "sha256": "7e8abdb889b87d2606a4e4e983827f68f3f766fcc138f806f2594b824c6cb210"
+    },
+    {
+      "file": "turbo_2690_2810_10_2.png",
+      "sha256": "417b28aa4a5e3aa28f67dc81df5ec7990008b97f52857d488591cca97ed53ebe"
+    },
+    {
+      "file": "turbo_2690_2810_10_3.png",
+      "sha256": "c86c87f0ef4e0d0de6512afad20e64d8b3734d6fbc58612fdf5bf815a0a3c86a"
+    },
+    {
+      "file": "turbo_2740_2750_1_1.png",
+      "sha256": "a7bae5756ac1f749536961ed5fde8084f8c981ffb508631ac979ff22ed0d655f"
+    },
+    {
+      "file": "turbo_2740_2750_1_2.png",
+      "sha256": "f033444a89c17781d3b0038904a5e6ea5968445a69b389d1fa0bd56044e3cf68"
+    },
+    {
+      "file": "twist_2820_3005_5_1.png",
+      "sha256": "1ba634e3bce342bfd739a9b8ccdc6a84624a4c005e6d192ffb81377a2dffd5bf"
+    },
+    {
+      "file": "twist_2820_3005_5_2.png",
+      "sha256": "de44144ed6715cf0968d4b59200b8b93ad38fd01a8f5dc0b708dee1c08084652"
+    },
+    {
+      "file": "twist_2820_3005_5_3.png",
+      "sha256": "d86e11490d69c7eb04687eca672485e16ee06888cd29bf005cd8795b0c6ed5ad"
+    },
+    {
+      "file": "twist_2820_3005_5_4.png",
+      "sha256": "4b788bc9a46aa0d1fbbc4ae0082e28e3131a28ec96bb446a7a03d3776f965df8"
+    },
+    {
+      "file": "twist_2820_3005_5_5.png",
+      "sha256": "89babf8609b6e47076cfe69db443538bd3694a824ef9fb5129d21b8a4fba383d"
+    },
+    {
+      "file": "twist_2820_3005_5_6.png",
+      "sha256": "8d23cb1e9f4c4daa840f776ed9ab5a01032acb8575aeafeb5e3cf7d97c5e5b6c"
+    },
+    {
+      "file": "twist_2820_3005_5_7.png",
+      "sha256": "96048ff56b12f03a20f4353d4298aac53ee3024173e0dc40f6c24b883008c64f"
+    },
+    {
+      "file": "twist_2840_2845_1_1.png",
+      "sha256": "0318522c3b48cefebdc140617a7e4b9409cf2049ab2e096fa3cc735aab90d542"
+    },
+    {
+      "file": "twist_2930_2935_1_1.png",
+      "sha256": "92468501aec3edb98302e259f7d88f555806397334841ba98d979df8251fd801"
+    }
+  ]
+}

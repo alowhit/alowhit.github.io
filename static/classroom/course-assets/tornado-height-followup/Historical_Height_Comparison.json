@@ -1,0 +1,42 @@
+{
+  "checked_at": "2026-11-11T15:26:43.939654+08:00",
+  "classification": "HISTORICAL_READBACK_AND_IMPLEMENTATION_CODE",
+  "historical_readback": {
+    "reopened": true,
+    "height_layer_mode": 5,
+    "height_angle": 90.0,
+    "palette_type": 5,
+    "confirmed": [
+      "Map28 W90 and Linear",
+      "Map28 white59 at75s;black1 at60s",
+      "Layer3 Multiply100 at90/120s",
+      "Map26 white-black-white at750s",
+      "Map46 mapped source Composite45 at795s",
+      "Map46 end SceneRGB1,0.5,0 at810s"
+    ],
+    "estimated": [
+      "height white34,black98 from stop locations",
+      "palette middle81/orange RGB and first orange RGB from appearance",
+      "color branch copy of opacity two-layer branch instead of fully verified separate copies"
+    ],
+    "supplemented": [
+      "Base0 Specular0 Emission1; exact source weights not yet confirmed",
+      "inherited diagnostic camera/lighting/background and previous UV approximations"
+    ],
+    "pending": [
+      "verify source color branch independently",
+      "base smoke cylinder/material",
+      "texture animation",
+      "camera/background",
+      "full assessment"
+    ]
+  },
+  "historical_readback_sha256": "90bf562f227620f5d2525792fbf97a06b08572698c846793e2024c821cc8c356",
+  "builder_line": "fade=ramp('Map28_Height_Fade',[(0,B),(1,B),(34,W),(59,W),(98,B),(100,B)],w=90)",
+  "builder_sha256": "66adc4fbf2e0b56031507a753d4843cc094d1e536ecf1f4a20dd1c4d989890ff",
+  "stage_identity": {
+    "name": "03_Height_Fade.max",
+    "current_sha256": "f1e555cb0984afb209562843ec379f82503183a56e4577a29e084e21ed6ade3a"
+  },
+  "scope": "Color_Readback retains original wording; it reads back height layer mode/angle but does not enumerate all height flags. The flag list is implementation code evidence, not fresh native readback. Current MAX hash records identity only. No MAX input."
+}

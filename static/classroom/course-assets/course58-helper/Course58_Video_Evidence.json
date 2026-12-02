@@ -1,0 +1,267 @@
+{
+  "date": "2026-11-11T03:02:00.797816+08:00",
+  "source": "11月10课堂1.mp4",
+  "course": "course58",
+  "scope": "Offline sampled image review only, not continuous playback or completed recreation",
+  "computer_use_resumed": false,
+  "new_max_projects": [],
+  "reviewed_unique_sample_count": 87,
+  "reviewed_seconds": [
+    0.0,
+    20.0,
+    40.0,
+    60.0,
+    65.0,
+    70.0,
+    75.0,
+    76.0,
+    77.0,
+    78.0,
+    79.0,
+    80.0,
+    100.0,
+    110.0,
+    120.0,
+    125.0,
+    130.0,
+    135.0,
+    140.0,
+    145.0,
+    150.0,
+    155.0,
+    160.0,
+    163.0,
+    165.0,
+    166.0,
+    167.0,
+    168.0,
+    169.0,
+    170.0,
+    172.0,
+    180.0,
+    190.0,
+    200.0,
+    205.0,
+    210.0,
+    215.0,
+    220.0,
+    225.0,
+    230.0,
+    240.0,
+    250.0,
+    260.0,
+    262.0,
+    270.0,
+    280.0,
+    282.0,
+    285.0,
+    290.0,
+    292.0,
+    295.0,
+    296.0,
+    300.0,
+    302.0,
+    304.0,
+    305.0,
+    306.0,
+    307.0,
+    310.0,
+    312.0,
+    314.0,
+    315.0,
+    320.0,
+    322.0,
+    325.0,
+    328.0,
+    330.0,
+    335.0,
+    340.0,
+    345.0,
+    350.0,
+    360.0,
+    370.0,
+    380.0,
+    390.0,
+    1740.0,
+    1750.0,
+    1760.0,
+    1770.0,
+    1780.0,
+    1790.0,
+    1800.0,
+    1810.0,
+    1820.0,
+    1830.0,
+    1840.0,
+    1850.0
+  ],
+  "steps": [
+    {
+      "seconds": [
+        20,
+        40
+      ],
+      "operation": "Inspect Sward_Mesh",
+      "observed": "Sward.max 已有刀模型；本段从现成模型开始。",
+      "limit": "不把后来的 Sward_Animation.max 当作开场无动画状态。"
+    },
+    {
+      "seconds": [
+        75,
+        76,
+        77,
+        78,
+        79,
+        80
+      ],
+      "operation": "Create Point helpers",
+      "observed": "75–76 秒 Point 创建面板已打开；77–80 秒依次出现三个辅助点，80 秒列表可见 Point001/Point002/Point003。Point003 显示 Size 20.0 cm、Cross 开启，其余五个显示选项关闭。",
+      "limit": "此处逐项参数直接读取 Point003 的画面，另两个 Point 未分别打开参数面板核对。"
+    },
+    {
+      "seconds": [
+        125,
+        135,
+        145,
+        155,
+        165
+      ],
+      "operation": "Select and Link",
+      "observed": "多选三个辅助对象；135 秒可见链接工具提示，145/155 秒可见指向刀模型的虚线，165 秒三个 Point 已从根层列表消失，Sward_Mesh 左侧出现可展开层级。",
+      "limit": "支持链接操作早于后续 Vertex Snap；没有把每次拖动、撤销或释放瞬间都核完。源工程 parent 字段另作保存状态佐证。"
+    },
+    {
+      "seconds": [
+        205,
+        210,
+        215,
+        220,
+        225,
+        230
+      ],
+      "operation": "Rename helpers",
+      "observed": "210 秒选中 Point_Top，220 秒选中 Point_Middle，230 秒选中 Point_Bottom。",
+      "limit": "按可见完成状态记录名称，未声称逐个输入字符均已核对。"
+    },
+    {
+      "seconds": [
+        262,
+        270,
+        280,
+        285
+      ],
+      "operation": "Grid and Snap Settings",
+      "observed": "262 秒 Grid Points 勾选、Vertex 未勾选；285 秒 Grid Points 关闭、Vertex 勾选。",
+      "limit": "只记录两张明确的面板状态，不依据模糊鼠标位置推断点击时刻。"
+    },
+    {
+      "seconds": [
+        290,
+        292,
+        295,
+        296
+      ],
+      "operation": "Move Point_Bottom",
+      "observed": "Point_Bottom 移到刀身底部附近；296 秒 Transform Type-In 显示 X −10.0 cm、Y 0.0 cm、Z 23.07 cm。",
+      "limit": "296 秒左侧捕捉提示为另一组顶点坐标，不作为辅助点位置。"
+    },
+    {
+      "seconds": [
+        300,
+        302,
+        304,
+        305,
+        306
+      ],
+      "operation": "Move Point_Middle",
+      "observed": "304 秒选中 Point_Middle，Transform Type-In 显示 X −10.0 cm、Y −0.0 cm、Z 83.392 cm。",
+      "limit": "302 秒尚在拖动，右侧可出现位移读数；采用304秒已落位状态。显示精度不等于底层完整精度。"
+    },
+    {
+      "seconds": [
+        307,
+        310,
+        312,
+        314,
+        315
+      ],
+      "operation": "Move Point_Top",
+      "observed": "314 秒选中 Point_Top，Transform Type-In 显示 X 10.008 cm、Y 0.0 cm、Z 115.942 cm。",
+      "limit": "记录的是该课堂阶段的可见读数，不能跨动画帧直接比较世界坐标。"
+    },
+    {
+      "seconds": [
+        325,
+        335,
+        345,
+        350,
+        360,
+        370,
+        380,
+        390
+      ],
+      "operation": "Transform check and Auto Key",
+      "observed": "325 秒重新选择刀，335–345 秒可见旋转检查，370 秒 Auto Key 和时间轴边缘已变红；380–390 秒继续旋转刀。",
+      "limit": "尚未核完整关键帧序列、每次输入值与撤销过程。"
+    },
+    {
+      "seconds": [
+        1740,
+        1750,
+        1760,
+        1770,
+        1780,
+        1790,
+        1800,
+        1810,
+        1820,
+        1830,
+        1840,
+        1850
+      ],
+      "operation": "Curve Editor",
+      "observed": "29:00–30:50 抽帧显示 Position/Rotation 多条曲线及选点、切线手柄；30:00 与30:10同一区域的红色曲线及手柄形状不同。",
+      "limit": "未把红线仅凭颜色认定为某个唯一通道；未取得完整切线斜率或每一步编辑记录，不能认定曲线复刻完成。"
+    }
+  ],
+  "displayed_helper_values_cm": {
+    "Point_Bottom": {
+      "seconds": 296,
+      "xyz": [
+        -10.0,
+        0.0,
+        23.07
+      ]
+    },
+    "Point_Middle": {
+      "seconds": 304,
+      "xyz": [
+        -10.0,
+        0.0,
+        83.392
+      ]
+    },
+    "Point_Top": {
+      "seconds": 314,
+      "xyz": [
+        10.008,
+        0.0,
+        115.942
+      ]
+    }
+  },
+  "source_state_separation": "Existing JSON readback says all three helpers have parent Sward_Mesh and Size20/Cross=true. This is final source state, not proof of each video edit. Source saved frame0 knife is rotated; do not directly equate its world positions with pre-animation screenshots.",
+  "remaining": [
+    "Full step-by-step animation and curve editing review",
+    "Course59–62 detailed review",
+    "Native editable recreation after user resumes Max",
+    "Save/reopen readback, render, visual comparison and rubric acceptance"
+  ],
+  "fully_accepted_assignments": 0,
+  "followup": {
+    "observed_at": "2026-11-11T03:19:24+08:00",
+    "computer_use_resumed": true,
+    "project": "/classroom/course-assets/course58-helper/01_Helper_VertexSnap_VIDEO_MATCH.max",
+    "scope": "Only helper preparation recreated; prior review remains sampled."
+  }
+}

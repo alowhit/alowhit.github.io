@@ -1,0 +1,23 @@
+{
+  "file": "[本机资料路径]",
+  "sha256": "f0094102cdac8b1b791cefc32d971b358f76a1cc63f068d2878764c43036c8d5",
+  "save_reopen_equal": true,
+  "data": {
+    "geometry_class": "Editable_Poly",
+    "vertex_count": 40,
+    "polygon_count": 40,
+    "offset": [
+      -5.100496292114258,
+      26.812297821044922,
+      0.0
+    ],
+    "nodes": [
+      "Kneif"
+    ],
+    "position_controller": "Position_XYZ"
+  },
+  "classification": "SOURCE_ASSISTED final source path and blade offset. Video operation route reviewed, exact per-drag chronology not reconstructed.",
+  "scope": "Object offset from final source; related to335–355s Affect Object Only, but precise teacher transforms unverified. Static node position at origin is SUPPLEMENT.",
+  "source_sha256": "8891db13d6b2bd21ec83705c670b628a86b889173f5c1af45fc8c5b66b804d94",
+  "final_assignment_pass": false
+}

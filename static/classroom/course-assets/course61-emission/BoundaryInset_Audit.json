@@ -1,0 +1,31 @@
+{
+  "vertex_slots": 205,
+  "used_vertices": 195,
+  "faces": 152,
+  "components": [
+    {
+      "faces": 152,
+      "vertices": 195
+    }
+  ],
+  "boundary_edges": 84,
+  "nonmanifold_edges": 0,
+  "degenerate_faces": 0,
+  "consistent_face_orientation": true,
+  "axis_aligned_rectangles": false,
+  "overlapping_face_pairs": 0,
+  "total_absolute_area": 0.9969052150845531,
+  "u_range": [
+    0.001547388732433319,
+    0.9984526038169861
+  ],
+  "v_range": [
+    0.0,
+    1.0
+  ],
+  "overlap_method": "Convex polygon clipping",
+  "expected_area": 0.9969052224371373,
+  "classification": "INFERRED relative boundary inset; absolute teacherUVprecision notclaimed",
+  "save_reopen_equal": true,
+  "final_assignment_pass": false
+}

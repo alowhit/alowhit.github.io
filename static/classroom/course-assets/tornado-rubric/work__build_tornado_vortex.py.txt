@@ -1,0 +1,39 @@
+from pathlib import Path
+from pymxs import runtime as r
+import json,traceback,math
+root=Path(r'[本机资料路径]
+try:
+ r.loadMaxFile(str(out/'02_Rotation_Texture_SUPPLEMENT.max'),quiet=True);r.frameRate=30;r.sliderTime=0
+ emitter=r.GeoSphere(name='Vortex_Emitter_SUPPLEMENT',radius=38,segs=2,pos=r.point3(0,0,80));emitter.renderable=False
+ shapeobj=r.Sphere(name='Vortex_Dust_Shape',radius=.7,segs=8,pos=r.point3(0,0,-100));shapeobj.renderable=False
+ mat=r.ai_standard_surface(name='Vortex_Dust_Material_SUPPLEMENT',base=1,base_color=r.color(205,150,70),specular=.1,emission=.15,emission_color=r.color(205,150,70))
+ vortex=r.Vortex(name='Tornado_Vortex_SUPPLEMENT',pos=r.point3(0,0,90),axialstrength=.1,rotationstrength=.5,radialstrength=.5,rangeless=True)
+ r.particleFlow.BeginEdit();pf=r.PF_Source(name='Tornado_Dust_PF',Quantity_Viewport=100);pf.AppendAction(r.renderParticles());event=r.Event(name='Tornado_Dust_Event')
+ birth=r.Birth(name='Dust_Birth',Emit_Start=0,Emit_Stop=60*160,amount=180)
+ position=r.Position_Object(name='Dust_Position',Emitter_Objects=r.Array(emitter))
+ speed=r.Speed(name='Dust_Speed',speed=8,variation=2,Divergence=15)
+ shape=r.Shape_Instance(name='Dust_Shape_Instance',Shape_Object=shapeobj,Scale_Value=100,variation=30,Acquire_Material=False)
+ force=r.Force(name='Dust_Vortex_Force',Force_Space_Warps=r.Array(vortex),Influence=1000)
+ life=r.DeleteParticles(name='Dust_Lifetime',type=2,Life_Span=40*160,variation=0)
+ for a in [birth,position,speed,shape,r.Material_Static(name='Dust_Static_Material',Assigned_Material=mat),force,life,r.displayParticles(type=6)]:assert event.AppendAction(a)
+ r.particleFlow.EndEdit();pf.appendInitialActionList(event)
+ native=out/'03_Vortex_Particles_SUPPLEMENT.max';r.saveMaxFile(str(native),quiet=True)
+ def sample(influence):
+  r.loadMaxFile(str(native),quiet=True);pf=r.getNodeByName('Tornado_Dust_PF');r.getNodeByName('Dust_Vortex_Force').Influence=influence
+  r.particleFlow.setUpdateType(0);r.particleFlow.repairCacheSystem(False);rows=[]
+  for f in [0,15,30,60,80,100]:
+   r.sliderTime=f;pf.updateParticles(pf,r.execute(str(f)+'f'));n=int(pf.NumParticles());positions=[]
+   for i in range(1,n+1):
+    pf.particleIndex=i;positions.append([float(v) for v in pf.particlePosition])
+   assert all(math.isfinite(v) for p in positions for v in p)
+   rows.append({'frame':f,'count':n,'positions':positions})
+  return rows
+ off=sample(0);on=sample(1000);assert on[2]['count']>0
+ delta=max(math.dist(a,b) for a,b in zip(off[2]['positions'],on[2]['positions']));assert delta>.01
+ r.loadMaxFile(str(native),quiet=True)
+ report={'native':native.name,'reopened':True,'scope':'Assessment supplement, no teacher-exact parameter claim','fps':30,'birth':[0,60,180],'life_frames':40,'speed':8,'speed_variation':2,'divergence':15,'emitter_radius':38,'emitter_position':[0,0,80],'force_influence':1000,'vortex':{str(k):str(r.getProperty(r.getNodeByName('Tornado_Vortex_SUPPLEMENT'),k)) for k in r.getPropNames(r.getNodeByName('Tornado_Vortex_SUPPLEMENT'))},'force_off':off,'force_on':on,'max_position_delta_frame30':delta,'rubric_partial':['F15','F16','F17','F18','F19'],'remaining':['Visual match to teacher','Full animation of new combined scene','Twist','FumeFX','AOVs','Overall assessment acceptance']}
+ (out/'Vortex_Readback.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')
+ r.sliderTime=30;r.render(camera=r.getNodeByName('Diagnostic_Camera_SUPPLEMENT'),frame=30,outputwidth=640,outputheight=480,outputfile=str(out/'Vortex_Frame030.png'),vfb=False)
+ (out/'vortex_done.txt').write_text('Saved reopened and on/off force trajectories compared; frame30 rendered')
+except:
+ (out/'vortex_error.txt').write_text(traceback.format_exc());raise

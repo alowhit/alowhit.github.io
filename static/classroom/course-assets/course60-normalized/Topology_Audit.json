@@ -1,0 +1,11 @@
+{
+  "vertices": 195,
+  "polygon_faces": 152,
+  "all_quads": true,
+  "triangles": 304,
+  "boundary_edges": 84,
+  "nonmanifold_edges": 0,
+  "connected_components": [
+    195
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "course": "course60",
+  "source": "11月10课堂3.mp4",
+  "source_sha256": "f26b347c4bc82d5d75d730cd1a861a66f5b7fceebb965edcdd5bb1621e754411",
+  "duration_seconds": 2392.43,
+  "observations": [
+    {
+      "seconds": 47.85,
+      "observation": "Sward_Animation.max中检查刀与路径。",
+      "image": "/classroom/course-assets/course60-slash/source_0.jpg.webp"
+    },
+    {
+      "seconds": 478.49,
+      "observation": "打开Edit UVWs，查看带状模型的UV。",
+      "image": "/classroom/course-assets/course60-slash/source_1.jpg.webp"
+    },
+    {
+      "seconds": 956.97,
+      "observation": "UV被整理为横向矩形网格。",
+      "image": "/classroom/course-assets/course60-slash/source_2.jpg.webp"
+    },
+    {
+      "seconds": 1435.46,
+      "observation": "继续选择并调整UV区域。",
+      "image": "/classroom/course-assets/course60-slash/source_3.jpg.webp"
+    },
+    {
+      "seconds": 1913.94,
+      "observation": "Slate Material Editor显示Gradient Ramp与材质连接。",
+      "image": "/classroom/course-assets/course60-slash/source_4.jpg.webp"
+    },
+    {
+      "seconds": 2320.66,
+      "observation": "带状表面与刀同时显示；最终参数仍待核对。",
+      "image": "/classroom/course-assets/course60-slash/source_5.jpg.webp"
+    }
+  ],
+  "review_scope": "Six source snapshots; no claim of complete step-by-step parameter verification.",
+  "editable_reproduction": "pending",
+  "final_assignment_pass": false
+}
