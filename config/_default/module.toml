@@ -1,3 +1,14 @@
 [hugoVersion]
   extended = false
   min = "0.87.0"
+
+# Archive the classroom and its linked journals together, keeping the source in Git.
+[[mounts]]
+  source = "content"
+  target = "content"
+  files = ["! learn/**", "! posts/3ds-max-learning-log-*/**", "**"]
+
+[[mounts]]
+  source = "static"
+  target = "static"
+  files = ["! classroom/**", "! css/learn.css", "! js/learn.js", "**"]

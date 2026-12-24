@@ -34,6 +34,6 @@
   url = "https://alowhiter.itch.io"
   weight = 60
 [[main]]
-  name = "特效教学"
-  pageRef = "learn"
+  name = "實機演示"
+  pageRef = "posts/f-card"
   weight = 25

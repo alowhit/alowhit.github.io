@@ -1,0 +1,40 @@
+{{ define "main" }}
+  {{ $en := eq site.Language.Lang "en" }}
+  {{ $first := index .Params.clips 0 }}
+  {{ $style := resources.Get "css/gameplay.css" | minify | fingerprint }}
+  <link rel="stylesheet" href="{{ $style.RelPermalink }}">
+  <article class="reel">
+    <header>
+      <div class="reel-meta">{{ .Params.platform }} <span aria-hidden="true">/</span> <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006.01.02" }}</time></div>
+      <h1>{{ .Title }}</h1>
+      <p>{{ .Description | default .Params.summary }}</p>
+    </header>
+    <div class="reel-screen">
+      <div>
+        <video width="1280" height="718" playsinline controls preload="none"
+          aria-label="{{ $first.title }}" aria-describedby="shot-text"
+          poster="{{ (.Resources.GetMatch "featured.jpg").RelPermalink }}"
+          src="{{ (.Resources.GetMatch "hound.mp4").RelPermalink }}"></video>
+        <div class="shot-about" aria-live="polite">
+          <h2 id="shot-name">{{ $first.title }}</h2>
+          <p id="shot-text">{{ $first.description }}</p>
+        </div>
+      </div>
+      <nav aria-label="{{ if $en }}Clips{{ else }}選擇片段{{ end }}">
+        <p>{{ if $en }}Gameplay clips{{ else }}實機片段{{ end }} <span>{{ if $en }}No audio{{ else }}無聲錄影{{ end }}</span></p>
+        {{ range $i, $name := slice "hound" "counter" "thread" }}
+          {{ $item := index $.Params.clips $i }}
+          {{ $poster := index (slice "featured.jpg" "counter.jpg" "thread.jpg") $i }}
+          <a href="{{ ($.Resources.GetMatch (printf "%s.mp4" $name)).RelPermalink }}"
+             data-title="{{ $item.title }}" data-desc="{{ $item.description }}"
+             {{ if not $i }}aria-current="true"{{ end }}>
+            <img src="{{ ($.Resources.GetMatch $poster).RelPermalink }}" alt="" width="1280" height="718">
+            <span><small>0{{ add 1 $i }} &nbsp; / &nbsp; {{ index (slice "0:16" "0:16" "0:12") $i }}</small>{{ $item.title }}</span>
+          </a>
+        {{ end }}
+      </nav>
+    </div>
+  </article>
+  {{ $script := resources.Get "js/gameplay.js" | minify | fingerprint }}
+  <script src="{{ $script.RelPermalink }}" defer></script>
+{{ end }}

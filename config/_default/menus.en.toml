@@ -87,6 +87,6 @@
 #   weight = 20
 
 [[main]]
-  name = "VFX lessons"
-  url = "/learn/"
+  name = "Gameplay"
+  pageRef = "posts/f-card"
   weight = 25
